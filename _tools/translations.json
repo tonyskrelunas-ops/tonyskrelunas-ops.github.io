@@ -478,5 +478,25 @@
    "dek": "Pasisveikinimas tzotzil kalba, navigatorius, kuris atidavė tai, ką jam liepė saugoti, ir mažas akmenukas, mokantis kūną bėgti.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "it-was-just-not-my-day": {
+  "es": {
+   "href": "/es/simplemente-no-fue-mi-dia/",
+   "title": "Simplemente no fue mi día",
+   "dek": "Algunos días te vas a despertar en negativo; simplemente tienes esos días.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/kyou-wa-tamatama-jibun-no-hi-janakatta/",
+   "title": "今日はたまたま自分の日じゃなかった",
+   "dek": "目が覚めた瞬間から気持ちが後ろ向きな日もある。そういう日は誰にでもある。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/siandien-tiesiog-nebuvo-mano-diena/",
+   "title": "Šiandien tiesiog nebuvo mano diena",
+   "dek": "Kai kurią dieną pabusi nusiteikęs neigiamai; tiesiog turi tokių dienų.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
