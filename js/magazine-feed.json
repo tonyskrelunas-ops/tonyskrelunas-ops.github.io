@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-27T21:07:35",
+ "generated": "2026-11-28T13:42:17",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "Some days you're going to wake up negative, you just have those days.",
    "img": "/assets/img/journal-1127/it-was-just-not-my-day-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/simplemente-no-fue-mi-dia/",
+     "title": "Simplemente no fue mi día",
+     "dek": "Algunos días te vas a despertar en negativo; simplemente tienes esos días.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/kyou-wa-tamatama-jibun-no-hi-janakatta/",
+     "title": "今日はたまたま自分の日じゃなかった",
+     "dek": "目が覚めた瞬間から気持ちが後ろ向きな日もある。そういう日は誰にでもある。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/siandien-tiesiog-nebuvo-mano-diena/",
+     "title": "Šiandien tiesiog nebuvo mano diena",
+     "dek": "Kai kurią dieną pabusi nusiteikęs neigiamai; tiesiog turi tokių dienų.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "what-the-navigators-were-not-allowed-to-miss",
@@ -1355,11 +1375,11 @@
  ],
  "found": [
   {
-   "title": "2 of the World’s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
-   "url": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
-   "dek": "The world’s largest and 3rd-largest rice producers have banned an agricultural pesticide linked with cell toxicity and suicide. The decision earned praise from the World Health…",
+   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+   "dek": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
    "source": "Good News Network",
-   "date": "2026-11-27",
+   "date": "2026-11-26",
    "lane": "news"
   },
   {
@@ -1392,14 +1412,6 @@
    "dek": "Crewing can make or break your race. Ultrarunning coach Addison Smith shares his secrets for turning aid stations into Formula-1 pit stops.",
    "source": "Trail Runner",
    "date": "2026-11-24",
-   "lane": "running"
-  },
-  {
-   "title": "This runner did 5K on the treadmill in 13:18—and wants to go faster",
-   "url": "https://runningmagazine.ca/the-scene/this-runner-did-5k-on-the-treadmill-in-1318-and-wants-to-go-faster/",
-   "dek": "Tuomas Heikkilä is the man to beat in the RUN X global treadmill championships, but he thinks he could go sub-13:10 The post This runner did 5K on the treadmill in 13:18—and wants to go…",
-   "source": "Canadian Running",
-   "date": "2026-11-27",
    "lane": "running"
   },
   {
@@ -1459,9 +1471,9 @@
    "lane": "culture"
   },
   {
-   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-   "dek": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
+   "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+   "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+   "dek": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as…",
    "source": "Good News Network",
    "date": "2026-11-26",
    "lane": "news"
@@ -1497,6 +1509,14 @@
    "source": "Trail Runner",
    "date": "2026-11-20",
    "lane": "running"
+  },
+  {
+   "title": "Homemade Gifts: 3 Easy and Affordable DIY Ideas",
+   "url": "https://www.hobbyfarms.com/homemade-gifts-easy-inexpensive/",
+   "dek": "Creating these homemade gifts is a simple and thoughtful way to show you care. The post Homemade Gifts: 3 Easy and Affordable DIY Ideas appeared first on Hobby Farms.",
+   "source": "Hobby Farms",
+   "date": "2026-11-23",
+   "lane": "land"
   }
  ],
  "found_es": [
@@ -1533,6 +1553,14 @@
    "lane": "news"
   },
   {
+   "title": "Parque Estatal El Cuchillo, una playa en medio del semidesierto de Nuevo León",
+   "url": "https://www.mexicodesconocido.com.mx/parque-estatal-el-cuchillo-nuevo-leon.html",
+   "dek": "Pocos conocen este parque ecológico de reciente apertura a sólo 130 km de Monterrey. The post Parque Estatal El Cuchillo, una playa en medio del semidesierto de Nuevo León appeared first on…",
+   "source": "México Desconocido",
+   "date": "2026-11-27",
+   "lane": "land"
+  },
+  {
    "title": "De la película \"Río\" a la vida real: nació un nuevo ejemplar de guacamayo de Spix en Brasil",
    "url": "https://www.agronegocios.co/clima/de-la-pelicula-rio-a-la-vida-real-nacio-un-nuevo-ejemplar-de-guacamayo-de-spix-en-brasil-4534307",
    "dek": "El polluelo se llama Hope, nació hace poco más de un mes y hoy pesa poco más de 350 gramos. Es alimentada cuatro veces al día y recibe cuidados las 24 horas de los profesionales del…",
@@ -1557,19 +1585,11 @@
    "lane": "culture"
   },
   {
-   "title": "Agua, crepúsculos y monstruos: una revisión de los cómics más sugerentes del tercer trimestre de 2026",
-   "url": "https://www.jotdown.es/2026/11/revision-comics-tercer-trimestre-2026/",
-   "dek": "Acometemos el tercer trimestre comiquero de 2026 con la firme convicción de que este año va a ser también uno interesante para el medio. A las habituales recuperaciones de obras de…",
-   "source": "Jot Down",
-   "date": "2026-11-23",
-   "lane": "culture"
-  },
-  {
-   "title": "Del hueco de la escalera",
-   "url": "https://www.zendalibros.com/del-hueco-de-la-escalera/",
-   "dek": "—¿Por qué dices eso, creador? —No lo sé bien. Me parece, desde lejos, que no debe de ser fácil aguantar el fracaso, y menos aguantar el éxito. —Entonces, dado que no eres nada, creador, qué…",
+   "title": "Zenda recomienda: A mis mejores amigos no los he visto nunca, de Raymond Chandler",
+   "url": "https://www.zendalibros.com/zenda-recomienda-a-mis-mejores-amigos-no-los-he-visto-nunca-de-raymond-chandler/",
+   "dek": "La propia editorial apunta, acerca del libro: “A mis mejores amigos no los he visto nunca recoge una amplísima selección de la correspondencia y la obra periodística de Raymond Chandler, y…",
    "source": "Zenda Libros",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "culture"
   },
   {
@@ -1623,19 +1643,19 @@
    "lane": "news"
   },
   {
-   "title": "「農大魂で日本を元気に」農大コミュニティーFES2026に延べ200名以上が集合",
-   "url": "https://agri.mynavi.jp/2026_11_27_626228/",
-   "dek": "2026年9月26日、東京農業大学世田谷キャンパスで「農大コミュニティーFES2026」が開催されました。特別講演には福島県郡山市で、仁井田本家18代目蔵元兼杜氏として酒造りを続ける仁井田穏彦さんと、「郡山ブランド野菜」を立ち上げ、鈴木農場・伊東種苗店を経営する鈴木光一さんが登壇。第二部には東京農業大学のOBOGや現役学生、生産者、企業関係者など100名が参加。震災から15年の…",
+   "title": "日本本土でも栽培可能！ 農家が教える、寒さに強い熱帯・亜熱帯果樹10選と失敗しない育て方",
+   "url": "https://agri.mynavi.jp/2026_11_28_623657/",
+   "dek": "熱帯果樹は、暖かい地域でしか育てられないと思っている人も多いのではないだろうか。確かに、熱帯果樹の多くは寒さに弱く、日本の冬を越すことが難しいものもある。しかし、熱帯・亜熱帯果樹の中には、意外にも寒さに強く、短時間であれば氷点下の気温にも耐えられる種類が存在する。また、同じ果樹でも品種や系統によって耐寒性が大きく異なることがある。筆者は日本熱帯果樹協会の理事として日本各地の果樹…",
    "source": "マイナビ農業",
    "date": "2026-11-27",
    "lane": "land"
   },
   {
-   "title": "夜の野外展示「チームラボ 浜離宮」：徳川将軍の日本庭園がデジタルアート空間に",
-   "url": "https://www.nippon.com/ja/articles/-/57887",
-   "dek": "国の特別史跡・特別名勝「浜離宮恩賜庭園」（東京都中央区）で12月24日まで、夜の野外アート展「チームラボ 浜離宮」が開催中。江戸時代に築かれた将軍家の日本庭園が、光と音のインタラクティブな演出によって幻想的な芸術空間へと姿を変えた。",
+   "title": "日本の半導体産業：AI時代迎え重点投資の中核に―経産省の西川和見氏に聞く",
+   "url": "https://www.nippon.com/ja/articles/-/57612",
+   "dek": "経済産業省が2021年に「半導体・デジタル産業戦略」を策定し、巨額の公費を投じて「半導体再興」に乗り出してから丸5年。AI時代の本格的な到来に伴い、半導体の重要性は増す一方だ。経済産業省の西川和見氏に、経済安全保障も含めた政府の取り組みについて聞いた。（聞き手：竹中治堅・nippon.com編集企画委員長）",
    "source": "Nippon.com",
-   "date": "2026-11-26",
+   "date": "2026-11-28",
    "lane": "culture"
   },
   {
@@ -1663,9 +1683,9 @@
    "lane": "news"
   },
   {
-   "title": "高温や低日照による減収対策に パナソニック×住友化学のBS資材「ノビテク」が挑む収量改善",
-   "url": "https://agri.mynavi.jp/2026_11_27_608492/",
-   "dek": "高温や低日照による作物の収量や品質の低下は、多くの生産者が抱える課題です。その備えとなるのが、パナソニックホールディングスと住友化学の異業種共創から生まれたバイオスティミュラント剤「ノビテク（Novitek）」。天然物であるシアノバクテリア由来の成分が作物の糖代謝を活性化し、光合成の促進と耐暑性の向上を後押しします。そのメカニズムと実証試験の手応えを両社の担当者に聞きました。",
+   "title": "「農大魂で日本を元気に」農大コミュニティーFES2026に延べ200名以上が集合",
+   "url": "https://agri.mynavi.jp/2026_11_27_626228/",
+   "dek": "2026年9月26日、東京農業大学世田谷キャンパスで「農大コミュニティーFES2026」が開催されました。特別講演には福島県郡山市で、仁井田本家18代目蔵元兼杜氏として酒造りを続ける仁井田穏彦さんと、「郡山ブランド野菜」を立ち上げ、鈴木農場・伊東種苗店を経営する鈴木光一さんが登壇。第二部には東京農業大学のOBOGや現役学生、生産者、企業関係者など100名が参加。震災から15年の…",
    "source": "マイナビ農業",
    "date": "2026-11-27",
    "lane": "land"
@@ -1673,19 +1693,19 @@
  ],
  "found_lt": [
   {
-   "title": "Nereikia nė juodojo penktadienio – vartojimo apetitu Lietuva šiemet nesiskundžia",
-   "url": "https://www.bernardinai.lt/nereikia-ne-juodojo-penktadienio-vartojimo-apetitu-lietuva-siemet-nesiskundzia/",
-   "dek": "Nepaisant paaštrėjusio infliacijos spaudimo, neapibrėžtumo ir artėjančio brangesnio šildymo sezono, Lietuvos vartotojai savo elgsenos nekeičia, o mažmeninės prekybos apyvartos sparčiai auga…",
+   "title": "Popiežius Romos parapijoje. Stebuklingojo medalikėlio Dievo Motinos šventė",
+   "url": "https://www.bernardinai.lt/popiezius-romos-parapijoje-stebuklingojo-medalikelio-dievo-motinos-svente/",
+   "dek": "Andriejaus bažnyčioje ir meldėsi kartu su parapijos bendruomene.",
    "source": "Bernardinai",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "news"
   },
   {
-   "title": "Kviečiame pasitikti šventes su Vilniaus universiteto Kultūros centru! Atraskite ką šį šventinį sezoną paruošė VU meno kolektyvai.",
-   "url": "https://mokslolietuva.lt/2026/11/kvieciame-pasitikti-sventes-su-vilniaus-universiteto-kulturos-centru-atraskite-ka-si-sventini-sezona-paruose-vu-meno-kolektyvai/",
-   "dek": "Žiema atnešė tamsesnius vakarus, bet kartu ir daugiau progų susitikti universitete. Nuo folkloro ir klasikinės muzikos iki džiazo, šokio bei istorijų …",
+   "title": "Naujas tyrimas atskleidžia, kaip šiuolaikiniai žmonės galėjo prisidėti prie neandertaliečių išnykimo",
+   "url": "https://mokslolietuva.lt/2026/11/naujas-tyrimas-atskleidzia-kaip-siuolaikiniai-zmones-galejo-prisideti-prie-neandertalieciu-isnykimo/",
+   "dek": "Paskutiniai neandertaliečiai Europoje išnyko maždaug tuo pačiu metu, kai mūsų rūšis – Homo sapiens – plito po visą žemyną. Ar …",
    "source": "Mokslo Lietuva",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "research"
   },
   {
@@ -1713,33 +1733,25 @@
    "lane": "culture"
   },
   {
-   "title": "Kanados Aukščiausiasis Teismas iš esmės palaikė Kvebeko sekuliarizmo įstatymą",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/kanados-auksciausiasis-teismas-is-esmes-palaike-kvebeko-sekuliarizmo-istatyma-57-2816512?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Kanados Aukščiausiasis Teismas penktadienį nusprendė, kad Kvebeko įstatymas, draudžiantis daugeliui valstybės pareigūnų darbe nešioti religinius simbolius, iš esmės galioja.",
+   "title": "Slaptas vardas „HiSKY“: kas padėjo griauti Krymo tiltą",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/slaptas-vardas-hisky-kas-padejo-griauti-krymo-tilta-57-2816750?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Ukrainos pajėgos šį mėnesį per ataką prieš Krymo tiltą naudojo bepiločius orlaivius su Izraelio palydovinio ryšio sistema „HiSKY“. Tai vyko tuo metu, kai buvo apribotas amerikiečių sistemos…",
    "source": "15min Kultūra",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "culture"
   },
   {
-   "title": "Filmai, pakeitę Lietuvos kino istoriją: Saulės Bliuvaitės „Akiplėša“",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3126247/filmai-pakeite-lietuvos-kino-istorija-saules-bliuvaites-akiplesa",
-   "dek": "Režisierės ir scenarijaus autorės Saulės Bliuvaitės debiutinis ilgametražis filmas „Akiplėša“ tapo vienu reikšmingiausių pastarųjų metų Lietuvos kino pasiekimų. Istorija apie dvi paaugles…",
+   "title": "„Gyvenimo geismu apdovanotas žmogus“: aktoriui Laimonui Noreikai – 100",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3127123/gyvenimo-geismu-apdovanotas-zmogus-aktoriui-laimonui-noreikai-100",
+   "dek": "Lapkričio 27-ąją sukanka šimtas metų nuo Lietuvos teatro ir kino aktoriaus Laimono Noreikos gimimo. Iki šiol žiūrovai nepamiršta ryškių aktoriaus darbų – nuo lietuvybę žadinančių personažų…",
    "source": "LRT Kultūra",
    "date": "2026-11-27",
    "lane": "culture"
   },
   {
-   "title": "Kaip atsiranda papilomos ir ką su jomis daryti?",
-   "url": "https://www.bernardinai.lt/kaip-atsiranda-papilomos-ir-ka-su-jomis-daryti/",
-   "dek": "Papilomos – taip kasdienėje kalboje dažnai vadinamos nedidelės, minkštos odos ataugėlės, mediciniškai žinomos kaip minkštosios fibromos. Tai gerybiniai odos dariniai, dažniausiai…",
-   "source": "Bernardinai",
-   "date": "2026-11-27",
-   "lane": "news"
-  },
-  {
-   "title": "Klaipėdos universiteto Botanikos sodas tvarioms šventėms paruošė 150 eglučių",
-   "url": "https://mokslolietuva.lt/2026/11/klaipedos-universiteto-botanikos-sodas-tvarioms-sventems-paruose-150-egluciu/",
-   "dek": "150 – tiek gyvų eglučių šių metų Kalėdoms paruošė Klaipėdos universiteto (KU) Botanikos sodas. Daliai jų tai jau ne pirmos …",
+   "title": "Kviečiame pasitikti šventes su Vilniaus universiteto Kultūros centru! Atraskite ką šį šventinį sezoną paruošė VU meno kolektyvai.",
+   "url": "https://mokslolietuva.lt/2026/11/kvieciame-pasitikti-sventes-su-vilniaus-universiteto-kulturos-centru-atraskite-ka-si-sventini-sezona-paruose-vu-meno-kolektyvai/",
+   "dek": "Žiema atnešė tamsesnius vakarus, bet kartu ir daugiau progų susitikti universitete. Nuo folkloro ir klasikinės muzikos iki džiazo, šokio bei istorijų …",
    "source": "Mokslo Lietuva",
    "date": "2026-11-27",
    "lane": "research"
@@ -1767,15 +1779,23 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-11-17",
    "lane": "culture"
+  },
+  {
+   "title": "Panevėžys rengia naują miesto plėtros planą, klaus gyventojų nuomonės",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/panevezys-rengia-nauja-miesto-pletros-plana-klaus-gyventoju-nuomones-56-2816744?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Panevėžio miesto savivaldybė pradeda rengti 2028–2034 metų strateginį plėtros planą, kurį kurdama numato atlikti gyventojų apklausą, organizuoti viešąsias diskusijas ir konsultacijas.",
+   "source": "15min Kultūra",
+   "date": "2026-11-28",
+   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "He Built a Robot at 12! Now He Runs an AI Startup",
-   "url": "https://thebetterindia.com/videos/he-built-a-robot-at-12-now-he-runs-an-ai-startup-12846850",
-   "dek": "At just 12, Raul John Aju built a humanoid robot called Me-bot. Today, at 16, the Kerala teenager has his own AI startup and a growing list of projects aimed at making technology more…",
+   "title": "How a Little Pink Flower Found in Arunachal’s Forests Led Scientists to Discover a New Species",
+   "url": "https://thebetterindia.com/conservation/nature/new-begonia-species-siangensis-discovery-arunachal-pradesh-himalayas-12841651",
+   "dek": "In November 2024, researchers exploring Arunachal Pradesh’s Siang River Valley came across a small flowering plant growing beside a mountain stream. With its creeping stems, dark green…",
    "source": "The Better India",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "news"
   },
   {
@@ -1787,11 +1807,11 @@
    "lane": "news"
   },
   {
-   "title": "Winter immunity, the desi way: Why a handful of nuts and dry fruits should be your daily shield?",
-   "url": "https://www.hindustantimes.com/lifestyle/health/winter-immunity-the-desi-way-why-a-handful-of-nuts-and-dry-fruits-should-be-your-daily-shield-101795784029071.html",
-   "dek": "How incorporating nuts and dried fruits into your winter diet can boost immunity by providing essential nutrients for better health and wellness.",
+   "title": "Oncologist explains how HPV can stay hidden for so long and why early screening matters even when you feel healthy",
+   "url": "https://www.hindustantimes.com/lifestyle/health/oncologist-explains-how-hpv-can-stay-hidden-for-so-long-and-why-early-screening-matters-even-when-you-feel-healthy-101795773659992.html",
+   "dek": "Most HPV infections clear on their own. Persistent infection with high-risk types is concerning, underscoring the importance of medical follow-up and screening.",
    "source": "Hindustan Times Health",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "running"
   },
   {
@@ -1827,9 +1847,9 @@
    "lane": "culture"
   },
   {
-   "title": "From Village Gatherings to Beachside Book Talks: How To Pick Your Perfect Lit Fest This Winter",
-   "url": "https://thebetterindia.com/culture/literature-festivals-india-winter-2026-2027-guide-12845624",
-   "dek": "If your idea of a good weekend involves listening to a favourite author, discovering new books or spending hours discussing stories, the next two months offer plenty to look forward to…",
+   "title": "He Built a Robot at 12! Now He Runs an AI Startup",
+   "url": "https://thebetterindia.com/videos/he-built-a-robot-at-12-now-he-runs-an-ai-startup-12846850",
+   "dek": "At just 12, Raul John Aju built a humanoid robot called Me-bot. Today, at 16, the Kerala teenager has his own AI startup and a growing list of projects aimed at making technology more…",
    "source": "The Better India",
    "date": "2026-11-27",
    "lane": "news"
