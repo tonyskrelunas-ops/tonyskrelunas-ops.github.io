@@ -18,17 +18,17 @@ Inforegión TV ya está al aire. Desde este 26 de noviembre, Inforegión present
 Nuo gruodžio 4 d. Nacionaliniame M. K. Čiurlionio dailės muziejuje (V. Putvinskio g. 55, Kaune) veiks Elžbietos Daugvilienės kūrybos paroda „Skausmo siuvėja“. Elžbieta Da  
 <https://kaunaspilnas.lt/duris-po-durio-per-istorine-trauma-atidaroma-elzbietos-daugvilienes-paroda/>
 
-**He Built a Robot at 12! Now He Runs an AI Startup** — The Better India · INDIA  
-At just 12, Raul John Aju built a humanoid robot called Me-bot. Today, at 16, the Kerala teenager has his own AI startup and a growing list of projects aimed at making te  
-<https://thebetterindia.com/videos/he-built-a-robot-at-12-now-he-runs-an-ai-startup-12846850>
+**The Untold Story of Ananya Panday’s Grandfather** — The Better India · INDIA  
+Ananya Panday’s grandfather was one of the pioneers who helped shape heart surgery in India. ❤️ Dr Sharad Panday was part of the team that performed India’s first heart t  
+<https://thebetterindia.com/videos/the-untold-story-of-ananya-pandays-grandfather-12850138>
 
 **Tibetan student Samten Choedon bags gold medal at Delhi University** — Phayul · TIBET  
 Tenzin Nyidon DHARAMSHALA, Nov. 25: A 23-year-old Tibetan student, Samten Choedon, has been awarded a prestigious Gold Medal at the University of Delhi’s 103rd Convocatio  
 <https://phayul.com/2026/11/tibetan-student-samten-choedon-bags-gold-medal-at-delhi-university/>
 
-**Homemade Gifts: 3 Easy and Affordable DIY Ideas** — Hobby Farms  
-Creating these homemade gifts is a simple and thoughtful way to show you care. The post Homemade Gifts: 3 Easy and Affordable DIY Ideas appeared first on Hobby Farms.  
-<https://www.hobbyfarms.com/homemade-gifts-easy-inexpensive/>
+**In Maine, Making Kimchi Builds Community Resilience Ahead of Winter** — Civil Eats  
+By Ben Seal • November 23, 2026A fermentation shop has adapted Korea’s communal tradition of preservation to Maine’s short seasons and available ingredients.Read the full  
+<https://civileats.com/2026/11/23/in-this-maine-shop-kimchi-builds-community-resilience-ahead-of-winter/>
 
 **Iverco, Carretero y Etesa: viejos negocios, nuevos contratos** — Agencia Ocote · ES  
 Rolando Rodríguez B.rrodriguez@prensa.com ¿Qué tienen en común la construcción y modernización de torres y líneas de electricidad con la venta de instrumentos musicales a  
@@ -42,13 +42,13 @@ Rolando Rodríguez B.rrodriguez@prensa.com ¿Qué tienen en común la construcci
 Žiema atnešė tamsesnius vakarus, bet kartu ir daugiau progų susitikti universitete. Nuo folkloro ir klasikinės muzikos iki džiazo, šokio bei istorijų …  
 <https://mokslolietuva.lt/2026/11/kvieciame-pasitikti-sventes-su-vilniaus-universiteto-kulturos-centru-atraskite-ka-si-sventini-sezona-paruose-vu-meno-kolektyvai/>
 
-**How a Little Pink Flower Found in Arunachal’s Forests Led Scientists to Discover a New Species** — The Better India · INDIA  
-In November 2024, researchers exploring Arunachal Pradesh’s Siang River Valley came across a small flowering plant growing beside a mountain stream. With its creeping ste  
-<https://thebetterindia.com/conservation/nature/new-begonia-species-siangensis-discovery-arunachal-pradesh-himalayas-12841651>
+**An overlooked policy could help recognise chemical-free farmland [Commentary]** — Mongabay India · INDIA  
+On a sloping hillside in southern Odisha’s Koraput district, Budra, a farmer grows a dense mix of finger millet (mandia), little millet (suan), niger seed, and local puls  
+<https://india.mongabay.com/2026/11/an-overlooked-policy-could-help-recognise-chemical-free-farmland-commentary/>
 
-**US panel highlights China’s moves to subvert India’s rise, including by military partnership with Pakistan** — Tibetan Review · TIBET  
-(TibetanReview.net, Nov22’26) – China is out to subvert the rise of India, one of the few powers outside the US alliances with the scale to compete with it, a key US Cong  
-<https://www.tibetanreview.net/us-panel-highlights-chinas-moves-to-subvert-indias-rise-including-by-military-partnership-with-pakistan/>
+**Tibetan arts curriculum launched to promote traditional craftsmanship and creativity** — Phayul · TIBET  
+Tenzin Nyidon DHARAMSHALA, Nov. 23: A new curriculum textbook on traditional Tibetan arts and craftsmanship, titled “Understanding Zo-Rigpa: An Invitation to See, Underst  
+<https://phayul.com/2026/11/tibetan-arts-curriculum-launched-to-promote-traditional-craftsmanship-and-creativity/>
 
 
 ---
@@ -59,9 +59,8 @@ These sources gave nothing this morning. A feed that stays on this
 list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
-- **en** · running · Canadian Running — empty
 - **en** · land · Western Horseman — unreachable
+- **es** · animals · Servindi — unreachable
 - **lt** · news · Kauno diena — unreachable
-- **tibet** · research · Buddhist Digital Resource Center — unreachable
 - **tibet** · research · — — nothing cleared the gates
 - **tibet** · culture · — — nothing cleared the gates

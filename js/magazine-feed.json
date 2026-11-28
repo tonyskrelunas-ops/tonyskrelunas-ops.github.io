@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T13:42:17",
+ "generated": "2026-11-28T19:56:48",
  "lead": null,
  "mine": [
   {
@@ -1415,6 +1415,14 @@
    "lane": "running"
   },
   {
+   "title": "This runner did 5K on the treadmill in 13:18—and wants to go faster",
+   "url": "https://runningmagazine.ca/the-scene/this-runner-did-5k-on-the-treadmill-in-1318-and-wants-to-go-faster/",
+   "dek": "Tuomas Heikkilä is the man to beat in the RUN X global treadmill championships, but he thinks he could go sub-13:10 The post This runner did 5K on the treadmill in 13:18—and wants to go…",
+   "source": "Canadian Running",
+   "date": "2026-11-27",
+   "lane": "running"
+  },
+  {
    "title": "Make a Holiday Kissing Ball With Boxwood and Herbs",
    "url": "https://www.hobbyfarms.com/boxwood-and-herb-kissing-ball-holiday-make-diy/",
    "dek": "An old holiday tradition made new again, a boxwood and herb kissing ball is said to promote health, fertility and good luck. Learn how to make your own. The post Make a Holiday Kissing Ball…",
@@ -1509,14 +1517,6 @@
    "source": "Trail Runner",
    "date": "2026-11-20",
    "lane": "running"
-  },
-  {
-   "title": "Homemade Gifts: 3 Easy and Affordable DIY Ideas",
-   "url": "https://www.hobbyfarms.com/homemade-gifts-easy-inexpensive/",
-   "dek": "Creating these homemade gifts is a simple and thoughtful way to show you care. The post Homemade Gifts: 3 Easy and Affordable DIY Ideas appeared first on Hobby Farms.",
-   "source": "Hobby Farms",
-   "date": "2026-11-23",
-   "lane": "land"
   }
  ],
  "found_es": [
@@ -1569,11 +1569,11 @@
    "lane": "land"
   },
   {
-   "title": "Comunidad quechua desarrolla un proyecto de cámaras trampa y capta los primeros osos andinos de su reserva en Perú",
-   "url": "https://es.mongabay.com/short-article/2026/11/peru-comunidad-quechua-proyecto-camaras-trampa-osos-andinos-reserva/",
-   "dek": "La conservacionista quechua Maribel Pacco lidera un proyecto de cámaras trampa para estimar la población y los movimientos de los osos en Pumataki, una reserva privada de propiedad…",
+   "title": "Julio Carrizosa Umaña, el ambientalista que contribuyó a construir el sistema de parques nacionales de Colombia",
+   "url": "https://es.mongabay.com/2026/11/julio-carrizosa-ambientalista-contribuyo-sistema-parques-nacionales-colombia/",
+   "dek": "En 2025, se registraron más de 1.2 millones de visitas en el Parque Nacional Corales del Rosario y San Bernardo, donde la gente va a nadar y bucear entre los arrecifes de coral de la costa…",
    "source": "Mongabay Latam",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "animals"
   },
   {
@@ -1693,9 +1693,9 @@
  ],
  "found_lt": [
   {
-   "title": "Popiežius Romos parapijoje. Stebuklingojo medalikėlio Dievo Motinos šventė",
-   "url": "https://www.bernardinai.lt/popiezius-romos-parapijoje-stebuklingojo-medalikelio-dievo-motinos-svente/",
-   "dek": "Andriejaus bažnyčioje ir meldėsi kartu su parapijos bendruomene.",
+   "title": "Lietuvos žurnalistų sąjungai toliau vadovaus A. Antanaitis",
+   "url": "https://www.bernardinai.lt/lietuvos-zurnalistu-sajungai-toliau-vadovaus-a-antanaitis/",
+   "dek": "Lietuvos žurnalistų sąjungos (LŽS) pirmininku šeštadienį ketverių metų kadencijai išrinktas Audrys Antanaitis. Šis sprendimas priimtas šeštadienį vykusio organizacijos XIX suvažiavimo metu…",
    "source": "Bernardinai",
    "date": "2026-11-28",
    "lane": "news"
@@ -1733,19 +1733,19 @@
    "lane": "culture"
   },
   {
-   "title": "Slaptas vardas „HiSKY“: kas padėjo griauti Krymo tiltą",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/slaptas-vardas-hisky-kas-padejo-griauti-krymo-tilta-57-2816750?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Ukrainos pajėgos šį mėnesį per ataką prieš Krymo tiltą naudojo bepiločius orlaivius su Izraelio palydovinio ryšio sistema „HiSKY“. Tai vyko tuo metu, kai buvo apribotas amerikiečių sistemos…",
+   "title": "Nemaloni naujiena iš Turkijos: ką sutarė su Rusija",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/nemaloni-naujiena-is-turkijos-ka-sutare-su-rusija-57-2816776?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Rusijos „Gazprom“ ir Turkijos valstybinė bendrovė BOTAŞ trejiems metams pratęsė gamtinių dujų tiekimo į Turkiją sutartį, išsaugodamos dabartinius tiekimo kiekius ir sąlygas.",
    "source": "15min Kultūra",
    "date": "2026-11-28",
    "lane": "culture"
   },
   {
-   "title": "„Gyvenimo geismu apdovanotas žmogus“: aktoriui Laimonui Noreikai – 100",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3127123/gyvenimo-geismu-apdovanotas-zmogus-aktoriui-laimonui-noreikai-100",
-   "dek": "Lapkričio 27-ąją sukanka šimtas metų nuo Lietuvos teatro ir kino aktoriaus Laimono Noreikos gimimo. Iki šiol žiūrovai nepamiršta ryškių aktoriaus darbų – nuo lietuvybę žadinančių personažų…",
+   "title": "Nuo asmeninių išpažinčių iki pasaulio problemų – šiuolaikinio meno paroda Kėdainiuose",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3110127/nuo-asmeniniu-ispazinciu-iki-pasaulio-problemu-siuolaikinio-meno-paroda-kedainiuose",
+   "dek": "Šie metai Kėdainiuose – šventiniai. Kėdainiai – Lietuvos kultūros sostinė, taip pat mieste esantis Janinos Monkutės-Marks muziejus-galerija mini 25 metų įkūrimo jubiliejų. Švenčių sūkuryje…",
    "source": "LRT Kultūra",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "culture"
   },
   {
@@ -1781,9 +1781,9 @@
    "lane": "culture"
   },
   {
-   "title": "Panevėžys rengia naują miesto plėtros planą, klaus gyventojų nuomonės",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/panevezys-rengia-nauja-miesto-pletros-plana-klaus-gyventoju-nuomones-56-2816744?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Panevėžio miesto savivaldybė pradeda rengti 2028–2034 metų strateginį plėtros planą, kurį kurdama numato atlikti gyventojų apklausą, organizuoti viešąsias diskusijas ir konsultacijas.",
+   "title": "Lietuvos žurnalistų sąjungai toliau vadovaus Audrys Antanaitis",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/lietuvos-zurnalistu-sajungai-toliau-vadovaus-audrys-antanaitis-56-2816778?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Lietuvos žurnalistų sąjungos (LŽS) pirmininku šeštadienį ketverių metų kadencijai išrinktas Audrys Antanaitis.",
    "source": "15min Kultūra",
    "date": "2026-11-28",
    "lane": "culture"
@@ -1791,9 +1791,9 @@
  ],
  "found_india": [
   {
-   "title": "How a Little Pink Flower Found in Arunachal’s Forests Led Scientists to Discover a New Species",
-   "url": "https://thebetterindia.com/conservation/nature/new-begonia-species-siangensis-discovery-arunachal-pradesh-himalayas-12841651",
-   "dek": "In November 2024, researchers exploring Arunachal Pradesh’s Siang River Valley came across a small flowering plant growing beside a mountain stream. With its creeping stems, dark green…",
+   "title": "The Untold Story of Ananya Panday’s Grandfather",
+   "url": "https://thebetterindia.com/videos/the-untold-story-of-ananya-pandays-grandfather-12850138",
+   "dek": "Ananya Panday’s grandfather was one of the pioneers who helped shape heart surgery in India. ❤️ Dr Sharad Panday was part of the team that performed India’s first heart transplant in 1968…",
    "source": "The Better India",
    "date": "2026-11-28",
    "lane": "news"
@@ -1847,11 +1847,11 @@
    "lane": "culture"
   },
   {
-   "title": "He Built a Robot at 12! Now He Runs an AI Startup",
-   "url": "https://thebetterindia.com/videos/he-built-a-robot-at-12-now-he-runs-an-ai-startup-12846850",
-   "dek": "At just 12, Raul John Aju built a humanoid robot called Me-bot. Today, at 16, the Kerala teenager has his own AI startup and a growing list of projects aimed at making technology more…",
+   "title": "How a Little Pink Flower Found in Arunachal’s Forests Led Scientists to Discover a New Species",
+   "url": "https://thebetterindia.com/conservation/nature/new-begonia-species-siangensis-discovery-arunachal-pradesh-himalayas-12841651",
+   "dek": "In November 2024, researchers exploring Arunachal Pradesh’s Siang River Valley came across a small flowering plant growing beside a mountain stream. With its creeping stems, dark green…",
    "source": "The Better India",
-   "date": "2026-11-27",
+   "date": "2026-11-28",
    "lane": "news"
   },
   {
@@ -1865,11 +1865,11 @@
  ],
  "found_tibet": [
   {
-   "title": "Lobga Rangzen, Gonpo Kyi and Jamyang Norbu honoured with 2026 Lhakar Awards",
-   "url": "https://phayul.com/2026/11/lobga-rangzen-gonpo-kyi-and-jamyang-norbu-honoured-with-2026-lhakar-awards/",
-   "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 27: A global grassroots network of youth and activists advocating for Tibetan independence, Students for a Free Tibet (SFT) on Wednesday announced three…",
+   "title": "Tibetan student Samten Choedon bags gold medal at Delhi University",
+   "url": "https://phayul.com/2026/11/tibetan-student-samten-choedon-bags-gold-medal-at-delhi-university/",
+   "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 25: A 23-year-old Tibetan student, Samten Choedon, has been awarded a prestigious Gold Medal at the University of Delhi’s 103rd Convocation, held on November…",
    "source": "Phayul",
-   "date": "2026-11-27",
+   "date": "2026-11-25",
    "lane": "news"
   },
   {
@@ -1889,27 +1889,19 @@
    "lane": "news"
   },
   {
-   "title": "Tibetan student Samten Choedon bags gold medal at Delhi University",
-   "url": "https://phayul.com/2026/11/tibetan-student-samten-choedon-bags-gold-medal-at-delhi-university/",
-   "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 25: A 23-year-old Tibetan student, Samten Choedon, has been awarded a prestigious Gold Medal at the University of Delhi’s 103rd Convocation, held on November…",
-   "source": "Phayul",
-   "date": "2026-11-25",
-   "lane": "news"
-  },
-  {
-   "title": "US panel highlights China’s moves to subvert India’s rise, including by military partnership with Pakistan",
-   "url": "https://www.tibetanreview.net/us-panel-highlights-chinas-moves-to-subvert-indias-rise-including-by-military-partnership-with-pakistan/",
-   "dek": "(TibetanReview.net, Nov22’26) – China is out to subvert the rise of India, one of the few powers outside the US alliances with the scale to compete with it, a key US Congressional committee…",
-   "source": "Tibetan Review",
-   "date": "2026-11-22",
-   "lane": "news"
-  },
-  {
    "title": "Tibetan arts curriculum launched to promote traditional craftsmanship and creativity",
    "url": "https://phayul.com/2026/11/tibetan-arts-curriculum-launched-to-promote-traditional-craftsmanship-and-creativity/",
    "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 23: A new curriculum textbook on traditional Tibetan arts and craftsmanship, titled “Understanding Zo-Rigpa: An Invitation to See, Understand, and Create,”…",
    "source": "Phayul",
    "date": "2026-11-23",
+   "lane": "news"
+  },
+  {
+   "title": "TYC launches ‘Flame of Unity’ campaign, to tour with martyr Lobga Rangzen’s flag across 25 Indian states",
+   "url": "https://phayul.com/2026/11/tyc-launches-flame-of-unity-campaign-to-tour-with-martyr-lobga-rangzens-flag-across-25-indian-states/",
+   "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 18: The largest pro-independence group, Tibetan Youth Congress (TYC) on Wednesday launched its “Flame of Unity” campaign in Dharamshala, with three members…",
+   "source": "Phayul",
+   "date": "2026-11-18",
    "lane": "news"
   }
  ]
