@@ -14,9 +14,9 @@ Inforegión TV ya está al aire. Desde este 26 de noviembre, Inforegión present
 この記事はgreenz peopleからのギフト（寄付）で届けられています。あなたもgreenz peopleになって、すてきな記事を誰かに届けてみませんか？ 海のない土地で、海の生き物を育てる。 陸上養殖漁業は、陸上に設けた水槽で魚介類を育てる新たなフードテックです。水質や水温を管理する設備を整えることで、工場跡地や耕作放棄地等、海から  
 <https://greenz.jp/2026/11/20/insect-technology/>
 
-**Dūris po dūrio per istorinę traumą: atidaroma Elžbietos Daugvilienės paroda** — Kaunas pilnas kultūros · LT  
-Nuo gruodžio 4 d. Nacionaliniame M. K. Čiurlionio dailės muziejuje (V. Putvinskio g. 55, Kaune) veiks Elžbietos Daugvilienės kūrybos paroda „Skausmo siuvėja“. Elžbieta Da  
-<https://kaunaspilnas.lt/duris-po-durio-per-istorine-trauma-atidaroma-elzbietos-daugvilienes-paroda/>
+**„Išėjo pas žydus agurkų laistyti – trigubai daugiau moka“: ką pasakoja Kėdainių istorija?** — LRT Kultūra · LT  
+Radvilų palaikus saugantis mauzoliejus, sovietmečiu sukapota, o vėliau atkurta išskirtinė sakykla, škotų pirklio namas – vos keletas vietų, kurias galima aplankyti Kėdain  
+<https://www.lrt.lt/naujienos/kultura/12/3066169/isejo-pas-zydus-agurku-laistyti-trigubai-daugiau-moka-ka-pasakoja-kedainiu-istorija>
 
 **Doctor explains how winter food habits can affect kidney health, cautions against loading up on fries and pickles** — Hindustan Times Health · INDIA  
 A sunny winter afternoon often feels incomplete without indulging in some flavourful pickles or namkeens; however, that is not always healthy, shares Dr Kalra.  
@@ -60,8 +60,7 @@ list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
 - **en** · land · Western Horseman — unreachable
-- **es** · animals · Servindi — unreachable
 - **lt** · news · Kauno diena — unreachable
-- **tibet** · research · Buddhist Digital Resource Center — unreachable
+- **lt** · news · — — nothing cleared the gates
 - **tibet** · research · — — nothing cleared the gates
 - **tibet** · culture · — — nothing cleared the gates
