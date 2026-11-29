@@ -498,5 +498,25 @@
    "dek": "Kai kurią dieną pabusi nusiteikęs neigiamai; tiesiog turi tokių dienų.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "the-dream-behind-everything-i-write": {
+  "es": {
+   "href": "/es/el-sueno-detras-de-todo-lo-que-escribo/",
+   "title": "El sueño detrás de todo lo que escribo",
+   "dek": "Empecé a escribir por la crisis climática y por un sueño que no dejaba de tener sobre lo que viene. Aquí está, con mis propias palabras, y el llamado en que se convirtió.",
+   "pillar": "Los libros"
+  },
+  "ja": {
+   "href": "/ja/kaku-subete-no-haigo-ni-aru-yume/",
+   "title": "私が書くすべての背後にある夢",
+   "dek": "私が書き始めたのは、気候危機と、これから来るものについて見つづけた夢のためだった。ここにそれを、私自身の言葉で記す。そして、それがなった呼びかけを。",
+   "pillar": "本"
+  },
+  "lt": {
+   "href": "/lt/sapnas-uz-visko-ka-rasau/",
+   "title": "Sapnas už visko, ką rašau",
+   "dek": "Pradėjau rašyti dėl klimato krizės ir dėl sapno, kuris vis kartodavosi, apie tai, kas laukia. Štai jis, mano paties žodžiais, ir šauksmas, kuriuo jis tapo.",
+   "pillar": "Knygos"
+  }
  }
 }
