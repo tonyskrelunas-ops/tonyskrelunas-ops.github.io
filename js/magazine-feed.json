@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T19:56:48",
+ "generated": "2026-11-29T13:42:09",
  "lead": null,
  "mine": [
   {
@@ -50,7 +50,27 @@
    "pillar": "The Books",
    "dek": "I started writing because of the climate crisis and a dream I kept having of what is to come. Here it is in my own words, and the call it became.",
    "img": "/assets/img/journal-1126/the-dream-behind-everything-i-write-1600.jpg",
-   "art": "/assets/art/japan-bridge.svg"
+   "art": "/assets/art/japan-bridge.svg",
+   "tr": {
+    "es": {
+     "href": "/es/el-sueno-detras-de-todo-lo-que-escribo/",
+     "title": "El sueño detrás de todo lo que escribo",
+     "dek": "Empecé a escribir por la crisis climática y por un sueño que no dejaba de tener sobre lo que viene. Aquí está, con mis propias palabras, y el llamado en que se convirtió.",
+     "pillar": "Los libros"
+    },
+    "ja": {
+     "href": "/ja/kaku-subete-no-haigo-ni-aru-yume/",
+     "title": "私が書くすべての背後にある夢",
+     "dek": "私が書き始めたのは、気候危機と、これから来るものについて見つづけた夢のためだった。ここにそれを、私自身の言葉で記す。そして、それがなった呼びかけを。",
+     "pillar": "本"
+    },
+    "lt": {
+     "href": "/lt/sapnas-uz-visko-ka-rasau/",
+     "title": "Sapnas už visko, ką rašau",
+     "dek": "Pradėjau rašyti dėl klimato krizės ir dėl sapno, kuris vis kartodavosi, apie tai, kas laukia. Štai jis, mano paties žodžiais, ir šauksmas, kuriuo jis tapo.",
+     "pillar": "Knygos"
+    }
+   }
   },
   {
    "slug": "the-5k-i-meant-to-jog",
@@ -1431,11 +1451,11 @@
    "lane": "land"
   },
   {
-   "title": "The 9 Best Flowers and Vegetables to Winter Sow",
-   "url": "https://modernfarmer.com/2026/11/winter-sow/",
-   "dek": "For farms in colder areas, starting seeds in time for the spring market requires a significant amount of time and indoor space. Winter sowing is a method that can be done outdoors and gives…",
+   "title": "17 Vegetables That Can Survive Winter Frost and Snow",
+   "url": "https://modernfarmer.com/2026/11/winter-vegetables/",
+   "dek": "Frost and snow don't have to shut down your garden. These 17 cold-hardy vegetables can keep you harvesting well into winter. All you need is a little planning and protection. The post 17…",
    "source": "Modern Farmer",
-   "date": "2026-11-23",
+   "date": "2026-11-29",
    "lane": "land"
   },
   {
@@ -1585,11 +1605,11 @@
    "lane": "culture"
   },
   {
-   "title": "Zenda recomienda: A mis mejores amigos no los he visto nunca, de Raymond Chandler",
-   "url": "https://www.zendalibros.com/zenda-recomienda-a-mis-mejores-amigos-no-los-he-visto-nunca-de-raymond-chandler/",
-   "dek": "La propia editorial apunta, acerca del libro: “A mis mejores amigos no los he visto nunca recoge una amplísima selección de la correspondencia y la obra periodística de Raymond Chandler, y…",
+   "title": "Zenda recomienda: Una corte de armonía rota, de Sarah J. Maas",
+   "url": "https://www.zendalibros.com/zenda-recomienda-una-corte-de-armonia-rota-de-sarah-j-maas/",
+   "dek": "La editorial apunta, a propósito del libro: “En lo más profundo del continente, Koschei el Inmortal está inquieto. Aunque lleva milenios atrapado en un lago, el rumor de su regreso se…",
    "source": "Zenda Libros",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "lane": "culture"
   },
   {
@@ -1635,14 +1655,6 @@
    "lane": "news"
   },
   {
-   "title": "音楽家の子育て歳時記。〜天川の風にフルートの音色をのせて〜(奈良県天川村洞川温泉)",
-   "url": "https://sotokoto-online.jp/sotokoto_pen_club/27281",
-   "dek": "秋の夜空と、リビングの小さなお月見 すっかり秋の空気が馴染んできた10月。夜風がひんやりと心地よく、ふと見上げる夜空がひときわ高く澄み渡る美しい季節です。日本では古くから、9月の中秋の名月だけでなく10月のこの「後の月 […]",
-   "source": "ソトコト",
-   "date": "2026-10-29",
-   "lane": "news"
-  },
-  {
    "title": "日本本土でも栽培可能！ 農家が教える、寒さに強い熱帯・亜熱帯果樹10選と失敗しない育て方",
    "url": "https://agri.mynavi.jp/2026_11_28_623657/",
    "dek": "熱帯果樹は、暖かい地域でしか育てられないと思っている人も多いのではないだろうか。確かに、熱帯果樹の多くは寒さに弱く、日本の冬を越すことが難しいものもある。しかし、熱帯・亜熱帯果樹の中には、意外にも寒さに強く、短時間であれば氷点下の気温にも耐えられる種類が存在する。また、同じ果樹でも品種や系統によって耐寒性が大きく異なることがある。筆者は日本熱帯果樹協会の理事として日本各地の果樹…",
@@ -1656,14 +1668,6 @@
    "dek": "経済産業省が2021年に「半導体・デジタル産業戦略」を策定し、巨額の公費を投じて「半導体再興」に乗り出してから丸5年。AI時代の本格的な到来に伴い、半導体の重要性は増す一方だ。経済産業省の西川和見氏に、経済安全保障も含めた政府の取り組みについて聞いた。（聞き手：竹中治堅・nippon.com編集企画委員長）",
    "source": "Nippon.com",
    "date": "2026-11-28",
-   "lane": "culture"
-  },
-  {
-   "title": "〈フリッツ・ハンセン〉と〈シュタイン〉が初コラボ。生活の中で完成する、タイムレスなデザイン。",
-   "url": "https://casabrutus.com/categories/design/496862",
-   "dek": "デンマークの名門〈フリッツ・ハンセン〉と、デザイナー・浅川喜一朗が手がけるファッションブランド〈シュタイン〉が初のコラボレーション。名作《セブンチェア》と《ドットスツール》が生まれ変わる。発売開始は2026年11月25日。12月20日まで、伊勢丹新宿店での店頭販売も行います。",
-   "source": "Casa Brutus",
-   "date": "2026-11-25",
    "lane": "culture"
   },
   {
@@ -1689,15 +1693,79 @@
    "source": "マイナビ農業",
    "date": "2026-11-27",
    "lane": "land"
+  },
+  {
+   "title": "夜の野外展示「チームラボ 浜離宮」：徳川将軍の日本庭園がデジタルアート空間に",
+   "url": "https://www.nippon.com/ja/articles/-/57887",
+   "dek": "国の特別史跡・特別名勝「浜離宮恩賜庭園」（東京都中央区）で12月24日まで、夜の野外アート展「チームラボ 浜離宮」が開催中。江戸時代に築かれた将軍家の日本庭園が、光と音のインタラクティブな演出によって幻想的な芸術空間へと姿を変えた。",
+   "source": "Nippon.com",
+   "date": "2026-11-26",
+   "lane": "culture"
+  },
+  {
+   "title": "【12/4締切】脱炭素を環境部署だけの仕事にしない。関東環境局が「まちゴト脱炭素デザイン会議」の実施自治体を募集",
+   "url": "https://ideasforgood.jp/2026/11/23/machigoto-design/",
+   "dek": "【12/4締切】脱炭素は、防災や観光、産業誘致など、地域の魅力を高める手段にもなります。部署を越え、部署を越えて、まちの脱炭素の未来を描く「まちゴト脱炭素デザイン会議」を募集地域で開催します。 The post 【12/4締切】脱炭素を環境部署だけの仕事にしない。関東環境局が「まちゴト脱炭素デザイン会議」の実施自治体を募集 first appeared on IDEAS…",
+   "source": "IDEAS FOR GOOD",
+   "date": "2026-11-23",
+   "lane": "news"
   }
  ],
  "found_lt": [
   {
-   "title": "Lietuvos žurnalistų sąjungai toliau vadovaus A. Antanaitis",
-   "url": "https://www.bernardinai.lt/lietuvos-zurnalistu-sajungai-toliau-vadovaus-a-antanaitis/",
-   "dek": "Lietuvos žurnalistų sąjungos (LŽS) pirmininku šeštadienį ketverių metų kadencijai išrinktas Audrys Antanaitis. Šis sprendimas priimtas šeštadienį vykusio organizacijos XIX suvažiavimo metu…",
+   "title": "Arkivyskupas K. Kėvalas apie pal. Jurgį Matulaitį: meilė Tėvynei ir ištikimybė Bažnyčiai viena kitą stiprino",
+   "url": "https://www.bernardinai.lt/arkivyskupas-k-kevalas-apie-pal-jurgi-matulaiti-meile-tevynei-ir-istikimybe-baznyciai-viena-kita-stiprino/",
+   "dek": "Pirmasis advento sekmadienis Bažnyčioje žymi naujų liturginių metų pradžią, o šiemet ši data sutampa su dar dviem reikšmingomis sukaktimis – pradedami Palaimintojo arkivyskupo Jurgio…",
    "source": "Bernardinai",
+   "date": "2026-11-29",
+   "lane": "news"
+  },
+  {
+   "title": "Iš ko susideda mintis? Kodėl žmogaus sąmonė gali būti nepasiekiama dirbtiniam intelektui",
+   "url": "https://mokslolietuva.lt/2026/11/is-ko-susideda-mintis-kodel-zmogaus-samone-gali-buti-nepasiekiama-dirbtiniam-intelektui/",
+   "dek": "Nauja teorija teigia, kad smegenys gali koduoti ir atkurti prisiminimus cheminiu būdu, o ne vien remdamosios elektriniais signalais. Tyrėjai siūlo …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-11-29",
+   "lane": "research"
+  },
+  {
+   "title": "Neužtenka aptikti parazitą – svarbu žinoti, ar jis dar gyvybingas: Lietuvos mokslininkai išbandė naują tyrimo metodą (dr. Agnė Baranauskaitė-Lengvinie",
+   "url": "https://gamtostyrimai.lt/neuztenka-aptikti-parazita-svarbu-zinoti-ar-jis-dar-gyvybingas-lietuvos-mokslininkai-isbande-nauja-tyrimo-metoda-dr-agne-baranauskaite-lengviniene/",
+   "dek": "The post Neužtenka aptikti parazitą – svarbu žinoti, ar jis dar gyvybingas: Lietuvos mokslininkai išbandė naują tyrimo metodą (dr. Agnė Baranauskaitė-Lengvinienė) appeared first on Gamtos…",
+   "source": "Gamtos tyrimai",
+   "date": "2026-11-26",
+   "lane": "animals"
+  },
+  {
+   "title": "Pokalbių klube „Kaunas pilnas“ – apie besikeičiančius, bet visuomet reikalingus kasdienybės ritualus (nauja laida)",
+   "url": "https://kaunaspilnas.lt/pokalbiu-klube-kaunas-pilnas-apie-besikeiciancius-bet-visuomet-reikalingus-kasdienybes-ritualus-nauja-laida/",
+   "dek": "Kūčios su sušiais, bėgimas į keramikos dirbtuves po dvylikos valandų prie kompiuterio ir amžinas kaltės jausmas, kad nesi pakankamai „gera savo versija“: pažįstama būsena? Prasidedant…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-11-29",
+   "lane": "culture"
+  },
+  {
+   "title": "Lietuvos nacionalinio muziejaus rinkinius papildė 7000 unikalių Lietuvos nepriklausomybės atkūrimo negatyvų kolekcija",
+   "url": "https://lnm.lt/aktualijos/lietuvos-nacionalinio-muziejaus-rinkinius-papilde-7000-unikaliu-lietuvos-nepriklausomybes-atkurimo-negatyvu-kolekcija/",
+   "dek": "Lietuvos nacionalinis muziejus (LNM) įsigijo 7000 fotografų Zenono Nekrošiaus ir Virgilijaus Usinavičiaus negatyvų, kuriuose įamžinti svarbiausi Lietuvos nepriklausomybės atkūrimo ir…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-11-24",
+   "lane": "culture"
+  },
+  {
+   "title": "Nuo asmeninių išpažinčių iki pasaulio problemų – šiuolaikinio meno paroda Kėdainiuose",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3110127/nuo-asmeniniu-ispazinciu-iki-pasaulio-problemu-siuolaikinio-meno-paroda-kedainiuose",
+   "dek": "Šie metai Kėdainiuose – šventiniai. Kėdainiai – Lietuvos kultūros sostinė, taip pat mieste esantis Janinos Monkutės-Marks muziejus-galerija mini 25 metų įkūrimo jubiliejų. Švenčių sūkuryje…",
+   "source": "LRT Kultūra",
    "date": "2026-11-28",
+   "lane": "culture"
+  },
+  {
+   "title": "1944 m. nacių pagrobto J. Buračo paveikslo „Lietuvos vartai į jūras“ atkūrimo istorija",
+   "url": "https://www.bernardinai.lt/1944-m-naciu-pagrobto-j-buraco-paveikslo-lietuvos-vartai-i-juras-atkurimo-istorija/",
+   "dek": "Šių metų rugsėjį Klaipėdoje, „Memelio miesto“ kvartalo verslo centre „Hanza“, visuomenei buvo pristatytas klaipėdiečio dailininko Rodiono Petrovo atkurtas 1944 m. nacių pagrobtas Jono…",
+   "source": "Bernardinai",
+   "date": "2026-11-29",
    "lane": "news"
   },
   {
@@ -1709,9 +1777,9 @@
    "lane": "research"
   },
   {
-   "title": "Neužtenka aptikti parazitą – svarbu žinoti, ar jis dar gyvybingas: Lietuvos mokslininkai išbandė naują tyrimo metodą (dr. Agnė Baranauskaitė-Lengvinie",
-   "url": "https://gamtostyrimai.lt/neuztenka-aptikti-parazita-svarbu-zinoti-ar-jis-dar-gyvybingas-lietuvos-mokslininkai-isbande-nauja-tyrimo-metoda-dr-agne-baranauskaite-lengviniene/",
-   "dek": "The post Neužtenka aptikti parazitą – svarbu žinoti, ar jis dar gyvybingas: Lietuvos mokslininkai išbandė naują tyrimo metodą (dr. Agnė Baranauskaitė-Lengvinienė) appeared first on Gamtos…",
+   "title": "Projekto AQUAEra partnerių susitikimas Madride",
+   "url": "https://gamtostyrimai.lt/projekto-aquaera-partneriu-susitikimas-madride/",
+   "dek": "2026 m. lapkričio 2–7 d. INIA-CSIC (Madridas, Ispanija) vyko projekto „AQUAEra“ (Nr. S-WATER4ALL-26-1) partnerių susitikimas, kuriame dalyvavo VMTI Gamtos tyrimų centro tyrėjai dr. L…",
    "source": "Gamtos tyrimai",
    "date": "2026-11-26",
    "lane": "animals"
@@ -1725,54 +1793,6 @@
    "lane": "culture"
   },
   {
-   "title": "Lietuvos nacionalinio muziejaus rinkinius papildė 7000 unikalių Lietuvos nepriklausomybės atkūrimo negatyvų kolekcija",
-   "url": "https://lnm.lt/aktualijos/lietuvos-nacionalinio-muziejaus-rinkinius-papilde-7000-unikaliu-lietuvos-nepriklausomybes-atkurimo-negatyvu-kolekcija/",
-   "dek": "Lietuvos nacionalinis muziejus (LNM) įsigijo 7000 fotografų Zenono Nekrošiaus ir Virgilijaus Usinavičiaus negatyvų, kuriuose įamžinti svarbiausi Lietuvos nepriklausomybės atkūrimo ir…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-11-24",
-   "lane": "culture"
-  },
-  {
-   "title": "Nemaloni naujiena iš Turkijos: ką sutarė su Rusija",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/nemaloni-naujiena-is-turkijos-ka-sutare-su-rusija-57-2816776?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Rusijos „Gazprom“ ir Turkijos valstybinė bendrovė BOTAŞ trejiems metams pratęsė gamtinių dujų tiekimo į Turkiją sutartį, išsaugodamos dabartinius tiekimo kiekius ir sąlygas.",
-   "source": "15min Kultūra",
-   "date": "2026-11-28",
-   "lane": "culture"
-  },
-  {
-   "title": "Nuo asmeninių išpažinčių iki pasaulio problemų – šiuolaikinio meno paroda Kėdainiuose",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3110127/nuo-asmeniniu-ispazinciu-iki-pasaulio-problemu-siuolaikinio-meno-paroda-kedainiuose",
-   "dek": "Šie metai Kėdainiuose – šventiniai. Kėdainiai – Lietuvos kultūros sostinė, taip pat mieste esantis Janinos Monkutės-Marks muziejus-galerija mini 25 metų įkūrimo jubiliejų. Švenčių sūkuryje…",
-   "source": "LRT Kultūra",
-   "date": "2026-11-28",
-   "lane": "culture"
-  },
-  {
-   "title": "Kviečiame pasitikti šventes su Vilniaus universiteto Kultūros centru! Atraskite ką šį šventinį sezoną paruošė VU meno kolektyvai.",
-   "url": "https://mokslolietuva.lt/2026/11/kvieciame-pasitikti-sventes-su-vilniaus-universiteto-kulturos-centru-atraskite-ka-si-sventini-sezona-paruose-vu-meno-kolektyvai/",
-   "dek": "Žiema atnešė tamsesnius vakarus, bet kartu ir daugiau progų susitikti universitete. Nuo folkloro ir klasikinės muzikos iki džiazo, šokio bei istorijų …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-11-27",
-   "lane": "research"
-  },
-  {
-   "title": "Projekto AQUAEra partnerių susitikimas Madride",
-   "url": "https://gamtostyrimai.lt/projekto-aquaera-partneriu-susitikimas-madride/",
-   "dek": "2026 m. lapkričio 2–7 d. INIA-CSIC (Madridas, Ispanija) vyko projekto „AQUAEra“ (Nr. S-WATER4ALL-26-1) partnerių susitikimas, kuriame dalyvavo VMTI Gamtos tyrimų centro tyrėjai dr. L…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-11-26",
-   "lane": "animals"
-  },
-  {
-   "title": "„Mountainside“ – 30 metų rokenrolo: pristato naują singlą ir kviečia į jubiliejinį koncertą",
-   "url": "https://kaunaspilnas.lt/mountainside-30-metu-rokenrolo-pristato-nauja-singla-ir-kviecia-i-jubiliejini-koncerta/",
-   "dek": "Į vieno muzikinio žanro rėmus netelpanti alternatyviosios scenos grupė „Mountainside“ šiemet švenčia jubiliejų – 30 metų nepertraukiamo rokenrolo. Ir tai darys tradiciškai – koncerte. Jame…",
-   "source": "Kaunas pilnas kultūros",
-   "date": "2026-11-27",
-   "lane": "culture"
-  },
-  {
    "title": "Lietuvos nacionalinis muziejus kviečia atrasti veltinio istoriją",
    "url": "https://lnm.lt/aktualijos/lietuvos-nacionalinis-muziejus-kviecia-atrasti-veltinio-istorija/",
    "dek": "Gruodžio 2 d. 18 val. Lietuvos nacionalinio muziejaus Senajame arsenale (Arsenalo g. 3, Vilnius) bus atidaroma nauja paroda „Susivėlę radiniai“. Ji kvies atrasti veltinio istoriją ir…",
@@ -1781,21 +1801,21 @@
    "lane": "culture"
   },
   {
-   "title": "Lietuvos žurnalistų sąjungai toliau vadovaus Audrys Antanaitis",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/lietuvos-zurnalistu-sajungai-toliau-vadovaus-audrys-antanaitis-56-2816778?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Lietuvos žurnalistų sąjungos (LŽS) pirmininku šeštadienį ketverių metų kadencijai išrinktas Audrys Antanaitis.",
-   "source": "15min Kultūra",
-   "date": "2026-11-28",
+   "title": "Filmai, pakeitę Lietuvos kino istoriją: Saulės Bliuvaitės „Akiplėša“",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3126247/filmai-pakeite-lietuvos-kino-istorija-saules-bliuvaites-akiplesa",
+   "dek": "Režisierės ir scenarijaus autorės Saulės Bliuvaitės debiutinis ilgametražis filmas „Akiplėša“ tapo vienu reikšmingiausių pastarųjų metų Lietuvos kino pasiekimų. Istorija apie dvi paaugles…",
+   "source": "LRT Kultūra",
+   "date": "2026-11-27",
    "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "The Untold Story of Ananya Panday’s Grandfather",
-   "url": "https://thebetterindia.com/videos/the-untold-story-of-ananya-pandays-grandfather-12850138",
-   "dek": "Ananya Panday’s grandfather was one of the pioneers who helped shape heart surgery in India. ❤️ Dr Sharad Panday was part of the team that performed India’s first heart transplant in 1968…",
+   "title": "Want To Turn Your Village Home Into a Homestay? 7 Tips From a Filmmaker Who Has Hosted 1700 Guests",
+   "url": "https://thebetterindia.com/sustainability/how-to-start-rural-homestay-india-investment-cost-profit-konkan-jambhrun-trails-12846273",
+   "dek": "Imagine growing up in a village where the water that reaches your home flows through channels built 400 years ago, where centuries-old temples are part of your everyday surroundings, and…",
    "source": "The Better India",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "lane": "news"
   },
   {
@@ -1807,11 +1827,11 @@
    "lane": "news"
   },
   {
-   "title": "Oncologist explains how HPV can stay hidden for so long and why early screening matters even when you feel healthy",
-   "url": "https://www.hindustantimes.com/lifestyle/health/oncologist-explains-how-hpv-can-stay-hidden-for-so-long-and-why-early-screening-matters-even-when-you-feel-healthy-101795773659992.html",
-   "dek": "Most HPV infections clear on their own. Persistent infection with high-risk types is concerning, underscoring the importance of medical follow-up and screening.",
+   "title": "Doctor explains how winter food habits can affect kidney health, cautions against loading up on fries and pickles",
+   "url": "https://www.hindustantimes.com/lifestyle/health/doctor-explains-how-winter-food-habits-can-affect-kidney-health-cautions-against-loading-up-on-fries-and-pickles-101795939980414.html",
+   "dek": "A sunny winter afternoon often feels incomplete without indulging in some flavourful pickles or namkeens; however, that is not always healthy, shares Dr Kalra.",
    "source": "Hindustan Times Health",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "lane": "running"
   },
   {
@@ -1847,9 +1867,9 @@
    "lane": "culture"
   },
   {
-   "title": "How a Little Pink Flower Found in Arunachal’s Forests Led Scientists to Discover a New Species",
-   "url": "https://thebetterindia.com/conservation/nature/new-begonia-species-siangensis-discovery-arunachal-pradesh-himalayas-12841651",
-   "dek": "In November 2024, researchers exploring Arunachal Pradesh’s Siang River Valley came across a small flowering plant growing beside a mountain stream. With its creeping stems, dark green…",
+   "title": "The Untold Story of Ananya Panday’s Grandfather",
+   "url": "https://thebetterindia.com/videos/the-untold-story-of-ananya-pandays-grandfather-12850138",
+   "dek": "Ananya Panday’s grandfather was one of the pioneers who helped shape heart surgery in India. ❤️ Dr Sharad Panday was part of the team that performed India’s first heart transplant in 1968…",
    "source": "The Better India",
    "date": "2026-11-28",
    "lane": "news"
