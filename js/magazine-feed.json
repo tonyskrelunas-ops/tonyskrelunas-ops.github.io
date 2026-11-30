@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T20:26:18",
+ "generated": "2026-11-30T13:42:08",
  "lead": null,
  "mine": [
   {
@@ -40,7 +40,27 @@
    "pillar": "Human Resilience",
    "dek": "You're taught that your home is with you.",
    "img": "/assets/img/journal-1127/what-the-navigators-were-not-allowed-to-miss-1600.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/lo-que-los-navegantes-no-podian-extranar/",
+     "title": "Lo que los navegantes no podían extrañar",
+     "dek": "Te enseñan que tu hogar va contigo.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/kokaisha-ga-koishigatte-wa-naranakatta-mono/",
+     "title": "航海者たちが恋しがってはならなかったもの",
+     "dek": "家は自分とともにある、と教えられる。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/ko-navigatoriams-nebuvo-leista-ilgetis/",
+     "title": "Ko navigatoriams nebuvo leista ilgėtis",
+     "dek": "Tave moko, kad tavo namai yra su tavimi.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-dream-behind-everything-i-write",
@@ -1395,11 +1415,11 @@
  ],
  "found": [
   {
-   "title": "Two of World’s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
-   "url": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
-   "dek": "The world’s largest and 3rd-largest rice producers have banned an agricultural pesticide linked with cell toxicity and suicide. The decision earned praise from the World Health…",
+   "title": "Tiny Vibrations Harnessed Inside Airplane Wings Could ‘Dramatically’ Cut Fuel Consumption",
+   "url": "https://www.goodnewsnetwork.org/tiny-vibrations-harnessed-inside-airplane-wings-could-dramatically-cut-fuel-cost/",
+   "dek": "A passenger jet soars across the sky at 640 mph, its wings pummeled with wind and turbulence, challenging the plane’s operation and efficiency. Now, research at the University of Colorado…",
    "source": "Good News Network",
-   "date": "2026-11-27",
+   "date": "2026-11-29",
    "lane": "news"
   },
   {
@@ -1419,11 +1439,11 @@
    "lane": "research"
   },
   {
-   "title": "Best Trail Running Shoes of 2026",
-   "url": "https://www.irunfar.com/best-trail-running-shoes",
-   "dek": "The post Best Trail Running Shoes of 2026 appeared first on iRunFar. We've tested 100+ models to find the 9 best trail running shoes of 2026. See our top picks from Nike, Hoka, Altra…",
+   "title": "This Week In Running: November 30, 2026",
+   "url": "https://www.irunfar.com/this-week-in-running-november-30-2026",
+   "dek": "The post This Week In Running: November 30, 2026 appeared first on iRunFar. This Week in Running’s trail and ultra recap for November 30, 2026. This Week In Running: November 30, 2026 by…",
    "source": "iRunFar",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "lane": "running"
   },
   {
@@ -1475,11 +1495,11 @@
    "lane": "animals"
   },
   {
-   "title": "What kind of wealth do Borneo’s ancient rainforests hold?",
-   "url": "https://news.mongabay.com/short-article/2026/11/what-kind-of-wealth-do-borneos-ancient-rainforests-hold/",
-   "dek": "What kind of wealth do Borneo’s ancient rainforests hold? Industries such as logging and palm oil have generated vast monetary wealth for some. But for the Indigenous communities who call…",
+   "title": "New-to-science deep-sea shark species found in Indian Ocean",
+   "url": "https://news.mongabay.com/short-article/2026/11/new-to-science-deep-sea-shark-species-found-in-indian-ocean/",
+   "dek": "Scientists have formally described a new-to-science species of deep-sea shark inhabiting the waters of the Indian Ocean. According to a scientific report published in the Records of the…",
    "source": "Mongabay",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "lane": "animals"
   },
   {
@@ -1491,19 +1511,19 @@
    "lane": "culture"
   },
   {
-   "title": "Looking for a Gift for a Curious Kid? These Ten STEM Toys Make Engineering Fun",
-   "url": "https://www.smithsonianmag.com/innovation/looking-for-a-gift-for-a-curious-kid-these-ten-stem-toys-make-engineering-fun-180989948/",
-   "dek": "A team of students and faculty at Purdue University released their annual gift guide, featuring a range of toys and books that foster creativity and provide hands-on education",
+   "title": "The U.S. Forest Service Just Published Three Documents Detailing Supposed Sightings of Bigfoot Over 62 Years. What's Behind the Release?",
+   "url": "https://www.smithsonianmag.com/smart-news/the-us-forest-service-just-published-three-bigfoot-documents-detailing-supposed-sightings-over-62-years-whats-behind-the-release-180989949/",
+   "dek": "The agency uploaded the \"Bigfoot/Sasquatch Records\" without fanfare to its Freedom of Information Act Reading Room site, under a subheading that reads \"Frequently requested records\"",
    "source": "Smithsonian",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "lane": "culture"
   },
   {
-   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-   "dek": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
+   "title": "Two of World’s Largest Rice Producers Ban Toxic Pesticide Linked to Suicide",
+   "url": "https://www.goodnewsnetwork.org/2-of-the-worlds-largest-rice-producers-ban-toxic-pesticide-linked-to-suicide/",
+   "dek": "The world’s largest and 3rd-largest rice producers have banned an agricultural pesticide linked with cell toxicity and suicide. The decision earned praise from the World Health…",
    "source": "Good News Network",
-   "date": "2026-11-26",
+   "date": "2026-11-27",
    "lane": "news"
   },
   {
@@ -1523,9 +1543,9 @@
    "lane": "research"
   },
   {
-   "title": "Mental Health Is Not Mental Performance",
-   "url": "https://www.irunfar.com/mental-health-is-not-mental-performance",
-   "dek": "The post Mental Health Is Not Mental Performance appeared first on iRunFar. Mental health and mental performance in trail running are different, and understanding the dividing line is…",
+   "title": "Best Trail Running Shoes of 2026",
+   "url": "https://www.irunfar.com/best-trail-running-shoes",
+   "dek": "The post Best Trail Running Shoes of 2026 appeared first on iRunFar. We've tested 100+ models to find the 9 best trail running shoes of 2026. See our top picks from Nike, Hoka, Altra…",
    "source": "iRunFar",
    "date": "2026-11-27",
    "lane": "running"
@@ -1581,11 +1601,11 @@
    "lane": "land"
   },
   {
-   "title": "De la película \"Río\" a la vida real: nació un nuevo ejemplar de guacamayo de Spix en Brasil",
-   "url": "https://www.agronegocios.co/clima/de-la-pelicula-rio-a-la-vida-real-nacio-un-nuevo-ejemplar-de-guacamayo-de-spix-en-brasil-4534307",
-   "dek": "El polluelo se llama Hope, nació hace poco más de un mes y hoy pesa poco más de 350 gramos. Es alimentada cuatro veces al día y recibe cuidados las 24 horas de los profesionales del…",
+   "title": "Rusia prohibirá las exportaciones de trigo, un alimento clave, para proteger el suministro",
+   "url": "https://www.agronegocios.co/agricultura/rusia-prohibira-las-exportaciones-de-trigo-un-alimento-clave-para-proteger-el-suministro-4536476",
+   "dek": "La restricción durará seis meses y entrará en vigor un día después de la publicación oficial del decreto, informó el gobierno el viernes",
    "source": "Agronegocios",
-   "date": "2026-11-26",
+   "date": "2026-11-29",
    "lane": "land"
   },
   {
@@ -1602,14 +1622,6 @@
    "dek": "El recinto de Chapultepec acaba de obtener el primer lugar de The World’s 100 Best Museums 2026/27. Inaugurado en 1964, el proyecto de Pedro Ramírez Vázquez convirtió la arquitectura…",
    "source": "Local.mx",
    "date": "2026-11-25",
-   "lane": "culture"
-  },
-  {
-   "title": "Zenda recomienda: Una corte de armonía rota, de Sarah J. Maas",
-   "url": "https://www.zendalibros.com/zenda-recomienda-una-corte-de-armonia-rota-de-sarah-j-maas/",
-   "dek": "La editorial apunta, a propósito del libro: “En lo más profundo del continente, Koschei el Inmortal está inquieto. Aunque lleva milenios atrapado en un lago, el rumor de su regreso se…",
-   "source": "Zenda Libros",
-   "date": "2026-11-29",
    "lane": "culture"
   },
   {
@@ -1635,15 +1647,23 @@
    "source": "Inforegión",
    "date": "2026-11-26",
    "lane": "news"
+  },
+  {
+   "title": "Puerto Escondido, la reserva mexicana que protege una de las olas de surf más poderosas del mundo, busca reconocimiento oficial",
+   "url": "https://es.mongabay.com/2026/11/mexico-puerto-escondido-reserva-olas-surf-busca-reconocimiento-oficial/",
+   "dek": "Al sur del océano Pacífico, una tormenta sopla con fuerza. Parte de su energía escapa y viaja por miles de kilómetros a través del agua. Forma una ola que se organiza hasta alcanzar la…",
+   "source": "Mongabay Latam",
+   "date": "2026-11-29",
+   "lane": "animals"
   }
  ],
  "found_ja": [
   {
-   "title": "それでもなお、対話を続けるために。Liquitousがデジタル技術で育てる、民主主義への「関わりしろ」",
-   "url": "https://ideasforgood.jp/2026/11/27/liquitous-interview/",
-   "dek": "たとえすべてを分かり合えないとしても、どんな他者とも「対話できる状態」であること。その余地が消えるとき、民主主義は私たちの手を離れてしまうのかもしれません。自治体や企業とともに、その可能性を守り、デジタル技術を用いて現代向けにアップデートする株式会社Liquitous代表の栗本さん、そして同社と共に実践する京都府長岡京市の担当者を取材しました。 The post…",
+   "title": "医療の質と環境配慮は両立できるか。フィリップスが30年以上続ける「エコデザイン」",
+   "url": "https://ideasforgood.jp/2026/11/30/philips-ecodesign-healthcare/",
+   "dek": "医療の質と環境配慮は、どうすれば両立できるのか。1994年から製品開発に「エコデザイン」を導入してきたフィリップス。MRIの長寿命化や液体ヘリウム使用量の削減、電動歯ブラシへの環境配慮素材の採用など、医療の安全性と品質を守りながら環境負荷を減らす取り組みを聞きました。 The post 医療の質と環境配慮は両立できるか。フィリップスが30年以上続ける「エコデザイン」…",
    "source": "IDEAS FOR GOOD",
-   "date": "2026-11-26",
+   "date": "2026-11-29",
    "lane": "news"
   },
   {
@@ -1655,11 +1675,11 @@
    "lane": "news"
   },
   {
-   "title": "日本本土でも栽培可能！ 農家が教える、寒さに強い熱帯・亜熱帯果樹10選と失敗しない育て方",
-   "url": "https://agri.mynavi.jp/2026_11_28_623657/",
-   "dek": "熱帯果樹は、暖かい地域でしか育てられないと思っている人も多いのではないだろうか。確かに、熱帯果樹の多くは寒さに弱く、日本の冬を越すことが難しいものもある。しかし、熱帯・亜熱帯果樹の中には、意外にも寒さに強く、短時間であれば氷点下の気温にも耐えられる種類が存在する。また、同じ果樹でも品種や系統によって耐寒性が大きく異なることがある。筆者は日本熱帯果樹協会の理事として日本各地の果樹…",
+   "title": "プランターでもポリ袋でも育つ！ 初心者向け「ミニ大根」のベランダ菜園完全ガイド",
+   "url": "https://agri.mynavi.jp/2026_11_30_626103/",
+   "dek": "ベランダの限られたスペースでも手軽に育てられ、みずみずしく美味しい大根が収穫できる「ミニ大根」。土の準備と日々のお世話のポイントさえ掴めば、初心者でも立派にプランターで育てることができます。本記事ではミニ大根の種まきから収穫までの手順と、失敗しない育て方のコツについて詳しく解説していきます。",
    "source": "マイナビ農業",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "lane": "land"
   },
   {
@@ -1671,11 +1691,11 @@
    "lane": "culture"
   },
   {
-   "title": "【12/10＠横浜】Planetary Nesting：地球に棲みなおすための芸術とデザイン。ベルリン在住アーティスト・井口奈保氏トーク＆ワークショップ",
-   "url": "https://ideasforgood.jp/2026/11/25/star-planetary-nesting/",
-   "dek": "自転車のハンドルで眠る雛鳥。私たちの暮らす場所は、ほかの生きものの住処でもあるかもしれません。12/10、ベルリン在住のアーティスト井口奈保さんを迎え、Sta.Rでトーク＆ワークショップを開催します！ The post 【12/10＠横浜】Planetary Nesting：地球に棲みなおすための芸術とデザイン。ベルリン在住アーティスト・井口奈保氏トーク＆ワークショップ…",
+   "title": "それでもなお、対話を続けるために。Liquitousがデジタル技術で育てる、民主主義への「関わりしろ」",
+   "url": "https://ideasforgood.jp/2026/11/27/liquitous-interview/",
+   "dek": "たとえすべてを分かり合えないとしても、どんな他者とも「対話できる状態」であること。その余地が消えるとき、民主主義は私たちの手を離れてしまうのかもしれません。自治体や企業とともに、その可能性を守り、デジタル技術を用いて現代向けにアップデートする株式会社Liquitous代表の栗本さん、そして同社と共に実践する京都府長岡京市の担当者を取材しました。 The post…",
    "source": "IDEAS FOR GOOD",
-   "date": "2026-11-25",
+   "date": "2026-11-26",
    "lane": "news"
   },
   {
@@ -1687,9 +1707,9 @@
    "lane": "news"
   },
   {
-   "title": "「農大魂で日本を元気に」農大コミュニティーFES2026に延べ200名以上が集合",
-   "url": "https://agri.mynavi.jp/2026_11_27_626228/",
-   "dek": "2026年9月26日、東京農業大学世田谷キャンパスで「農大コミュニティーFES2026」が開催されました。特別講演には福島県郡山市で、仁井田本家18代目蔵元兼杜氏として酒造りを続ける仁井田穏彦さんと、「郡山ブランド野菜」を立ち上げ、鈴木農場・伊東種苗店を経営する鈴木光一さんが登壇。第二部には東京農業大学のOBOGや現役学生、生産者、企業関係者など100名が参加。震災から15年の…",
+   "title": "日本本土でも栽培可能！ 農家が教える、寒さに強い熱帯・亜熱帯果樹10選と失敗しない育て方",
+   "url": "https://agri.mynavi.jp/2026_11_28_623657/",
+   "dek": "熱帯果樹は、暖かい地域でしか育てられないと思っている人も多いのではないだろうか。確かに、熱帯果樹の多くは寒さに弱く、日本の冬を越すことが難しいものもある。しかし、熱帯・亜熱帯果樹の中には、意外にも寒さに強く、短時間であれば氷点下の気温にも耐えられる種類が存在する。また、同じ果樹でも品種や系統によって耐寒性が大きく異なることがある。筆者は日本熱帯果樹協会の理事として日本各地の果樹…",
    "source": "マイナビ農業",
    "date": "2026-11-27",
    "lane": "land"
@@ -1703,29 +1723,37 @@
    "lane": "culture"
   },
   {
-   "title": "【12/4締切】脱炭素を環境部署だけの仕事にしない。関東環境局が「まちゴト脱炭素デザイン会議」の実施自治体を募集",
-   "url": "https://ideasforgood.jp/2026/11/23/machigoto-design/",
-   "dek": "【12/4締切】脱炭素は、防災や観光、産業誘致など、地域の魅力を高める手段にもなります。部署を越え、部署を越えて、まちの脱炭素の未来を描く「まちゴト脱炭素デザイン会議」を募集地域で開催します。 The post 【12/4締切】脱炭素を環境部署だけの仕事にしない。関東環境局が「まちゴト脱炭素デザイン会議」の実施自治体を募集 first appeared on IDEAS…",
+   "title": "【12/10＠横浜】Planetary Nesting：地球に棲みなおすための芸術とデザイン。ベルリン在住アーティスト・井口奈保氏トーク＆ワークショップ",
+   "url": "https://ideasforgood.jp/2026/11/25/star-planetary-nesting/",
+   "dek": "自転車のハンドルで眠る雛鳥。私たちの暮らす場所は、ほかの生きものの住処でもあるかもしれません。12/10、ベルリン在住のアーティスト井口奈保さんを迎え、Sta.Rでトーク＆ワークショップを開催します！ The post 【12/10＠横浜】Planetary Nesting：地球に棲みなおすための芸術とデザイン。ベルリン在住アーティスト・井口奈保氏トーク＆ワークショップ…",
    "source": "IDEAS FOR GOOD",
-   "date": "2026-11-23",
+   "date": "2026-11-25",
    "lane": "news"
   }
  ],
  "found_lt": [
   {
-   "title": "Iš ko susideda mintis? Kodėl žmogaus sąmonė gali būti nepasiekiama dirbtiniam intelektui",
-   "url": "https://mokslolietuva.lt/2026/11/is-ko-susideda-mintis-kodel-zmogaus-samone-gali-buti-nepasiekiama-dirbtiniam-intelektui/",
-   "dek": "Nauja teorija teigia, kad smegenys gali koduoti ir atkurti prisiminimus cheminiu būdu, o ne vien remdamosios elektriniais signalais. Tyrėjai siūlo …",
+   "title": "Kada gerti vitaminą D ir kodėl svarbu, ką tuo metu valgai?",
+   "url": "https://www.bernardinai.lt/kada-gerti-vitamina-d-ir-kodel-svarbu-ka-tuo-metu-valgai/",
+   "dek": "Ar kada susimąstėte, kad net ir reguliariai vartojant vitaminą D, jo įsisavinimas gali priklausyti nuo to, kas tuo metu yra jūsų lėkštėje? Daugelis žmonių kruopščiai renkasi maisto…",
+   "source": "Bernardinai",
+   "date": "2026-11-30",
+   "lane": "news"
+  },
+  {
+   "title": "Prof. dr. I. Mačernytė-Panomariovienė: ilgesnis darbinis gyvenimas negali reikšti vien vėlesnės pensijos",
+   "url": "https://mokslolietuva.lt/2026/11/prof-dr-i-macernyte-panomarioviene-ilgesnis-darbinis-gyvenimas-negali-reiksti-vien-velesnes-pensijos/",
+   "dek": "Lietuvai, kaip ir daugeliui Europos valstybių, susiduriant su visuomenės senėjimu, vis dažniau kalbama apie būtinybę ilgiau išlikti darbo rinkoje. Tačiau …",
    "source": "Mokslo Lietuva",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "lane": "research"
   },
   {
-   "title": "Neužtenka aptikti parazitą – svarbu žinoti, ar jis dar gyvybingas: Lietuvos mokslininkai išbandė naują tyrimo metodą (dr. Agnė Baranauskaitė-Lengvinie",
-   "url": "https://gamtostyrimai.lt/neuztenka-aptikti-parazita-svarbu-zinoti-ar-jis-dar-gyvybingas-lietuvos-mokslininkai-isbande-nauja-tyrimo-metoda-dr-agne-baranauskaite-lengviniene/",
-   "dek": "The post Neužtenka aptikti parazitą – svarbu žinoti, ar jis dar gyvybingas: Lietuvos mokslininkai išbandė naują tyrimo metodą (dr. Agnė Baranauskaitė-Lengvinienė) appeared first on Gamtos…",
+   "title": "Vilniaus rajone – klausimai dėl melioracijos: upėje išnyks saugomos gyvūnų rūšys? (dr. Justas Dainys)",
+   "url": "https://gamtostyrimai.lt/vilniaus-rajone-klausimai-del-melioracijos-upeje-isnyks-saugomos-gyvunu-rusys-dr-justas-dainys/",
+   "dek": "The post Vilniaus rajone – klausimai dėl melioracijos: upėje išnyks saugomos gyvūnų rūšys? (dr. Justas Dainys) appeared first on Gamtos tyrimų centras.",
    "source": "Gamtos tyrimai",
-   "date": "2026-11-26",
+   "date": "2026-11-30",
    "lane": "animals"
   },
   {
@@ -1745,35 +1773,35 @@
    "lane": "culture"
   },
   {
-   "title": "Šaltiniai: Europos požiūris į derybas su Rusija keičiasi",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/saltiniai-europos-poziuris-i-derybas-su-rusija-keiciasi-57-2816410?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Tarp Europos lyderių stiprėja ryžtas atnaujinti dialogą su Rusija, kad pokalbiuose dėl saugumo architektūros jie neliktų nuošalyje. Apie tai skelbia įtakingas Prancūzijos laikraštis „Le…",
+   "title": "Dėl milijoninių Respublikinės ligoninės nuostolių vadovybė kaltina ir valstybę",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/del-milijoniniu-respublikines-ligonines-nuostoliu-vadovybe-kaltina-ir-valstybe-56-2817748?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Pastaruoju metu vis dažniau pasiekia žinios, kad finansinė situacija Lietuvos gydymo įstaigose nėra gera – su sunkumais susiduria ir Respublikinė Klaipėdos ligoninė. Ataskaitos rodo, kad…",
    "source": "15min Kultūra",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "lane": "culture"
   },
   {
-   "title": "Nacionalinis muziejus įsigijo 7 tūkst. negatyvų su nepriklausomybės atkūrimo įvykiais",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3129070/nacionalinis-muziejus-isigijo-7-tukst-negatyvu-su-nepriklausomybes-atkurimo-ivykiais",
-   "dek": "Lietuvos nacionalinis muziejus įsigijo 7 tūkst. fotografų Zenono Nekrošiaus ir Virgilijaus Usinavičiaus negatyvų, kuriuose įamžinti svarbiausi Lietuvos nepriklausomybės atkūrimo ir…",
+   "title": "Nuo asmeninių išpažinčių iki pasaulio problemų – šiuolaikinio meno paroda Kėdainiuose",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3110127/nuo-asmeniniu-ispazinciu-iki-pasaulio-problemu-siuolaikinio-meno-paroda-kedainiuose",
+   "dek": "Šie metai Kėdainiuose – šventiniai. Kėdainiai – Lietuvos kultūros sostinė, taip pat mieste esantis Janinos Monkutės-Marks muziejus-galerija mini 25 metų įkūrimo jubiliejų. Švenčių sūkuryje…",
    "source": "LRT Kultūra",
-   "date": "2026-11-29",
+   "date": "2026-11-28",
    "lane": "culture"
   },
   {
-   "title": "Naujas tyrimas atskleidžia, kaip šiuolaikiniai žmonės galėjo prisidėti prie neandertaliečių išnykimo",
-   "url": "https://mokslolietuva.lt/2026/11/naujas-tyrimas-atskleidzia-kaip-siuolaikiniai-zmones-galejo-prisideti-prie-neandertalieciu-isnykimo/",
-   "dek": "Paskutiniai neandertaliečiai Europoje išnyko maždaug tuo pačiu metu, kai mūsų rūšis – Homo sapiens – plito po visą žemyną. Ar …",
+   "title": "Iš ko susideda mintis? Kodėl žmogaus sąmonė gali būti nepasiekiama dirbtiniam intelektui",
+   "url": "https://mokslolietuva.lt/2026/11/is-ko-susideda-mintis-kodel-zmogaus-samone-gali-buti-nepasiekiama-dirbtiniam-intelektui/",
+   "dek": "Nauja teorija teigia, kad smegenys gali koduoti ir atkurti prisiminimus cheminiu būdu, o ne vien remdamosios elektriniais signalais. Tyrėjai siūlo …",
    "source": "Mokslo Lietuva",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "lane": "research"
   },
   {
-   "title": "Projekto AQUAEra partnerių susitikimas Madride",
-   "url": "https://gamtostyrimai.lt/projekto-aquaera-partneriu-susitikimas-madride/",
-   "dek": "2026 m. lapkričio 2–7 d. INIA-CSIC (Madridas, Ispanija) vyko projekto „AQUAEra“ (Nr. S-WATER4ALL-26-1) partnerių susitikimas, kuriame dalyvavo VMTI Gamtos tyrimų centro tyrėjai dr. L…",
+   "title": "Lašišų kelias per Kauno marias: pirmieji unikalaus tyrimo rezultatai (dr. Justas Dainys)",
+   "url": "https://gamtostyrimai.lt/lasisu-kelias-per-kauno-marias-pirmieji-unikalaus-tyrimo-rezultatai-dr-justas-dainys/",
+   "dek": "The post Lašišų kelias per Kauno marias: pirmieji unikalaus tyrimo rezultatai (dr. Justas Dainys) appeared first on Gamtos tyrimų centras.",
    "source": "Gamtos tyrimai",
-   "date": "2026-11-26",
+   "date": "2026-11-30",
    "lane": "animals"
   },
   {
@@ -1793,29 +1821,21 @@
    "lane": "culture"
   },
   {
-   "title": "Lukašenkos nurodymas pasiekė Lietuvos pasienį",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/lukasenkos-nurodymas-pasieke-lietuvos-pasieni-57-2817132?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Baltarusijos vadovas Aleksandras Lukašenka nurodė patikrinti liaudies savanorių būrių kovinę parengtį. Ji tikrinama ir dviejuose rajonuose, besiribojančiuose su Lietuva. Savanoriams…",
-   "source": "15min Kultūra",
-   "date": "2026-11-29",
-   "lane": "culture"
-  },
-  {
-   "title": "„Išėjo pas žydus agurkų laistyti – trigubai daugiau moka“: ką pasakoja Kėdainių istorija?",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3066169/isejo-pas-zydus-agurku-laistyti-trigubai-daugiau-moka-ka-pasakoja-kedainiu-istorija",
-   "dek": "Radvilų palaikus saugantis mauzoliejus, sovietmečiu sukapota, o vėliau atkurta išskirtinė sakykla, škotų pirklio namas – vos keletas vietų, kurias galima aplankyti Kėdainiuose. Mieste nuo…",
+   "title": "Filmai, pakeitę Lietuvos kino istoriją: Saulės Bliuvaitės „Akiplėša“",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3126247/filmai-pakeite-lietuvos-kino-istorija-saules-bliuvaites-akiplesa",
+   "dek": "Režisierės ir scenarijaus autorės Saulės Bliuvaitės debiutinis ilgametražis filmas „Akiplėša“ tapo vienu reikšmingiausių pastarųjų metų Lietuvos kino pasiekimų. Istorija apie dvi paaugles…",
    "source": "LRT Kultūra",
-   "date": "2026-11-29",
+   "date": "2026-11-27",
    "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "Want To Turn Your Village Home Into a Homestay? 7 Tips From a Filmmaker Who Has Hosted 1700 Guests",
-   "url": "https://thebetterindia.com/sustainability/how-to-start-rural-homestay-india-investment-cost-profit-konkan-jambhrun-trails-12846273",
-   "dek": "Imagine growing up in a village where the water that reaches your home flows through channels built 400 years ago, where centuries-old temples are part of your everyday surroundings, and…",
+   "title": "What If Your Bus Could Help Clean the Air? Meet the Startup Building Rooftop Purifiers",
+   "url": "https://thebetterindia.com/startup/vehicle-rooftop-air-purifier-wind-panel-aerobos-environmental-solutions-startup-12852354",
+   "dek": "On a winter morning, a bus moves through a city shrouded in smog. Cars crawl beside it, two-wheelers weave through traffic, and pedestrians cover their noses. Fine particles in the air can…",
    "source": "The Better India",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "lane": "news"
   },
   {
@@ -1827,19 +1847,19 @@
    "lane": "news"
   },
   {
-   "title": "Doctor explains how winter food habits can affect kidney health, cautions against loading up on fries and pickles",
-   "url": "https://www.hindustantimes.com/lifestyle/health/doctor-explains-how-winter-food-habits-can-affect-kidney-health-cautions-against-loading-up-on-fries-and-pickles-101795939980414.html",
-   "dek": "A sunny winter afternoon often feels incomplete without indulging in some flavourful pickles or namkeens; however, that is not always healthy, shares Dr Kalra.",
+   "title": "Winter and gut health: Doctors explain why constipation increases during colder months and what you should actually do",
+   "url": "https://www.hindustantimes.com/lifestyle/health/winter-and-gut-health-doctors-explain-why-constipation-increases-during-colder-months-and-what-you-should-actually-do-101796032962343.html",
+   "dek": "Constipation can become a common winter woe, but what triggers it during colder months? HT Lifestyle reached out to experts to understand the causes.",
    "source": "Hindustan Times Health",
-   "date": "2026-11-29",
+   "date": "2026-11-30",
    "lane": "running"
   },
   {
-   "title": "An overlooked policy could help recognise chemical-free farmland [Commentary]",
-   "url": "https://india.mongabay.com/2026/11/an-overlooked-policy-could-help-recognise-chemical-free-farmland-commentary/",
-   "dek": "On a sloping hillside in southern Odisha’s Koraput district, Budra, a farmer grows a dense mix of finger millet (mandia), little millet (suan), niger seed, and local pulses in a single…",
+   "title": "Chandipura virus spread rises as environmental conditions boost insect vectors",
+   "url": "https://india.mongabay.com/2026/11/chandipura-virus-spread-rises-as-environmental-conditions-boost-insect-vectors/",
+   "dek": "A healthy child wakes up in the morning, goes about normally during the day but develops diarrhea, vomiting and high fever by sun down. Families assume it is a stomach infection and decide…",
    "source": "Mongabay India",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "lane": "land"
   },
   {
@@ -1867,11 +1887,11 @@
    "lane": "culture"
   },
   {
-   "title": "The Untold Story of Ananya Panday’s Grandfather",
-   "url": "https://thebetterindia.com/videos/the-untold-story-of-ananya-pandays-grandfather-12850138",
-   "dek": "Ananya Panday’s grandfather was one of the pioneers who helped shape heart surgery in India. ❤️ Dr Sharad Panday was part of the team that performed India’s first heart transplant in 1968…",
+   "title": "From an Army Training Camp to India’s Beloved Actor",
+   "url": "https://thebetterindia.com/videos/military/from-an-army-training-camp-to-indias-beloved-actor-12851975",
+   "dek": "At 18, R. Madhavan represented India as a Youth Cultural Ambassador in Canada, trained with the UK military, and won a public speaking award. That discipline and curiosity later shaped one…",
    "source": "The Better India",
-   "date": "2026-11-28",
+   "date": "2026-11-29",
    "lane": "news"
   },
   {
@@ -1893,11 +1913,11 @@
    "lane": "news"
   },
   {
-   "title": "Tibetan Community in Britain Re-establishes Traditional Dance Group to Preserve Tibetan Cultural Heritage",
-   "url": "https://tibet.net/tibetan-community-in-britain-revives-traditional-dance-group-to-preserve-tibetan-cultural-heritage/",
-   "dek": "London: On 26 November 2026, the Tibetan Community in Britain (TCB) held a ceremony to re-establish its traditional Tibetan Community Dance Group, which had previously operated under the…",
+   "title": "Office of Auditor General Launches Six-Day Induction and Tally Training for Newly Recruited Audit Personnel",
+   "url": "https://tibet.net/office-of-auditor-general-launches-six-day-induction-and-tally-training-for-newly-recruited-audit-personnel/",
+   "dek": "Dharamshala, November 30, 2026: The Office of the Auditor General (OAG) of the Central Tibetan Administration (CTA) today inaugurated a six-day Induction Training and Tally Programme for…",
    "source": "Central Tibetan Administration",
-   "date": "2026-11-27",
+   "date": "2026-11-30",
    "lane": "news"
   },
   {
@@ -1906,6 +1926,14 @@
    "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 23: A new curriculum textbook on traditional Tibetan arts and craftsmanship, titled “Understanding Zo-Rigpa: An Invitation to See, Understand, and Create,”…",
    "source": "Phayul",
    "date": "2026-11-23",
+   "lane": "news"
+  },
+  {
+   "title": "Tibetan Community in Britain Re-establishes Traditional Dance Group to Preserve Tibetan Cultural Heritage",
+   "url": "https://tibet.net/tibetan-community-in-britain-revives-traditional-dance-group-to-preserve-tibetan-cultural-heritage/",
+   "dek": "London: On 26 November 2026, the Tibetan Community in Britain (TCB) held a ceremony to re-establish its traditional Tibetan Community Dance Group, which had previously operated under the…",
+   "source": "Central Tibetan Administration",
+   "date": "2026-11-27",
    "lane": "news"
   },
   {
