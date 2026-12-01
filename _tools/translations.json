@@ -538,5 +538,25 @@
    "dek": "Tave moko, kad tavo namai yra su tavimi.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "the-first-fire": {
+  "es": {
+   "href": "/es/el-primer-fuego/",
+   "title": "El primer fuego",
+   "dek": "Unas veinte personas vinieron a la meditación. Lo que recibieron no fue una meditación. Fue una travesía con un destino, y al otro extremo los esperaban.",
+   "pillar": "El movimiento"
+  },
+  "ja": {
+   "href": "/ja/saisho-no-hi/",
+   "title": "最初の火",
+   "dek": "二十人ほどが瞑想に来た。彼らが受け取ったのは瞑想ではなかった。行き先のある旅路で、その向こうの端で、彼らは待たれていた。",
+   "pillar": "運動"
+  },
+  "lt": {
+   "href": "/lt/pirmasis-lauzas/",
+   "title": "Pirmasis laužas",
+   "dek": "Į meditaciją atėjo apie dvidešimt žmonių. Tai, ką jie gavo, nebuvo meditacija. Tai buvo kelionė su tikslu, o tolimajame gale jų laukė.",
+   "pillar": "Judėjimas"
+  }
  }
 }
