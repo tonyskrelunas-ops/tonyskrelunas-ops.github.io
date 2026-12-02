@@ -774,3 +774,9 @@ html.lite .panel{background:rgba(247,250,244,.96)}
 html.lite .framecol figcaption{background:rgba(15,26,32,.72)}
 /* 12/1: second link on a book card; the card stays clickable to the book */
 div.book{position:relative}div.book a{color:inherit;text-decoration:none}div.book .book-go::after{content:"";position:absolute;inset:0}div.book .book-hear{position:relative;z-index:1;display:block}
+
+/* 12/1/2026 the fuller description under each novel on the home: full width of the card, in the page's own body size */
+.book .more{grid-column:1/-1;font-size:inherit;line-height:1.58;margin:.2rem 0 0;color:var(--ink-2)}
+.shelf .book{align-content:start}
+/* with the fuller paragraphs the three books stack on phones and tablets, one under the other, instead of travelling sideways */
+@media (max-width:980px){.shelf{display:grid;grid-template-columns:1fr;gap:36px;overflow:visible;margin-inline:0;padding:0;scroll-snap-type:none}.shelf .book{flex:none;grid-template-columns:120px minmax(0,1fr)}}
