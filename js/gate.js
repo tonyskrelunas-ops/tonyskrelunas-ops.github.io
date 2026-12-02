@@ -20,7 +20,8 @@
       '.ta-gate.on{opacity:1}' +
       '.ta-gate-card{max-width:30rem;width:100%;background:#16110e;color:#f3ede2;border:1px solid rgba(255,255,255,.14);border-radius:18px;padding:28px 24px;font:17px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;box-shadow:0 30px 80px rgba(0,0,0,.45)}' +
       '.ta-gate-card .lb{margin:0 0 8px;font-size:.74rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#d1a63c}' +
-      '.ta-gate-card h2{margin:0 0 10px;font:700 1.7rem/1.15 Georgia,"Times New Roman",serif;color:#fff}' +
+      '.ta-gate .ta-gate-card h2{margin:0 0 10px!important;font:700 1.7rem/1.15 Georgia,"Times New Roman",serif!important;color:#fff!important;letter-spacing:0!important;text-transform:none!important}' +
+      '.ta-gate .ta-gate-card p{color:rgba(243,237,226,.8)!important}' +
       '.ta-gate-card p{margin:0 0 16px;color:rgba(243,237,226,.8)}' +
       '.ta-gate-card form{display:flex;flex-wrap:wrap;gap:10px}' +
       '.ta-gate-card input{flex:1 1 14rem;min-width:0;font:inherit;padding:13px 15px;border-radius:12px;border:1px solid rgba(255,255,255,.22);background:#0f0b09;color:#fff}' +
