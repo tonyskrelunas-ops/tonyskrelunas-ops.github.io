@@ -15,6 +15,10 @@ on:
   schedule:
     - cron: "11 12 * * *"      # 05:11 America/Phoenix, year round (no DST there)
   workflow_dispatch:            # and a Run button, for when he wants it now
+  push:                         # 1 Dec 2026: and the moment a new journal piece goes live.
+    branches: [main]            # GitHub's 12:11 run has been coming 7 to 13 hours late, so
+    paths: ["journal/**"]       # Tuesday's two pieces sat outside the magazine all day.
+                                # (This job's own commits never set it off again.)
 
 permissions:
   contents: write
@@ -49,7 +53,7 @@ jobs:
           git config user.name  "TribeAwaken magazine"
           git config user.email "noreply@tribeawaken.com"
           git add js/magazine-feed.json feed.xml journal/index.html _tools/digests journal/versions 2>/dev/null || true
-          git commit -m "Magazine: $(date -u '+%B %-d, %Y') edition"
+          git commit -m "Magazine: $(TZ=America/Phoenix date '+%B %-d, %Y') edition"   # his date, not London's: a late run at 6 PM was being named tomorrow's edition, and the 6:40 AM backup then stood down
           for i in 1 2 3 4; do
             git push && break
             [ "$i" = 4 ] && exit 1
