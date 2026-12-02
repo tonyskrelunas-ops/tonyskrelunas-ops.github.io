@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T01:59:34",
+ "generated": "2026-12-02T10:44:49",
  "lead": null,
  "mine": [
   {
@@ -1519,27 +1519,19 @@
    "lane": "land"
   },
   {
-   "title": "In California’s Central Valley, Growers Are Learning to Farm With Less Water",
-   "url": "https://civileats.com/2026/12/01/in-californias-central-valley-growers-are-learning-to-farm-with-less-water/",
-   "dek": "By Kathryn Wheeler • December 1, 2026SGMA, the state’s groundwater law, is forcing East Turlock farmers to rethink agriculture.Read the full article →",
-   "source": "Civil Eats",
-   "date": "2026-12-01",
-   "lane": "land"
-  },
-  {
-   "title": "A Bird You Need to See: the King Eider",
-   "url": "https://www.audubon.org/magazine/bird-you-need-see-king-eider",
-   "dek": "I met the King Eider 15 years ago, in my Sibley’s field guide. Awestruck by the sea duck’s flashy, gala-ready outfit (even on paper!), I wondered: Was this painting an accident of nature?…",
+   "title": "No Hurricanes Last Season Provides a Nesting Boost",
+   "url": "https://www.audubon.org/florida/news/no-hurricanes-last-season-provides-nesting-boost",
+   "dek": "In what has become rare in the Sunshine State, hurricanes did not cause negative impacts in Florida during the 2025-2026 Bald Eagle nesting season. Lack of disturbance combined with cold…",
    "source": "Audubon",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "animals"
   },
   {
-   "title": "In coastal Cameroon, women depend on smoked fish, mangroves and conservation",
-   "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
-   "dek": "LONDJI, Cameroon — At 43, Bibiche makes a living smoking fish on Cameroon’s coast. The work means long nights beside a fire, rising costs and days when there is barely enough fish to…",
+   "title": "Finding sharks unknown to science but familiar to fishers",
+   "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers/",
+   "dek": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that…",
    "source": "Mongabay",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "animals"
   },
   {
@@ -1597,6 +1589,14 @@
    "source": "Trail Runner",
    "date": "2026-11-30",
    "lane": "running"
+  },
+  {
+   "title": "Kenyan runners face new doping tests ahead of 2027 World Championships",
+   "url": "https://runningmagazine.ca/the-scene/kenyan-runners-face-new-doping-tests-ahead-of-2027-world-championships/",
+   "dek": "Even athletes who meet the qualifying standard won't be eligible unless they complete three mandatory out-of-competition checks The post Kenyan runners face new doping tests ahead of 2027…",
+   "source": "Canadian Running",
+   "date": "2026-12-01",
+   "lane": "running"
   }
  ],
  "found_es": [
@@ -1649,19 +1649,11 @@
    "lane": "culture"
   },
   {
-   "title": "Martín Vigil, el amigo de los muchachos",
-   "url": "https://www.jotdown.es/2026/12/martin-vigil-amigo-muchachos/",
-   "dek": "Si escribes una biografía de Nabokov, además de juntar todos los datos que creas necesarios para edificar la vida del escritor, qué menos que se te escape en la prosa algo de aliento…",
+   "title": "Michel Houellebecq: «El olvido de uno mismo es necesario para la felicidad»",
+   "url": "https://www.jotdown.es/2026/12/michel-houellebecq-entrevista/",
+   "dek": "Michel Houellebecq vuelve al festival JA! de Bilbao, una celebración del humor, el arte y la literatura dedicada este año a la ciencia ficción, cuyo programa de dos semanas, con…",
    "source": "Jot Down",
-   "date": "2026-12-01",
-   "lane": "culture"
-  },
-  {
-   "title": "La sublime poesía del rassss",
-   "url": "https://www.zendalibros.com/la-sublime-poesia-del-rassss/",
-   "dek": "El clavo solitario es un pequeño volumen, que sobrepasa por poco las cien páginas, aparecido, por vez primera, hace ahora dos décadas. Había pasado inadvertido, como de puntillas por el…",
-   "source": "Zenda Libros",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "culture"
   },
   {
@@ -1695,6 +1687,14 @@
    "source": "Agronegocios",
    "date": "2026-12-01",
    "lane": "land"
+  },
+  {
+   "title": "Historias sobre la conservación del felino más grande de América: el jaguar",
+   "url": "https://es.mongabay.com/specials/2026/11/historias-sobre-la-conservacion-del-felino-mas-grande-de-america-el-jaguar/",
+   "dek": "A propósito del Día Internacional del Jaguar, que se celebra cada año el 29 de noviembre, resulta más que pertinente recordar la importancia de proteger al felino más grande de América y…",
+   "source": "Mongabay Latam",
+   "date": "2026-11-30",
+   "lane": "animals"
   }
  ],
  "found_ja": [
@@ -1731,6 +1731,14 @@
    "lane": "culture"
   },
   {
+   "title": "高松宮殿下記念世界文化賞受賞！ ベルリン・ユダヤ博物館を手がけたダニエル・リベスキンドにインタビュー。",
+   "url": "https://casabrutus.com/categories/architecture/497047",
+   "dek": "1989年の〈ベルリン・ユダヤ博物館〉のコンペでセンセーションを巻き起こしたダニエル・リベスキンド。その彼が高松宮殿下記念世界文化賞を受賞しました。80歳を迎えた彼は今どんな景色を見ているのか、来日した彼に聞きました。",
+   "source": "Casa Brutus",
+   "date": "2026-12-02",
+   "lane": "culture"
+  },
+  {
    "title": "医療の質と環境配慮は両立できるか。フィリップスが30年以上続ける「エコデザイン」",
    "url": "https://ideasforgood.jp/2026/11/30/philips-ecodesign-healthcare/",
    "dek": "医療の質と環境配慮は、どうすれば両立できるのか。1994年から製品開発に「エコデザイン」を導入してきたフィリップス。MRIの長寿命化や液体ヘリウム使用量の削減、電動歯ブラシへの環境配慮素材の採用など、医療の安全性と品質を守りながら環境負荷を減らす取り組みを聞きました。 The post 医療の質と環境配慮は両立できるか。フィリップスが30年以上続ける「エコデザイン」…",
@@ -1761,23 +1769,15 @@
    "source": "Nippon.com",
    "date": "2026-12-01",
    "lane": "culture"
-  },
-  {
-   "title": "それでもなお、対話を続けるために。Liquitousがデジタル技術で育てる、民主主義への「関わりしろ」",
-   "url": "https://ideasforgood.jp/2026/11/27/liquitous-interview/",
-   "dek": "たとえすべてを分かり合えないとしても、どんな他者とも「対話できる状態」であること。その余地が消えるとき、民主主義は私たちの手を離れてしまうのかもしれません。自治体や企業とともに、その可能性を守り、デジタル技術を用いて現代向けにアップデートする株式会社Liquitous代表の栗本さん、そして同社と共に実践する京都府長岡京市の担当者を取材しました。 The post…",
-   "source": "IDEAS FOR GOOD",
-   "date": "2026-11-26",
-   "lane": "news"
   }
  ],
  "found_lt": [
   {
-   "title": "Lietuvai – 22 mln. eurų ES paramos kritinės infrastruktūros apsaugai",
-   "url": "https://www.bernardinai.lt/lietuvai-22-mln-euru-es-paramos-kritines-infrastrukturos-apsaugai/",
-   "dek": "Europos Komisija patvirtino 113 mln. eurų finansavimą kritinės energetikos infrastruktūros atsparumo projektams, kuriuos įgyvendina Estijos, Latvijos, Lietuvos ir Lenkijos elektros…",
+   "title": "Tęsiasi registracija į naujametinį Taizé bendruomenės susitikimą",
+   "url": "https://www.bernardinai.lt/tesiasi-registracija-i-naujametini-taize-bendruomenes-susitikima/",
+   "dek": "Vietos pakaks visiems“, – užtikrina kardinolas Konradas Krajewskis, Lodzės arkivyskupas, kviesdamas registruotis tuos, kurie dar nespėjo.",
    "source": "Bernardinai",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "news"
   },
   {
@@ -1797,36 +1797,36 @@
    "lane": "animals"
   },
   {
-   "title": "Kaip elgtis ištikus krizei? Dizaineriai sukūrė mobilizacijos įgūdžių lavinimo žaidimą",
-   "url": "https://kaunaspilnas.lt/kaip-elgtis-istikus-krizei-dizaineriai-sukure-mobilizacijos-igudziu-lavinimo-zaidima/",
-   "dek": "Kur eiti dingus ryšiui? Į kurį kaimyną kreiptis prireikus tvarsčių? Koks saugiausias veiksmų planas? Šiuos ir kitus klausimus Kauno gyventojams uždavė Performatyvaus dizaino asociacija…",
+   "title": "Dovana muziejui – daugiau nei šimtmetį skaičiuojanti retenybė",
+   "url": "https://kaunaspilnas.lt/dovana-muziejui-daugiau-nei-simtmeti-skaiciuojanti-retenybe/",
+   "dek": "Apie M. K. Čiurlionio kūrybos istoriją liudija ne tik jo paties, bet ir amžininkų darbai. Todėl naujai pažvelgti į menininko kūrybinę aplinką kvies Nacionalinio M. K. Čiurlionio dailės…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "culture"
   },
   {
-   "title": "Slaptos Kalėdos, kosminė misija ir senieji burtai: Lietuvos nacionalinis muziejus kviečia turiningai laukti švenčių",
-   "url": "https://lnm.lt/aktualijos/slaptos-kaledos-kosmine-misija-ir-senieji-burtai-lietuvos-nacionalinis-muziejus-kviecia-turiningai-laukti-svenciu/",
-   "dek": "Lietuvos nacionalinio muziejaus (LNM) padaliniai Vilniuje, Kudirkos Naumiestyje, Ožkabaliuose ir Palangoje pristato plačią šventinių renginių programą. Lankytojai galės ieškoti Geležinio…",
+   "title": "Nuo kūčiuko iki perlų vėrinio: ką lietuviai dovanojo per Kalėdas prieš šimtmetį?",
+   "url": "https://lnm.lt/aktualijos/nuo-kuciuko-iki-perlu-verinio-ka-lietuviai-dovanojo-per-kaledas-pries-simtmeti/",
+   "dek": "Šiandien Kalėdas sunkiai įsivaizduojame be po eglute laukiančių dovanų, tačiau tokia šventinė tradicija Lietuvoje gyvuoja vos apie šimtmetį. Anuomet vaikai džiaugdavosi po Kūčių staltiese…",
    "source": "Nacionalinis muziejus",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "culture"
   },
   {
-   "title": "Laužikas apie verbų rišimo ir Kūčių tradicijų įtraukimą į UNESCO: dalis paveldo – gilesnė",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3131336/lauzikas-apie-verbu-risimo-ir-kuciu-tradiciju-itraukima-i-unesco-dalis-paveldo-gilesne",
-   "dek": "Vilniaus verbų rišimo bei Kūčių šventės tradicijos nuo šiol – UNESCO nematerialusis kultūros paveldas. Kūčių tradicijos į paveldo sąrašą įrašytos bendradarbiaujant su Lenkija ir Ukraina…",
+   "title": "Meteorologo prognozės: ar sulauksime baltų Kalėdų ir kokia žiema bus šiemet?",
+   "url": "https://www.15min.lt/naujiena/aktualu/orai/meteorologo-prognozes-ar-sulauksime-baltu-kaledu-ir-kokia-ziema-bus-siemet-60-2819386?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Lauke stipriau atvėsus, o kartais ir pasirodžius pirmosioms snaigėms, sinoptikai vis dažniau sulaukia gyventojų klausimų, kokie orai numatomi didžiosioms metų šventėms ir kokia žiema laukia…",
+   "source": "15min Kultūra",
+   "date": "2026-12-02",
+   "lane": "culture"
+  },
+  {
+   "title": "„Ne tik būrelis“ – Kretingos mėgėjų teatras didžiuojasi pastatymais ir apdovanojimais",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3118327/ne-tik-burelis-kretingos-megeju-teatras-didziuojasi-pastatymais-ir-apdovanojimais",
+   "dek": "Mėgėjų teatras – ne tik klubas ar būrelis, bet ir švietimo įstaiga, sako Kretingos mėgėjų teatro vadovas Nerijus Gedminas. Jo vadovaujamo teatro repertuare – skirtingų žanrų, epochų ir…",
    "source": "LRT Kultūra",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "culture"
-  },
-  {
-   "title": "VSD vadovas: Lietuvai reikia bent minimalaus atstovavimo Kinijoje",
-   "url": "https://www.bernardinai.lt/vsd-vadovas-lietuvai-reikia-bent-minimalaus-atstovavimo-kinijoje/",
-   "dek": "Lietuvai siekiant atkurti diplomatinį atstovavimą Kinijoje, Valstybės saugumo departamento (VSD) direktorius Remigijus Bridikis sako, kad tam tikra atstovavimo šioje šalyje forma yra…",
-   "source": "Bernardinai",
-   "date": "2026-12-01",
-   "lane": "news"
   },
   {
    "title": "VU mokslininkė: maisto papildų etiketės ne visada atskleidžia tikrąją sudėtį",
@@ -1845,25 +1845,25 @@
    "lane": "animals"
   },
   {
-   "title": "„Kauno pilnas kultūros“ gruodžio numeris jau mieste: stebuklas – tai pradžia",
-   "url": "https://kaunaspilnas.lt/kaunas-pilnas-kulturos-gruodzio-numeris-jau-mieste-stebuklas-tai-pradzia/",
-   "dek": "Filosofė Hannah Arendt knygoje „Žmogaus būklė“ rašė, kad pasaulis, paliktas pats sau, slenka sunykimo link. Vėl ir vėl jį išgelbsti tai, kad gimsta nauji žmonės, galintys pradėti tai, ko…",
+   "title": "Lėlių teatre – premjera, pasaka ir Senelis",
+   "url": "https://kaunaspilnas.lt/leliu-teatre-premjera-pasaka-ir-senelis/",
+   "dek": "Artėjant Kalėdoms lėlių teatras virsta Kalėdų Senelio rezidencija – šventinė „Žiemos pasaka“ pasitinka dar neperžengus teatro slenksčio ir savo istoriją pasakoja jau teatro languose. O…",
    "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-02",
+   "lane": "culture"
+  },
+  {
+   "title": "Slaptos Kalėdos, kosminė misija ir senieji burtai: Lietuvos nacionalinis muziejus kviečia turiningai laukti švenčių",
+   "url": "https://lnm.lt/aktualijos/slaptos-kaledos-kosmine-misija-ir-senieji-burtai-lietuvos-nacionalinis-muziejus-kviecia-turiningai-laukti-svenciu/",
+   "dek": "Lietuvos nacionalinio muziejaus (LNM) padaliniai Vilniuje, Kudirkos Naumiestyje, Ožkabaliuose ir Palangoje pristato plačią šventinių renginių programą. Lankytojai galės ieškoti Geležinio…",
+   "source": "Nacionalinis muziejus",
    "date": "2026-12-01",
    "lane": "culture"
   },
   {
-   "title": "Lietuvos nacionalinio muziejaus rinkinius papildė 7000 unikalių Lietuvos nepriklausomybės atkūrimo negatyvų kolekcija",
-   "url": "https://lnm.lt/aktualijos/lietuvos-nacionalinio-muziejaus-rinkinius-papilde-7000-unikaliu-lietuvos-nepriklausomybes-atkurimo-negatyvu-kolekcija/",
-   "dek": "Lietuvos nacionalinis muziejus (LNM) įsigijo 7000 fotografų Zenono Nekrošiaus ir Virgilijaus Usinavičiaus negatyvų, kuriuose įamžinti svarbiausi Lietuvos nepriklausomybės atkūrimo ir…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-11-24",
-   "lane": "culture"
-  },
-  {
-   "title": "Berlyno kino festivalio žiuri 2027 metais vadovaus JAV aktorius Willemas Dafoe",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3131401/berlyno-kino-festivalio-ziuri-2027-metais-vadovaus-jav-aktorius-willemas-dafoe",
-   "dek": "Berlyno kino festivalio žiuri pirmininku kitų metų vasarį vyksiančiame renginyje bus JAV aktorius Willemas Dafoe, antradienį pranešė renginio organizatoriai.",
+   "title": "Laužikas apie verbų rišimo ir Kūčių tradicijų įtraukimą į UNESCO: dalis paveldo – gilesnė",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3131336/lauzikas-apie-verbu-risimo-ir-kuciu-tradiciju-itraukima-i-unesco-dalis-paveldo-gilesne",
+   "dek": "Vilniaus verbų rišimo bei Kūčių šventės tradicijos nuo šiol – UNESCO nematerialusis kultūros paveldas. Kūčių tradicijos į paveldo sąrašą įrašytos bendradarbiaujant su Lenkija ir Ukraina…",
    "source": "LRT Kultūra",
    "date": "2026-12-01",
    "lane": "culture"
@@ -1871,11 +1871,11 @@
  ],
  "found_india": [
   {
-   "title": "12-YO Rohit Packs Sweets Through Freezing Lucknow Nights. For Rs 500, You Can Keep Him Warm",
-   "url": "https://thebetterindia.com/changemakers/lucknow-children-sweater-drive-innovation-for-change-12856744",
-   "dek": "Every evening after school, 12-year-old Rohit sits down to make sweet boxes, and for every 1,000 he finishes, he earns Rs. 100. A sweater costs Rs. 500, so he has worked out that it would…",
+   "title": "5 Years, Hundreds of Satellite Images: How Scientists Are Tracking Water Hyacinth in Bengaluru",
+   "url": "https://thebetterindia.com/conservation/nature/bengaluru-lakes-satellite-images-water-hyacinth-control-12858602",
+   "dek": "Bengaluru’s lakes can look very different from one season to another. A waterbody that appears open during one visit may be covered in floating green vegetation a few months later. For…",
    "source": "The Better India",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "news"
   },
   {
@@ -1887,11 +1887,11 @@
    "lane": "news"
   },
   {
-   "title": "Surgeon shares everyday habits affecting your spine and precautionary measures that can help",
-   "url": "https://www.hindustantimes.com/lifestyle/health/surgeon-shares-everyday-habits-affecting-your-spine-and-precautionary-measures-that-can-help-101796128370479.html",
-   "dek": "From sitting throughout the day to sleeping in poor posture, everyday habits are becoming a greater risk to spinal health than age, shares Dr Amit Sharma.",
+   "title": "What a balanced Indian breakfast plate should actually look like: The 20-gram protein rule that could change your mornings",
+   "url": "https://www.hindustantimes.com/lifestyle/health/what-a-balanced-indian-breakfast-plate-should-actually-look-like-the-20-gram-protein-rule-that-could-change-your-mornings-101796101275539.html",
+   "dek": "HT Health Talk: Eggs or paneer, which breakfast protein keeps you full till lunch? The answer may surprise you and change how you build your plate.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "running"
   },
   {
@@ -1903,19 +1903,19 @@
    "lane": "land"
   },
   {
-   "title": "Lost and Found: Rediscovering a Himalayan Blueberry",
-   "url": "https://roundglasssustain.com/wild-vault/himalayan-blueberry",
-   "dek": "In 2024, botanists rediscovered a wild blueberry species, 188 years after it was first recorded in Arunachal Pradesh",
+   "title": "My Home Is This Landscape. And It Needs Saving",
+   "url": "https://roundglasssustain.com/naturewellbeing/kancha-gachibowli",
+   "dek": "“Campus kids” who grew up at Hyderabad Central University speak out about the deep connections and sense of well-being they derived from growing up surrounded by a vast, biodiversity-rich…",
    "source": "Roundglass Sustain",
-   "date": "2026-11-26",
+   "date": "2026-12-02",
    "lane": "animals"
   },
   {
-   "title": "Young translators help child victims find their voice in court",
-   "url": "https://www.thehindu.com/news/cities/chennai/young-translators-help-child-victims-find-their-voice-in-court/article71755152.ece",
-   "dek": "Indian Community Welfare Organisation has been creating a pool of student translators to ensure child victims are not just heard but really understood in the court of law",
+   "title": "‘Bokshi’: How Bhargav Saikia and Harsh Vaibhav created a folk horror film rooted in Sikkim",
+   "url": "https://www.thehindu.com/entertainment/movies/bokshi-how-bhargav-saikia-and-harsh-vaibhav-created-a-folk-horror-film-rooted-in-sikkim/article71741789.ece",
+   "dek": "Bokshi, a multilingual film in Hindi, English, Nepali and a constructed tongue called Boksirit, is slated to release on December 4 in India. The eco-feminist horror thriller follows a…",
    "source": "The Hindu Society",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "lane": "culture"
   },
   {
@@ -1927,11 +1927,11 @@
    "lane": "culture"
   },
   {
-   "title": "Rs 30 Lakh, Hemp Walls & Solar Power: How This Couple Built a Sustainable Himalayan Home",
-   "url": "https://thebetterindia.com/startup/hemp-homes-sustainable-construction-gohemp-uttrakhand-startup-india-12819857",
-   "dek": "Imagine walking into a home where the walls are made from a plant, the roof helps regulate indoor temperatures, and sunlight powers everyday living. In the hills of Uttarakhand, architects…",
+   "title": "‘We Teach Each Other’: This Kerala College Club Is Helping 1 Lakh+ Youth Build Apps, Games & Robots",
+   "url": "https://thebetterindia.com/technology/student-tech-community-build-ai-projects-kerala-tinkerhub-12857358",
+   "dek": "When 22-year-old Abhimanyu was growing up in Kerala, he imagined himself becoming a scientist. He was fascinated by space, biology and physics, and spent much of his childhood wondering how…",
    "source": "The Better India",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "news"
   },
   {

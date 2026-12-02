@@ -14,13 +14,13 @@ Aunque no cumplen los estándares comerciales, muchas frutas y verduras se recup
 「ミニトマトって、マンションの室内でも育つの？」。本記事のタイトルを見て、そう思った方は少なくないでしょう。私は窓際でレタスを育てる水耕栽培に慣れてきた頃、同じ方法でミニトマトを育ててみたくなり、100円ショップのゴミ箱とカゴを組み合わせて容器にし、種蒔きから収穫まで約11ヶ月、記録を取り続けました。結果は、室内の窓際だけで313個、合計  
 <https://agri.mynavi.jp/2026_12_02_626502/>
 
-**Įvyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“** — Gamtos tyrimai · LT  
-2026 m. gruodžio 1 d. Gamtos tyrimų centre vyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“, kurios metu buvo pris  
-<https://gamtostyrimai.lt/ivyko-podoktoranturos-tyreju-konferencija-exploring-biodiversity-interactions-and-environmental-change/>
+**Nuo kūčiuko iki perlų vėrinio: ką lietuviai dovanojo per Kalėdas prieš šimtmetį?** — Nacionalinis muziejus · LT  
+Šiandien Kalėdas sunkiai įsivaizduojame be po eglute laukiančių dovanų, tačiau tokia šventinė tradicija Lietuvoje gyvuoja vos apie šimtmetį. Anuomet vaikai džiaugdavosi p  
+<https://lnm.lt/aktualijos/nuo-kuciuko-iki-perlu-verinio-ka-lietuviai-dovanojo-per-kaledas-pries-simtmeti/>
 
-**Surgeon shares everyday habits affecting your spine and precautionary measures that can help** — Hindustan Times Health · INDIA  
-From sitting throughout the day to sleeping in poor posture, everyday habits are becoming a greater risk to spinal health than age, shares Dr Amit Sharma.  
-<https://www.hindustantimes.com/lifestyle/health/surgeon-shares-everyday-habits-affecting-your-spine-and-precautionary-measures-that-can-help-101796128370479.html>
+**‘We Teach Each Other’: This Kerala College Club Is Helping 1 Lakh+ Youth Build Apps, Games & Robots** — The Better India · INDIA  
+When 22-year-old Abhimanyu was growing up in Kerala, he imagined himself becoming a scientist. He was fascinated by space, biology and physics, and spent much of his chil  
+<https://thebetterindia.com/technology/student-tech-community-build-ai-projects-kerala-tinkerhub-12857358>
 
 **Tibetan student Samten Choedon bags gold medal at Delhi University** — Phayul · TIBET  
 Tenzin Nyidon DHARAMSHALA, Nov. 25: A 23-year-old Tibetan student, Samten Choedon, has been awarded a prestigious Gold Medal at the University of Delhi’s 103rd Convocatio  
@@ -38,13 +38,13 @@ Rolando Rodríguez B.rrodriguez@prensa.com ¿Qué tienen en común la construcci
 この記事はgreenz peopleからのギフト（寄付）で届けられています。あなたもgreenz peopleになって、すてきな記事を誰かに届けてみませんか？ 海のない土地で、海の生き物を育てる。 陸上養殖漁業は、陸上に設けた水槽で魚介類を育てる新たなフードテックです。水質や水温を管理する設備を整えることで、工場跡地や耕作放棄地等、海から  
 <https://greenz.jp/2026/11/20/insect-technology/>
 
-**Kaip elgtis ištikus krizei? Dizaineriai sukūrė mobilizacijos įgūdžių lavinimo žaidimą** — Kaunas pilnas kultūros · LT  
-Kur eiti dingus ryšiui? Į kurį kaimyną kreiptis prireikus tvarsčių? Koks saugiausias veiksmų planas? Šiuos ir kitus klausimus Kauno gyventojams uždavė Performatyvaus diza  
-<https://kaunaspilnas.lt/kaip-elgtis-istikus-krizei-dizaineriai-sukure-mobilizacijos-igudziu-lavinimo-zaidima/>
+**Dovana muziejui – daugiau nei šimtmetį skaičiuojanti retenybė** — Kaunas pilnas kultūros · LT  
+Apie M. K. Čiurlionio kūrybos istoriją liudija ne tik jo paties, bet ir amžininkų darbai. Todėl naujai pažvelgti į menininko kūrybinę aplinką kvies Nacionalinio M. K. Čiu  
+<https://kaunaspilnas.lt/dovana-muziejui-daugiau-nei-simtmeti-skaiciuojanti-retenybe/>
 
-**Lost and Found: Rediscovering a Himalayan Blueberry** — Roundglass Sustain · INDIA  
-In 2024, botanists rediscovered a wild blueberry species, 188 years after it was first recorded in Arunachal Pradesh  
-<https://roundglasssustain.com/wild-vault/himalayan-blueberry>
+**What a balanced Indian breakfast plate should actually look like: The 20-gram protein rule that could change your mornings** — Hindustan Times Health · INDIA  
+HT Health Talk: Eggs or paneer, which breakfast protein keeps you full till lunch? The answer may surprise you and change how you build your plate.  
+<https://www.hindustantimes.com/lifestyle/health/what-a-balanced-indian-breakfast-plate-should-actually-look-like-the-20-gram-protein-rule-that-could-change-your-mornings-101796101275539.html>
 
 **Office of Auditor General Launches Six-Day Induction and Tally Training for Newly Recruited Audit Personnel** — Central Tibetan Administration · TIBET  
 Dharamshala, November 30, 2026: The Office of the Auditor General (OAG) of the Central Tibetan Administration (CTA) today inaugurated a six-day Induction Training and Tal  
@@ -60,6 +60,7 @@ list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
 - **en** · land · Western Horseman — unreachable
+- **en** · land · Civil Eats — empty
 - **lt** · news · Kauno diena — unreachable
 - **tibet** · research · — — nothing cleared the gates
 - **tibet** · culture · — — nothing cleared the gates
