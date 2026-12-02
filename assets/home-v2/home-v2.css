@@ -772,3 +772,5 @@ html.lite .sec-dock ol,html.lite .sec-dock .sec-toggle{background:rgba(250,252,2
 html.lite .gate{background:rgba(12,20,26,.92)}
 html.lite .panel{background:rgba(247,250,244,.96)}
 html.lite .framecol figcaption{background:rgba(15,26,32,.72)}
+/* 12/1: second link on a book card; the card stays clickable to the book */
+div.book{position:relative}div.book a{color:inherit;text-decoration:none}div.book .book-go::after{content:"";position:absolute;inset:0}div.book .book-hear{position:relative;z-index:1;display:block}
