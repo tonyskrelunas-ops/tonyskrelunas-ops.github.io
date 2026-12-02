@@ -558,5 +558,25 @@
    "dek": "Į meditaciją atėjo apie dvidešimt žmonių. Tai, ką jie gavo, nebuvo meditacija. Tai buvo kelionė su tikslu, o tolimajame gale jų laukė.",
    "pillar": "Judėjimas"
   }
+ },
+ "the-original-healers": {
+  "es": {
+   "href": "/es/los-sanadores-originales/",
+   "title": "Los sanadores originales",
+   "dek": "Somos los sanadores originales, ¿no?",
+   "pillar": "Resiliencia comunitaria"
+  },
+  "ja": {
+   "href": "/ja/saisho-no-iyashite-tachi/",
+   "title": "最初の癒し手たち",
+   "dek": "私たちこそが最初の癒し手だろう、と。",
+   "pillar": "共同体のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/pirmieji-gydytojai/",
+   "title": "Pirmieji gydytojai",
+   "dek": "Mes esame pirmieji gydytojai, ar ne?",
+   "pillar": "Bendruomenės atsparumas"
+  }
  }
 }
