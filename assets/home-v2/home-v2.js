@@ -396,7 +396,7 @@ window.seek = async t => { await AP.seekPage(t, { hold: 8, end: 48 }); return tr
 (function gate(){
   if (document.readyState === 'loading') { document.addEventListener('DOMContentLoaded', gate); return; }
   const g = document.getElementById('gate'); if (!g) return;
-  const LIMIT = 120, ua = navigator.userAgent || '';
+  const LIMIT = 45, ua = navigator.userAgent || '';   // 12/1/2026: 45 seconds, not 120 (Tony: "people have total access" / "change it")
   if (/bot|crawl|spider|slurp|lighthouse|headless|preview/i.test(ua) || navigator.webdriver || /[?&]nogate\b/.test(location.search) || (window.AP && AP.render)) return;
   const get = k => { try { return localStorage.getItem(k); } catch (e) { return null; } };
   const set = (k, v) => { try { localStorage.setItem(k, v); } catch (e) {} };

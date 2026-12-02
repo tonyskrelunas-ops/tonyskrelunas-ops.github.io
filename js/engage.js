@@ -166,3 +166,6 @@
   document.addEventListener('visibilitychange', function () { last = Date.now(); });
   timer = setInterval(tick, 5000);
 })();
+
+/* 12/1/2026: the door on every page (js/gate.js). Tony: "people have total access" / "change it". */
+(function () { if (document.querySelector('script[src^="/js/gate.js"]')) return; var s = document.createElement('script'); s.src = '/js/gate.js?v=1'; s.defer = true; document.head.appendChild(s); })();
