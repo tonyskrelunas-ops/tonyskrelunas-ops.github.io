@@ -578,5 +578,25 @@
    "dek": "Mes esame pirmieji gydytojai, ar ne?",
    "pillar": "Bendruomenės atsparumas"
   }
+ },
+ "why-i-give-it-three-days": {
+  "es": {
+   "href": "/es/por-que-le-doy-tres-dias/",
+   "title": "Por qué le doy tres días",
+   "dek": "No dejas que la persona como que se vuelva a sí misma.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/mikka-kan-wo-toru-riyu/",
+   "title": "私が三日間を取る理由",
+   "dek": "その人を、なんとなく自分に戻らせてしまってはいけない。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/kodel-duodu-tris-dienas/",
+   "title": "Kodėl duodu tam tris dienas",
+   "dek": "Nepaliekate žmogaus tarsi grįžti į save.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
