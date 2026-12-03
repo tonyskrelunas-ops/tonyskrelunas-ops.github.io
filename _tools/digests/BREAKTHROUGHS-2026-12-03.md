@@ -26,9 +26,9 @@ Not all children grow at the same pace, but some may need special attention to t
 Tenzin Nyidon DHARAMSHALA, Nov. 25: A 23-year-old Tibetan student, Samten Choedon, has been awarded a prestigious Gold Medal at the University of Delhi’s 103rd Convocatio  
 <https://phayul.com/2026/11/tibetan-student-samten-choedon-bags-gold-medal-at-delhi-university/>
 
-**Audubon Upper Mississippi River Launches Adopt-a-Flyway Program to Enhance 700 acres of Migratory Bird Habitat in Minnesota** — Audubon  
-Roseville, Minn. (Dec. 2, 2026) — Today, Audubon Upper Mississippi River officially launched its Adopt-a-Flyway program, partnering with private and public landowners acr  
-<https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of>
+**Valencia Marathon preview: Canada’s best head to Spain with their sights on the national record** — Canadian Running  
+Canadian Olympians, record holders, and national champions go head-to-head in Spain in pursuit of Olympic qualification The post Valencia Marathon preview: Canada’s best   
+<https://runningmagazine.ca/shakeout-podcast/valencia-marathon-preview-canadas-best-head-to-spain-with-their-sights-on-the-national-record/>
 
 **Iverco, Carretero y Etesa: viejos negocios, nuevos contratos** — Agencia Ocote · ES  
 Rolando Rodríguez B.rrodriguez@prensa.com ¿Qué tienen en común la construcción y modernización de torres y líneas de electricidad con la venta de instrumentos musicales a  
@@ -60,8 +60,6 @@ list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
 - **en** · land · Western Horseman — unreachable
-- **es** · news · Climática — unreachable
-- **ja** · news · ソトコト — empty
 - **lt** · news · Kauno diena — unreachable
 - **tibet** · research · — — nothing cleared the gates
 - **tibet** · culture · — — nothing cleared the gates
