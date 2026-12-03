@@ -795,3 +795,15 @@ html[lang^="lt"] .sec-dock ol::before{content:"Meniu"}
   html .sec-dock ol a.on::after{background:#E2BE5C;opacity:1}
   html .sec-dock ol::before{color:#E2BE5C;font-size:.9rem;border-bottom-color:rgba(255,255,255,.2)}
 }
+
+/* 12/3/2026, Tony: "its all squashed,, fix it". The bar never crowds: nothing shrinks or wraps; on mid-size laptops the
+   links sit closer, "Write to me" steps into the menu, and below 1240px the links step into Menu. */
+.ta-bar .ap-mark{flex:none;white-space:nowrap}
+.ta-bar .ap-nav{min-width:0}
+.ta-bar .ap-nav>a,.ta-bar .ap-nav .nav-drop>button{white-space:nowrap}
+.ta-bar .acts{flex:none}
+.ta-bar .acts .btn,.ta-bar .ap-burger{white-space:nowrap;flex:none}
+@media (max-width:1500px) and (min-width:1241px){.ta-bar .ap-nav{gap:1.1rem;font-size:.88rem}}
+@media (max-width:1399px){.ta-bar .acts .btn{display:none}}
+@media (max-width:1240px){.ta-bar .ap-nav{display:none}.ta-bar .ap-burger{display:flex}}
+@media (max-width:1500px) and (min-width:1241px){.ta-bar .ap-nav{position:static;transform:none;margin:0 auto}}

@@ -104,3 +104,13 @@ html.tan-menu-open body .tan{position:fixed;top:0;left:0;right:0}
    its own style (display:flex) cancelled the "hidden" it is built with, so an unseen full-page layer took
    every tap and click meant for the page and for this menu. This keeps it truly away until it opens. */
 html body .ta-gate[hidden]{display:none!important}
+
+/* 12/3/2026, Tony: "its all squashed,, fix it". The bar never crowds: nothing shrinks or wraps; on mid-size laptops the
+   links sit closer, "Write to me" steps into the menu, and below 1240px the links step into Menu (the right-edge panel holds every page). */
+html body .tan-mark{flex:none;white-space:nowrap}
+html body .tan-nav{min-width:0}
+html body .tan-acts{flex:none}
+html body .tan-write,html body .tan-burger{white-space:nowrap;flex:none}
+@media (max-width:1500px) and (min-width:1241px){html body .tan-nav{gap:1.1rem;font-size:.9rem}}
+@media (max-width:1399px){html body .tan-write{display:none}}
+@media (max-width:1240px){html body .tan-nav{display:none}}
