@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-02T10:44:49",
+ "generated": "2026-12-03T13:42:07",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Community Resilience",
    "dek": "We're the original healers, right?",
    "img": "/assets/img/journal-1201/the-original-healers-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/los-sanadores-originales/",
+     "title": "Los sanadores originales",
+     "dek": "Somos los sanadores originales, ¿no?",
+     "pillar": "Resiliencia comunitaria"
+    },
+    "ja": {
+     "href": "/ja/saisho-no-iyashite-tachi/",
+     "title": "最初の癒し手たち",
+     "dek": "私たちこそが最初の癒し手だろう、と。",
+     "pillar": "共同体のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/pirmieji-gydytojai/",
+     "title": "Pirmieji gydytojai",
+     "dek": "Mes esame pirmieji gydytojai, ar ne?",
+     "pillar": "Bendruomenės atsparumas"
+    }
+   }
   },
   {
    "slug": "why-i-give-it-three-days",
@@ -20,7 +40,27 @@
    "pillar": "Human Resilience",
    "dek": "You don't let the person kind of go back to themselves.",
    "img": "/assets/img/journal-1201/why-i-give-it-three-days-1600.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/por-que-le-doy-tres-dias/",
+     "title": "Por qué le doy tres días",
+     "dek": "No dejas que la persona como que se vuelva a sí misma.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/mikka-kan-wo-toru-riyu/",
+     "title": "私が三日間を取る理由",
+     "dek": "その人を、なんとなく自分に戻らせてしまってはいけない。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/kodel-duodu-tris-dienas/",
+     "title": "Kodėl duodu tam tris dienas",
+     "dek": "Nepaliekate žmogaus tarsi grįžti į save.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "it-was-just-not-my-day",
@@ -1455,25 +1495,25 @@
  ],
  "found": [
   {
-   "title": "Giving Tuesday: Employees Turn Volunteer Hours into Grants from Target for Local Charities",
-   "url": "https://www.goodnewsnetwork.org/target-team-members-direct-1-million-giving-tuesday-grants/",
-   "dek": "This Giving Tuesday, Target is recognizing 100 employees for their volunteer service and letting them direct a combined $1 million in grants to nonprofits of their choosing. This Year’s…",
+   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+   "dek": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
    "source": "Good News Network",
-   "date": "2026-12-01",
+   "date": "2026-11-26",
    "lane": "news"
   },
   {
-   "title": "Making Peace With a Himalayan ‘Ghost’",
-   "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-   "dek": "Last winter, Deachen Chuskit took her cows to graze in the upper Himalayan desert of Ladakh. The snow had covered the pasturelands nearby, forcing her and other villagers to take their…",
+   "title": "How Seahorses Came Home to the Gulf of Naples",
+   "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+   "dek": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something…",
    "source": "Reasons to be Cheerful",
-   "date": "2026-11-27",
+   "date": "2026-12-03",
    "lane": "news"
   },
   {
-   "title": "Your Happiness Calendar for December 2026",
-   "url": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_december_2026",
-   "dek": "Our monthly Happiness Calendar is a day-by-day guide to well-being. This month, we hope it helps you contribute to your community. To open the clickable calendar, click on the image below…",
+   "title": "How Street Art Brings Neighborhoods to Life",
+   "url": "https://greatergood.berkeley.edu/podcasts/item/how_street_art_brings_neighborhoods_to_life",
+   "dek": "Public art can do more than beautify our surroundings, it can offer moments of awe, connection to our communities, and preserve cultural memories.",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -1495,43 +1535,51 @@
    "lane": "running"
   },
   {
-   "title": "Trail runners come to the rescue after ultrarunner’s racing gear is stolen",
-   "url": "https://runningmagazine.ca/trail-running/trail-runners-come-to-the-rescue-after-ultrarunners-racing-gear-is-stolen/",
-   "dek": "France's Stéphane Le Doran tackled an 81-km overnight race in brand-new shoes and managed to set a personal best The post Trail runners come to the rescue after ultrarunner’s racing gear is…",
+   "title": "Runners must break the marathon world record this Sunday in Valencia, or lose the million-euro prize",
+   "url": "https://runningmagazine.ca/the-scene/runners-must-break-the-marathon-world-record-this-sunday-in-valencia-or-lose-the-million-euro-prize/",
+   "dek": "The Valencia Marathon's €1 million bonus has gone unclaimed since it was introduced in 2023, and Sunday's race could be the last chance to cash in The post Runners must break the marathon…",
    "source": "Canadian Running",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "running"
   },
   {
-   "title": "Make a Holiday Kissing Ball With Boxwood and Herbs",
-   "url": "https://www.hobbyfarms.com/boxwood-and-herb-kissing-ball-holiday-make-diy/",
-   "dek": "An old holiday tradition made new again, a boxwood and herb kissing ball is said to promote health, fertility and good luck. Learn how to make your own. The post Make a Holiday Kissing Ball…",
+   "title": "How to Winterize Garden Tools and More",
+   "url": "https://www.hobbyfarms.com/how-to-winterize-garden-tools-more/",
+   "dek": "Knowing how to winterize garden tools and accessories can help prevent damage when freezing temperatures arrive. Hoses, nozzles, bird feeders, birdbaths and flower pots can all be…",
    "source": "Hobby Farms",
-   "date": "2026-11-24",
+   "date": "2026-12-02",
    "lane": "land"
   },
   {
-   "title": "17 Vegetables That Can Survive Winter Frost and Snow",
-   "url": "https://modernfarmer.com/2026/11/winter-vegetables/",
-   "dek": "Frost and snow don't have to shut down your garden. These 17 cold-hardy vegetables can keep you harvesting well into winter. All you need is a little planning and protection. The post 17…",
+   "title": "12 Garden Crops You Can Store Through Winter",
+   "url": "https://modernfarmer.com/2026/12/store-winter-garden-crops/",
+   "dek": "A fall harvest can feed you long after the garden goes quiet. Here’s how to cure and store 12 crops, from potatoes and carrots to butternut squash and dry beans. The post 12 Garden Crops…",
    "source": "Modern Farmer",
-   "date": "2026-11-29",
+   "date": "2026-12-03",
    "lane": "land"
   },
   {
-   "title": "No Hurricanes Last Season Provides a Nesting Boost",
-   "url": "https://www.audubon.org/florida/news/no-hurricanes-last-season-provides-nesting-boost",
-   "dek": "In what has become rare in the Sunshine State, hurricanes did not cause negative impacts in Florida during the 2025-2026 Bald Eagle nesting season. Lack of disturbance combined with cold…",
+   "title": "Op-ed: Like Libraries, Urban Farms and Gardens Are Civic Infrastructure",
+   "url": "https://civileats.com/2026/12/02/op-ed-like-libraries-urban-farms-and-gardens-are-civic-infrastructure/",
+   "dek": "By Kate Lee • December 2, 2026Urban agriculture is popular with elected officials but is rarely built to last. Cities and counties can change that.Read the full article →",
+   "source": "Civil Eats",
+   "date": "2026-12-02",
+   "lane": "land"
+  },
+  {
+   "title": "Audubon Upper Mississippi River Launches Adopt-a-Flyway Program to Enhance 700 acres of Migratory Bird Habitat in Minnesota",
+   "url": "https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of",
+   "dek": "Roseville, Minn. (Dec. 2, 2026) — Today, Audubon Upper Mississippi River officially launched its Adopt-a-Flyway program, partnering with private and public landowners across Minnesota to…",
    "source": "Audubon",
    "date": "2026-12-02",
    "lane": "animals"
   },
   {
-   "title": "Finding sharks unknown to science but familiar to fishers",
-   "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers/",
-   "dek": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that…",
+   "title": "Jaguarundi: Scientists race to protect a little-known Latin American wildcat",
+   "url": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/",
+   "dek": "The jaguarundi (Herpailurus yagouaroundi) is one of Latin America’s least-studied felines. With an elegant body nearly twice the size of a domestic cat, small ears and a long tail, many…",
    "source": "Mongabay",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "animals"
   },
   {
@@ -1543,33 +1591,33 @@
    "lane": "culture"
   },
   {
-   "title": "England Launches World-First National Program Offering 'Liquid Biopsies' That Can Help Identify Mystery Cancers Via Blood Samples",
-   "url": "https://www.smithsonianmag.com/smart-news/england-launches-world-first-national-program-offering-liquid-biopsies-that-can-help-identify-mystery-cancers-via-blood-samples-180989964/",
-   "dek": "The test analyzes fragments of DNA shed by tumors. It's now being offered through the National Health Service in England to patients whose cancer has metastasized—spread to another location…",
+   "title": "A Historically Black Women's College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Deba",
+   "url": "https://www.smithsonianmag.com/smart-news/a-historically-black-college-sold-this-1931-harlem-renaissance-painting-of-harriet-tubman-for-a-record-145-million-sparking-debate-among-alumnae-180989972/",
+   "dek": "The six-foot-long \"Harriet Tubman\" painting was specially commissioned for Bennett College, where it once hung in a residence hall. The school says the sale will help fund student wellness…",
    "source": "Smithsonian",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "culture"
   },
   {
-   "title": "Service Dog Receives ‘Dogtorate,’ for Helping Owner Through University",
-   "url": "https://www.goodnewsnetwork.org/assistance-dog-receives-dogtorate/",
-   "dek": "When Dr. Jan Hanson walked across the stage to receive her Doctorate in Education from York St John University, her assistance dog McGee walked beside her—wearing a matching navy academic…",
+   "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+   "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+   "dek": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as…",
    "source": "Good News Network",
-   "date": "2026-11-30",
-   "lane": "news"
-  },
-  {
-   "title": "The Portlanders Turning Rescued Food Into Restaurant-Quality Meals",
-   "url": "https://reasonstobecheerful.world/portland-urban-gleaners/",
-   "dek": "It’s a Tuesday morning in early October and chef Bradley Cohen, 49, is trying to improvise a meal from a hotel pan full of pork loins. He pulls a crate of fresh kale and zucchini from the…",
-   "source": "Reasons to be Cheerful",
    "date": "2026-11-26",
    "lane": "news"
   },
   {
-   "title": "Eight Ways to Love Your Imperfect Country",
-   "url": "https://greatergood.berkeley.edu/article/item/eight_ways_to_love_your_imperfect_country",
-   "dek": "People in the United States often say they love their country. For many Americans, that means they love its history as a long-running democracy and its shared ideals of freedom, equality…",
+   "title": "Making Peace With a Himalayan ‘Ghost’",
+   "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
+   "dek": "Last winter, Deachen Chuskit took her cows to graze in the upper Himalayan desert of Ladakh. The snow had covered the pasturelands nearby, forcing her and other villagers to take their…",
+   "source": "Reasons to be Cheerful",
+   "date": "2026-11-27",
+   "lane": "news"
+  },
+  {
+   "title": "Your Happiness Calendar for December 2026",
+   "url": "https://greatergood.berkeley.edu/article/item/your_happiness_calendar_for_december_2026",
+   "dek": "Our monthly Happiness Calendar is a day-by-day guide to well-being. This month, we hope it helps you contribute to your community. To open the clickable calendar, click on the image below…",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -1589,14 +1637,6 @@
    "source": "Trail Runner",
    "date": "2026-11-30",
    "lane": "running"
-  },
-  {
-   "title": "Kenyan runners face new doping tests ahead of 2027 World Championships",
-   "url": "https://runningmagazine.ca/the-scene/kenyan-runners-face-new-doping-tests-ahead-of-2027-world-championships/",
-   "dek": "Even athletes who meet the qualifying standard won't be eligible unless they complete three mandatory out-of-competition checks The post Kenyan runners face new doping tests ahead of 2027…",
-   "source": "Canadian Running",
-   "date": "2026-12-01",
-   "lane": "running"
   }
  ],
  "found_es": [
@@ -1609,11 +1649,19 @@
    "lane": "news"
   },
   {
-   "title": "Brus Rubio Churay gana el Concurso Nacional de Pintura del BCRP con una obra inspirada en la sabiduría ancestral y la resistencia amazónica",
-   "url": "https://inforegion.pe/brus-rubio-churay-gana-el-concurso-nacional-de-pintura-del-bcrp-con-una-obra-inspirada-en-la-sabiduria-ancestral-y-la-resistencia-amazonica/",
-   "dek": "Su pintura se inspira en las memorias de su pueblo y recupera el relato de Monal... La entrada Brus Rubio Churay gana el Concurso Nacional de Pintura del BCRP con una obra inspirada en la…",
+   "title": "Del almacén a pie de calle",
+   "url": "https://ethic.es/del-almacen-a-pie-de-calle/",
+   "dek": "Amazon y la Fundación Altius presentan el primer almacén de la Red de Almacenes Solidarios, una iniciativa que busca hacer llegar productos donados a entidades sociales. La entrada Del…",
+   "source": "Ethic",
+   "date": "2026-12-03",
+   "lane": "news"
+  },
+  {
+   "title": "Cinco especies de félidos, incluido el imponente otorongo, habitan los bosques del Parque Nacional Tingo María y revelan la riqueza de su biodiversida",
+   "url": "https://inforegion.pe/cinco-especies-de-felidos-incluido-el-imponente-otorongo-habitan-los-bosques-del-parque-nacional-tingo-maria-y-revelan-la-riqueza-de-su-biodiversidad-video/",
+   "dek": "La entrada Cinco especies de félidos, incluido el imponente otorongo, habitan los bosques del Parque Nacional Tingo María y revelan la riqueza de su biodiversidad (vídeo) se publicó primero…",
    "source": "Inforegión",
-   "date": "2026-11-30",
+   "date": "2026-12-02",
    "lane": "news"
   },
   {
@@ -1625,11 +1673,11 @@
    "lane": "land"
   },
   {
-   "title": "Diciembre tendrá nueve exposiciones equinas confirmadas en diferentes regiones",
-   "url": "https://www.agronegocios.co/ferias/diciembre-tendra-nueve-exposiciones-equinas-confirmadas-en-diferentes-regiones-4538199",
-   "dek": "Fedecquinas publicó el calendario de eventos equinos para el último mes de 2026. La programación incluye competencias de grado A, grado B y Liga de Ascenso",
+   "title": "Andrés Orozco asumirá como el nuevo gerente de la Organización Roa Florhuila",
+   "url": "https://www.agronegocios.co/agricultura/andres-orozco-asumira-como-el-nuevo-gerente-general-de-la-organizacion-roa-florhuila-4539196",
+   "dek": "Entre los objetivos de la nueva gerencia estará fortalecer su posicionamiento en el mercado colombiano e impulsar nuevas oportunidades de crecimiento",
    "source": "Agronegocios",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "land"
   },
   {
@@ -1657,6 +1705,14 @@
    "lane": "culture"
   },
   {
+   "title": "Salvar a los hijos",
+   "url": "https://www.zendalibros.com/salvar-a-los-hijos/",
+   "dek": "Entraremos a Medea y sus hijos con la impresión de que cabrá bastante humor en la obra, pero se trata de un humor serio, de esos que sirven para analizar y dejarnos pensando: «hombre de muy…",
+   "source": "Zenda Libros",
+   "date": "2026-12-03",
+   "lane": "culture"
+  },
+  {
    "title": "Los apocalipsis también fallan",
    "url": "https://www.revistaanfibia.com/los-apocalipsis-tambien-fallan/",
    "dek": "Frackibacter Vaccamortensis: descargá el libro gratis, acá. –Señora, ¿usted sabe dónde está? Acá el agua se vende. Gabriela Cabezón Cámara está en Añelo, Vaca Muerta, en plan road-book…",
@@ -1665,36 +1721,20 @@
    "lane": "culture"
   },
   {
-   "title": "Doce pobladores de San Martín llevan 12 años protegiendo casi 6800 hectáreas de bosques amazónicos frente a la tala, la caza y la pesca ilegal",
-   "url": "https://inforegion.pe/doce-pobladores-de-san-martin-llevan-12-anos-protegiendo-casi-6800-hectareas-de-bosques-amazonicos-frente-a-la-tala-la-caza-y-la-pesca-ilegal/",
-   "dek": "Para proteger esta biodiversidad, los integrantes de ABIOFORP conformaron un com... La entrada Doce pobladores de San Martín llevan 12 años protegiendo casi 6800 hectáreas de bosques…",
-   "source": "Inforegión",
-   "date": "2026-11-30",
+   "title": "Sin la vida marina, el CO₂ atmosférico sería hasta un 65% mayor en 2100",
+   "url": "https://ethic.es/sin-vida-marina-aumentarian-emisiones",
+   "dek": "Proteger la biodiversidad marina es vital para el equilibrio del planeta y para proteger el carbono ya almacenado en ecosistemas de carbono azul. La entrada Sin la vida marina, el CO₂…",
+   "source": "Ethic",
+   "date": "2026-12-02",
    "lane": "news"
   },
   {
-   "title": "MUSCO: el nuevo museo de Oaxaca que reunirá 4 mil máscaras rituales de México y el mundo",
-   "url": "https://www.mexicodesconocido.com.mx/musco-oaxaca.html",
-   "dek": "Con una intervención arquitectónica que fusiona estilo árabe y colonial, el MUSCO está a punto de abrir y contará con más de 4 mil piezas auténticamente rituales. The post MUSCO: el nuevo…",
-   "source": "México Desconocido",
-   "date": "2026-11-30",
-   "lane": "land"
-  },
-  {
-   "title": "Bancos de alimentos recuperan cosechas que no encuentran salida en mercados tradicionales",
-   "url": "https://www.agronegocios.co/mercados/frutas-y-verduras-que-no-cumplen-los-estandares-del-mercado-encuentran-una-oportunidad-4537946",
-   "dek": "Aunque no cumplen los estándares comerciales, muchas frutas y verduras se recuperan para su venta, transformación o donación",
-   "source": "Agronegocios",
-   "date": "2026-12-01",
-   "lane": "land"
-  },
-  {
-   "title": "Historias sobre la conservación del felino más grande de América: el jaguar",
-   "url": "https://es.mongabay.com/specials/2026/11/historias-sobre-la-conservacion-del-felino-mas-grande-de-america-el-jaguar/",
-   "dek": "A propósito del Día Internacional del Jaguar, que se celebra cada año el 29 de noviembre, resulta más que pertinente recordar la importancia de proteger al felino más grande de América y…",
-   "source": "Mongabay Latam",
-   "date": "2026-11-30",
-   "lane": "animals"
+   "title": "Huánuco: Primeras lluvias activan quebradas, incrementan el caudal del río Huallaga y generan restricciones en el tránsito vehicular en Puños",
+   "url": "https://inforegion.pe/huanuco-primeras-lluvias-activan-quebradas-incrementan-el-caudal-del-rio-huallaga-y-generan-restricciones-en-el-transito-vehicular-en-punos/",
+   "dek": "En Santa María del Valle, la activación de la quebrada La Despensa puso en riesg... La entrada Huánuco: Primeras lluvias activan quebradas, incrementan el caudal del río Huallaga y generan…",
+   "source": "Inforegión",
+   "date": "2026-12-02",
+   "lane": "news"
   }
  ],
  "found_ja": [
@@ -1715,11 +1755,11 @@
    "lane": "news"
   },
   {
-   "title": "100均グッズでミニトマトを室内栽培したら1年弱で313個収穫できた！ 夏の失敗から得た教訓と復活の全貌",
-   "url": "https://agri.mynavi.jp/2026_12_02_626502/",
-   "dek": "「ミニトマトって、マンションの室内でも育つの？」。本記事のタイトルを見て、そう思った方は少なくないでしょう。私は窓際でレタスを育てる水耕栽培に慣れてきた頃、同じ方法でミニトマトを育ててみたくなり、100円ショップのゴミ箱とカゴを組み合わせて容器にし、種蒔きから収穫まで約11ヶ月、記録を取り続けました。結果は、室内の窓際だけで313個、合計2,221gの収穫です。ただ、その道のり…",
+   "title": "青色申告特別控除が最大75万円に！ ソリマチ「農業簿記14」発売 AI機能や電子申告機能を強化",
+   "url": "https://agri.mynavi.jp/2026_12_03_629285/",
+   "dek": "農業者向けの会計ソフトを提供するソリマチ株式会社（以下、ソリマチ）は、2026年11月27日、最新バージョン「農業簿記14」を発売しました。2027年分の確定申告から適用予定の青色申告特別控除や、今後予定されている税制・制度改正にも対応しています。e-Taxによる電子申告やAIによる帳簿作成支援機能を強化し、農業者の記帳・申告業務をサポートします。",
    "source": "マイナビ農業",
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "lane": "land"
   },
   {
@@ -1755,11 +1795,11 @@
    "lane": "news"
   },
   {
-   "title": "プランターでもポリ袋でも育つ！ 初心者向け「ミニ大根」のベランダ菜園完全ガイド",
-   "url": "https://agri.mynavi.jp/2026_11_30_626103/",
-   "dek": "ベランダの限られたスペースでも手軽に育てられ、みずみずしく美味しい大根が収穫できる「ミニ大根」。土の準備と日々のお世話のポイントさえ掴めば、初心者でも立派にプランターで育てることができます。本記事ではミニ大根の種まきから収穫までの手順と、失敗しない育て方のコツについて詳しく解説していきます。",
+   "title": "100均グッズでミニトマトを室内栽培したら1年弱で313個収穫できた！ 夏の失敗から得た教訓と復活の全貌",
+   "url": "https://agri.mynavi.jp/2026_12_02_626502/",
+   "dek": "「ミニトマトって、マンションの室内でも育つの？」。本記事のタイトルを見て、そう思った方は少なくないでしょう。私は窓際でレタスを育てる水耕栽培に慣れてきた頃、同じ方法でミニトマトを育ててみたくなり、100円ショップのゴミ箱とカゴを組み合わせて容器にし、種蒔きから収穫まで約11ヶ月、記録を取り続けました。結果は、室内の窓際だけで313個、合計2,221gの収穫です。ただ、その道のり…",
    "source": "マイナビ農業",
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "lane": "land"
   },
   {
@@ -1773,19 +1813,67 @@
  ],
  "found_lt": [
   {
-   "title": "Tęsiasi registracija į naujametinį Taizé bendruomenės susitikimą",
-   "url": "https://www.bernardinai.lt/tesiasi-registracija-i-naujametini-taize-bendruomenes-susitikima/",
-   "dek": "Vietos pakaks visiems“, – užtikrina kardinolas Konradas Krajewskis, Lodzės arkivyskupas, kviesdamas registruotis tuos, kurie dar nespėjo.",
+   "title": "T. Ševčenkos paroda Vilniaus paveikslų galerijoje atskleis žymiausio Ukrainos poeto ryšį su Lietuva",
+   "url": "https://www.bernardinai.lt/t-sevcenkos-paroda-vilniaus-paveikslu-galerijoje-atskleis-zymiausio-ukrainos-poeto-rysi-su-lietuva/",
+   "dek": "Gruodžio 8 d. Lietuvos nacionalinio dailės muziejaus (LNDM) Vilniaus paveikslų galerijoje atidaroma paroda „Laisvės šešėliai: Taraso Ševčenkos kūryba“. Ji kvies artimiau pažinti Tarasą…",
    "source": "Bernardinai",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "news"
   },
   {
-   "title": "Pasiekti detaliausi vaizdai: FTMC mokslininkai ištobulino mikroskopijos metodą gyvų audinių ląstelių stebėjimui",
-   "url": "https://mokslolietuva.lt/2026/12/pasiekti-detaliausi-vaizdai-ftmc-mokslininkai-istobulino-mikroskopijos-metoda-gyvu-audiniu-lasteliu-stebejimui/",
-   "dek": "Kaip kuo detaliau pamatyti tai, kas plika akimi nematoma? Tai – vienas svarbesnių klausimų biologams ir medikams, kurie naudojasi mikroskopais …",
+   "title": "VDU profesorius Jonas Ruškus: negalia yra natūrali žmonijos patirties ir visuomenės įvairovės išraiška",
+   "url": "https://mokslolietuva.lt/2026/12/vdu-profesorius-jonas-ruskus-negalia-yra-naturali-zmonijos-patirties-ir-visuomenes-ivairoves-israiska/",
+   "dek": "„Nuo Nepriklausomybės atkūrimo Lietuva padarė didelę pažangą žmonių su negalia teisių pripažinimo srityje, ypač socialinių, ekonominių ir kultūrinių teisių. Tai …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-01",
+   "date": "2026-12-03",
+   "lane": "research"
+  },
+  {
+   "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
+   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-tyrimai-pristatyti-tarptautineje-emec-2026-konferencijoje/",
+   "dek": "Lapkričio 24–27 d. Klaipėdoje vyko tarptautinė konferencija „European Meeting on Environmental Chemistry“ (EMEC 2026), subūrusi daugiau kaip 500 mokslininkų iš 32 pasaulio valstybių…",
+   "source": "Gamtos tyrimai",
+   "date": "2026-12-02",
+   "lane": "animals"
+  },
+  {
+   "title": "Savaitgalis Kaune: menas Kalėdoms, paukščiai, literatės ir egzotika iš močiutės skrynios (renginiai gruodžio 4–6 d.)",
+   "url": "https://kaunaspilnas.lt/savaitgalis-kaune-menas-kaledoms-pauksciai-literates-ir-egzotika-is-mociutes-skrynios-renginiai-gruodzio-4-6-d/",
+   "dek": "PENKTADIENIS, 12 04 🖼️ Naujų parodų lankymas: „Skausmo siuvėja“ ir „Egzotika. Prigimtinis kūrybiškumas“, 10:00–18:00Nacionalinis M. K. Čiurlionio dailės muziejus, V. Putvinskio g. 55…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-03",
+   "lane": "culture"
+  },
+  {
+   "title": "Atvirukas iš beržo tošies ir aguonpienis ant tremtinių Kūčių stalo – slaptų Kalėdų istorijos",
+   "url": "https://lnm.lt/aktualijos/atvirukas-is-berzo-tosies-ir-aguonpienis-ant-tremtiniu-kuciu-stalo-slaptu-kaledu-istorijos/",
+   "dek": "Per pirmąsias Kalėdas tremtyje ant bendro stalo atsirado aguonpienio. Tauragiškis, kurį vienuolikos metų su šeima ištrėmė į Irkutsko sritį, prisiminė, kad vaišes lietuvių šeimos susinešė…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-03",
+   "lane": "culture"
+  },
+  {
+   "title": "Per lijundrą Panevėžyje – 30 avarijų per kelias ryto valandas",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/per-lijundra-panevezyje-30-avariju-per-kelias-ryto-valandas-59-2820434?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Kai panevėžiečiai išvažiavo į darbus, apledėjusiose miesto gatvėse per kelias valandas policija užfiksavo apie 30 avarijų. Kai kuriems vairuotojams nepavyko išvažiuoti nė iš daugiabučio…",
+   "source": "15min Kultūra",
+   "date": "2026-12-03",
+   "lane": "culture"
+  },
+  {
+   "title": "Nesuderintas pianinas ir viena gražiausių scenų dramoje „Žemi lūkesčiai“",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3133335/nesuderintas-pianinas-ir-viena-graziausiu-scenu-dramoje-zemi-lukesciai",
+   "dek": "Kaip sutaupyti 10 tūkstančių eurų ir netyčia sukurti vieną įsimintiniausių filmo scenų? Norvegų režisierius Eivindas Landsvikas šį klausimą galėtų atsakyti iš savo patirties, rašoma filmo…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-03",
+   "lane": "culture"
+  },
+  {
+   "title": "Atvirukas iš beržo tošies ir aguonpienis ant tremtinių Kūčių stalo – slaptų Kalėdų istorijos",
+   "url": "https://mokslolietuva.lt/2026/12/atvirukas-is-berzo-tosies-ir-aguonpienis-ant-tremtiniu-kuciu-stalo-slaptu-kaledu-istorijos/",
+   "dek": "Per pirmąsias Kalėdas tremtyje ant bendro stalo atsirado aguonpienio. Tauragiškis, kurį vienuolikos metų su šeima ištrėmė į Irkutsko sritį, prisiminė, …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-03",
    "lane": "research"
   },
   {
@@ -1797,9 +1885,9 @@
    "lane": "animals"
   },
   {
-   "title": "Dovana muziejui – daugiau nei šimtmetį skaičiuojanti retenybė",
-   "url": "https://kaunaspilnas.lt/dovana-muziejui-daugiau-nei-simtmeti-skaiciuojanti-retenybe/",
-   "dek": "Apie M. K. Čiurlionio kūrybos istoriją liudija ne tik jo paties, bet ir amžininkų darbai. Todėl naujai pažvelgti į menininko kūrybinę aplinką kvies Nacionalinio M. K. Čiurlionio dailės…",
+   "title": "Svečiuose pas Kauno maltiečius. Kas lieka, kai viską išdalini?",
+   "url": "https://kaunaspilnas.lt/sveciuose-pas-kauno-maltiecius-kas-lieka-kai-viska-isdalini/",
+   "dek": "Maltiečiai Lietuvoje atšventė savo 35-tąjį gimtadienį, 33 iš jų labdaros organizacija veikia ir Kaune. Šia proga susitikome su Kauno grupės vadove Jurgita Dovalcoviene ir projektų vadove…",
    "source": "Kaunas pilnas kultūros",
    "date": "2026-12-02",
    "lane": "culture"
@@ -1813,69 +1901,21 @@
    "lane": "culture"
   },
   {
-   "title": "Meteorologo prognozės: ar sulauksime baltų Kalėdų ir kokia žiema bus šiemet?",
-   "url": "https://www.15min.lt/naujiena/aktualu/orai/meteorologo-prognozes-ar-sulauksime-baltu-kaledu-ir-kokia-ziema-bus-siemet-60-2819386?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Lauke stipriau atvėsus, o kartais ir pasirodžius pirmosioms snaigėms, sinoptikai vis dažniau sulaukia gyventojų klausimų, kokie orai numatomi didžiosioms metų šventėms ir kokia žiema laukia…",
-   "source": "15min Kultūra",
-   "date": "2026-12-02",
-   "lane": "culture"
-  },
-  {
-   "title": "„Ne tik būrelis“ – Kretingos mėgėjų teatras didžiuojasi pastatymais ir apdovanojimais",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3118327/ne-tik-burelis-kretingos-megeju-teatras-didziuojasi-pastatymais-ir-apdovanojimais",
-   "dek": "Mėgėjų teatras – ne tik klubas ar būrelis, bet ir švietimo įstaiga, sako Kretingos mėgėjų teatro vadovas Nerijus Gedminas. Jo vadovaujamo teatro repertuare – skirtingų žanrų, epochų ir…",
+   "title": "Gyvenimo pilnatvė literatūrinėje šviesoje: apie Daujotytės romaną „Toks paprastas“",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3133306/gyvenimo-pilnatve-literaturineje-sviesoje-apie-daujotytes-romana-toks-paprastas",
+   "dek": "Vos 226 puslapių Viktorijos Daujotytės romane sutelpa Lietuvos istorijos patirčių ataidai, savo ir svetimo-kito problematika, žmogaus augimas, formavimasis, savęs ir savojo kelio ieškojimo…",
    "source": "LRT Kultūra",
-   "date": "2026-12-02",
-   "lane": "culture"
-  },
-  {
-   "title": "VU mokslininkė: maisto papildų etiketės ne visada atskleidžia tikrąją sudėtį",
-   "url": "https://mokslolietuva.lt/2026/11/vu-mokslininke-maisto-papildu-etiketes-ne-visada-atskleidzia-tikraja-sudeti/",
-   "dek": "Beveik šešis kartus daugiau veikliosios medžiagos, nei nurodyta etiketėje, sudėtyje nedeklaruotos medžiagos – tokių neatitikimų mokslininkai yra nustatę tirdami rinkoje …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-11-30",
-   "lane": "research"
-  },
-  {
-   "title": "Vilniaus rajone – klausimai dėl melioracijos: upėje išnyks saugomos gyvūnų rūšys? (dr. Justas Dainys)",
-   "url": "https://gamtostyrimai.lt/vilniaus-rajone-klausimai-del-melioracijos-upeje-isnyks-saugomos-gyvunu-rusys-dr-justas-dainys/",
-   "dek": "The post Vilniaus rajone – klausimai dėl melioracijos: upėje išnyks saugomos gyvūnų rūšys? (dr. Justas Dainys) appeared first on Gamtos tyrimų centras.",
-   "source": "Gamtos tyrimai",
-   "date": "2026-11-30",
-   "lane": "animals"
-  },
-  {
-   "title": "Lėlių teatre – premjera, pasaka ir Senelis",
-   "url": "https://kaunaspilnas.lt/leliu-teatre-premjera-pasaka-ir-senelis/",
-   "dek": "Artėjant Kalėdoms lėlių teatras virsta Kalėdų Senelio rezidencija – šventinė „Žiemos pasaka“ pasitinka dar neperžengus teatro slenksčio ir savo istoriją pasakoja jau teatro languose. O…",
-   "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-02",
-   "lane": "culture"
-  },
-  {
-   "title": "Slaptos Kalėdos, kosminė misija ir senieji burtai: Lietuvos nacionalinis muziejus kviečia turiningai laukti švenčių",
-   "url": "https://lnm.lt/aktualijos/slaptos-kaledos-kosmine-misija-ir-senieji-burtai-lietuvos-nacionalinis-muziejus-kviecia-turiningai-laukti-svenciu/",
-   "dek": "Lietuvos nacionalinio muziejaus (LNM) padaliniai Vilniuje, Kudirkos Naumiestyje, Ožkabaliuose ir Palangoje pristato plačią šventinių renginių programą. Lankytojai galės ieškoti Geležinio…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-12-01",
-   "lane": "culture"
-  },
-  {
-   "title": "Laužikas apie verbų rišimo ir Kūčių tradicijų įtraukimą į UNESCO: dalis paveldo – gilesnė",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3131336/lauzikas-apie-verbu-risimo-ir-kuciu-tradiciju-itraukima-i-unesco-dalis-paveldo-gilesne",
-   "dek": "Vilniaus verbų rišimo bei Kūčių šventės tradicijos nuo šiol – UNESCO nematerialusis kultūros paveldas. Kūčių tradicijos į paveldo sąrašą įrašytos bendradarbiaujant su Lenkija ir Ukraina…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "5 Years, Hundreds of Satellite Images: How Scientists Are Tracking Water Hyacinth in Bengaluru",
-   "url": "https://thebetterindia.com/conservation/nature/bengaluru-lakes-satellite-images-water-hyacinth-control-12858602",
-   "dek": "Bengaluru’s lakes can look very different from one season to another. A waterbody that appears open during one visit may be covered in floating green vegetation a few months later. For…",
+   "title": "An Assam Scientist Looked Closely at 2 Tiny Moths & Discovered Species Unknown to Science",
+   "url": "https://thebetterindia.com/wildlife/new-moth-species-assam-hollongapar-sanctuary-12863613",
+   "dek": "On 2 October 2025, near Assam’s Hollongapar Gibbon Sanctuary in Jorhat district, a tiny brown moth was drawn towards a lamp set up during a field survey. With delicate white markings and a…",
    "source": "The Better India",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "news"
   },
   {
@@ -1887,35 +1927,35 @@
    "lane": "news"
   },
   {
-   "title": "What a balanced Indian breakfast plate should actually look like: The 20-gram protein rule that could change your mornings",
-   "url": "https://www.hindustantimes.com/lifestyle/health/what-a-balanced-indian-breakfast-plate-should-actually-look-like-the-20-gram-protein-rule-that-could-change-your-mornings-101796101275539.html",
-   "dek": "HT Health Talk: Eggs or paneer, which breakfast protein keeps you full till lunch? The answer may surprise you and change how you build your plate.",
+   "title": "Paediatrician shares when parents should be concerned about child’s growth, lists dietary guidelines that can help",
+   "url": "https://www.hindustantimes.com/lifestyle/health/paediatrician-shares-when-parents-should-be-concerned-about-child-s-growth-lists-dietary-guidelines-that-can-help-101796287970315.html",
+   "dek": "Not all children grow at the same pace, but some may need special attention to their diet to catch up, explains Dr Sufla Saxena.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "running"
   },
   {
-   "title": "A frog last recorded in 1985 turns up in a Himalayan stream",
-   "url": "https://india.mongabay.com/2026/12/a-frog-last-recorded-in-1985-turns-up-in-a-himalayan-stream/",
-   "dek": "Saurav Chaudhary, a wildlife researcher at the Wildlife Institute of India, and Amit Badola, a field researcher with the Biodiversity Research and Conservation Foundation, were searching…",
+   "title": "Warming winters, erratic rainfall increase troubles for apricot farmers",
+   "url": "https://india.mongabay.com/2026/12/warming-winters-erratic-rainfall-increase-troubles-for-apricot-farmers/",
+   "dek": "Padma Yangchan, 54, owns one kanal (~510 square metres) of apricot orchards in Sham Valley’s Nurla village, about 80 km away from Leh district headquarters in Ladakh. Sham Valley, often…",
    "source": "Mongabay India",
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "lane": "land"
   },
   {
-   "title": "My Home Is This Landscape. And It Needs Saving",
-   "url": "https://roundglasssustain.com/naturewellbeing/kancha-gachibowli",
-   "dek": "“Campus kids” who grew up at Hyderabad Central University speak out about the deep connections and sense of well-being they derived from growing up surrounded by a vast, biodiversity-rich…",
+   "title": "Petukari or Xihu: River Kin of The Mising",
+   "url": "https://roundglasssustain.com/wild-vault/ganges-river-dolphin-assam",
+   "dek": "To protect the Ganges river dolphin, we must understand and protect the deep cultural, emotional, and practical bonds that connect indigenous riverine communities to the species",
    "source": "Roundglass Sustain",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "animals"
   },
   {
-   "title": "‘Bokshi’: How Bhargav Saikia and Harsh Vaibhav created a folk horror film rooted in Sikkim",
-   "url": "https://www.thehindu.com/entertainment/movies/bokshi-how-bhargav-saikia-and-harsh-vaibhav-created-a-folk-horror-film-rooted-in-sikkim/article71741789.ece",
-   "dek": "Bokshi, a multilingual film in Hindi, English, Nepali and a constructed tongue called Boksirit, is slated to release on December 4 in India. The eco-feminist horror thriller follows a…",
+   "title": "Aruna Sairam on opening up her playlist and stepping beyond the stage",
+   "url": "https://www.thehindu.com/entertainment/music/aruna-sairam-carnatic-music-serendipity-arts-festival/article71708273.ece",
+   "dek": "At 74, Aruna Sairam continues to explore new musical worlds as she curates Indian music at Serendipity Arts Festival in Goa",
    "source": "The Hindu Society",
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "lane": "culture"
   },
   {
@@ -1927,11 +1967,11 @@
    "lane": "culture"
   },
   {
-   "title": "‘We Teach Each Other’: This Kerala College Club Is Helping 1 Lakh+ Youth Build Apps, Games & Robots",
-   "url": "https://thebetterindia.com/technology/student-tech-community-build-ai-projects-kerala-tinkerhub-12857358",
-   "dek": "When 22-year-old Abhimanyu was growing up in Kerala, he imagined himself becoming a scientist. He was fascinated by space, biology and physics, and spent much of his childhood wondering how…",
+   "title": "How 5 Soil Testing Tools Are Helping Indian Farmers Avoid Spending on Unnecessary Fertilisers",
+   "url": "https://thebetterindia.com/farming/portable-soil-testing-tools-indian-farmers-12863382",
+   "dek": "Before sowing a new crop, a farmer has several decisions to make. Which seeds to buy? How much fertiliser to use? How much money to set aside for these expenses? But one of the most…",
    "source": "The Better India",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "news"
   },
   {
@@ -1953,11 +1993,19 @@
    "lane": "news"
   },
   {
-   "title": "Office of Auditor General Launches Six-Day Induction and Tally Training for Newly Recruited Audit Personnel",
-   "url": "https://tibet.net/office-of-auditor-general-launches-six-day-induction-and-tally-training-for-newly-recruited-audit-personnel/",
-   "dek": "Dharamshala, November 30, 2026: The Office of the Auditor General (OAG) of the Central Tibetan Administration (CTA) today inaugurated a six-day Induction Training and Tally Programme for…",
+   "title": "Taiwanese foundation honours Tibetan child education advocate targeted by China",
+   "url": "https://www.tibetanreview.net/taiwanese-foundation-honours-tibetan-child-education-advocate-targeted-by-china/",
+   "dek": "(TibetanReview.net, Dec02’26) – The Taiwan Foundation for Democracy has announced Dec 1 that it will present its 2026 Asia Democracy and Human Rights Award to Dr Gyal Lo in recognition of…",
+   "source": "Tibetan Review",
+   "date": "2026-12-02",
+   "lane": "news"
+  },
+  {
+   "title": "Tibetan Hospitals and Healthcare Centres Organise HIV/AIDS Awareness Programmes on World AIDS Day",
+   "url": "https://tibet.net/tibetan-hospitals-and-healthcare-centres-organise-hiv-aids-awareness-programmes-on-world-aids-day/",
+   "dek": "Dharamshala: On the occasion of World AIDS Day, 1 December 2026, Tibetan hospitals and healthcare centres organised HIV/AIDS awareness programmes across 36 Tibetan settlements. The…",
    "source": "Central Tibetan Administration",
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "lane": "news"
   },
   {
