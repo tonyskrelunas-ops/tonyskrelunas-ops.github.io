@@ -330,3 +330,9 @@ html[lang="ja"] .mag1106:not(#_) .np__ear,html[lang="ja"] .mag1106:not(#_) .np__
 .mag1106:not(#_) .nojs{margin:1.2rem 0 0;padding:.9rem 0 0;border-top:1px solid var(--hair);
   font-family:var(--serif);font-weight:500;font-size:.96rem;line-height:1.55;color:var(--ink-2);max-width:66ch}
 .mag1106:not(#_) .nojs a{color:var(--ink)}
+
+/* 3 Dec 2026: the footer sits on the magazine's dark ground but kept the daylight pages'
+   dark ink (2:1, barely readable). Light ink here, magazine pages only. */
+html.courage footer.ftr, html.courage footer.ftr p, html.courage footer.ftr span,
+html.courage footer.ftr li, html.courage footer.ftr .ftr__legal, html.courage footer.ftr .ftr__legal *{color:#cfc7b6 !important}
+html.courage footer.ftr a, html.courage footer.ftr h3, html.courage footer.ftr h4, html.courage footer.ftr strong{color:#eee6cf !important}
