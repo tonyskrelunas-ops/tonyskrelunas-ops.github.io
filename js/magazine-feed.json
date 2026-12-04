@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T13:25:28",
+ "generated": "2026-12-04T20:43:12",
  "lead": null,
  "mine": [
   {
@@ -870,7 +870,27 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "I wrote a novel about what a people build after the extraction economy runs out. Then I watched farmers and Indigenous leaders build it, on real ground.",
    "img": "/assets/img/journal/one-in-a-trillion/05.jpg",
-   "art": "/assets/art/dine-dawn.svg"
+   "art": "/assets/art/dine-dawn.svg",
+   "tr": {
+    "es": {
+     "href": "/es/el-suelo-es-el-argumento/",
+     "title": "El suelo es el argumento: agricultura regenerativa y el futuro que describe The Council Fire",
+     "dek": "Escribí una novela sobre lo que construye un pueblo cuando se acaba la economía de la extracción. Después vi a una sala llena de agricultores, ganaderos y líderes indígenas construirlo, en tierra real, con un análisis de suelo para probarlo.",
+     "pillar": "Desarrollo regenerativo y nueva economía"
+    },
+    "ja": {
+     "href": "/ja/jimen-koso-ga-giron-de-aru/",
+     "title": "地面こそが議論である：再生型農業と、『The Council Fire』が描く未来",
+     "dek": "私は、採取型の経済が尽きたあとに人々が築くものについて、小説を書いた。そのあと、農家、牧場主、先住民の指導者でいっぱいの部屋が、それを実際の土地の上で、証明する土壌検査とともに築くのを見た。",
+     "pillar": "再生型開発と新しい経済"
+    },
+    "lt": {
+     "href": "/lt/zeme-yra-argumentas/",
+     "title": "Žemė yra argumentas: regeneracinis žemės ūkis ir ateitis, kurią aprašo „The Council Fire“",
+     "dek": "Parašiau romaną apie tai, ką žmonės stato, kai išseka išgavimo ekonomika. Paskui mačiau salę, pilną ūkininkų, ganytojų ir čiabuvių vadovų, statančių tai tikroje žemėje, su dirvožemio tyrimu kaip įrodymu.",
+     "pillar": "Regeneracinis vystymasis ir nauja ekonomika"
+    }
+   }
   },
   {
    "slug": "stone-breath-born-on-the-solstice",
@@ -1515,11 +1535,11 @@
  ],
  "found": [
   {
-   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-   "dek": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
+   "title": "Tennessee High School Senior Runs Back into Burning Home to Save His Family",
+   "url": "https://www.goodnewsnetwork.org/tennessee-teen-saves-family-house-fire/",
+   "dek": "A Tennessee high school senior is being credited with saving his family as flames tore through their Clarksville home. He helped get his seven siblings, grandmother and their pets out of…",
    "source": "Good News Network",
-   "date": "2026-11-26",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1555,11 +1575,11 @@
    "lane": "running"
   },
   {
-   "title": "British ultrarunner in critical condition after road incident in Colombia",
-   "url": "https://runningmagazine.ca/the-scene/british-ultrarunner-in-critical-condition-after-road-incident-in-colombia/",
-   "dek": "Mike Humphreys had completed the equivalent of 291 marathons in 247 consecutive days while raising money and awareness for motor neurone disease The post British ultrarunner in critical…",
+   "title": "Australian teenage sprint phenom smashes 58-year-old national record",
+   "url": "https://runningmagazine.ca/the-scene/australian-teenage-sprint-phenom-smashes-58-year-old-national-record/",
+   "dek": "At just 15, Charlotte Ehioghae clocked 22.53 in the 200m, setting a new U20 mark and leaving the athletics world stunned The post Australian teenage sprint phenom smashes 58-year-old…",
    "source": "Canadian Running",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "running"
   },
   {
@@ -1587,19 +1607,19 @@
    "lane": "land"
   },
   {
-   "title": "Join Audubon’s 127th Christmas Bird Count to Protect Birds and Find Community",
-   "url": "https://www.audubon.org/news/join-audubons-127th-christmas-bird-count-protect-birds-and-find-community",
-   "dek": "NEW YORK — The National Audubon Society invites bird lovers and community scientists across the Western Hemisphere and the Pacific to participate in the 127th annual Audubon Christmas Bird…",
+   "title": "Celebrating the Stewards of Audubon Certified Bird-Friendly Land in California",
+   "url": "https://www.audubon.org/california/news/celebrating-stewards-of-audubon-certified-bird-friendly-land-california",
+   "dek": "With the sun sparkling on the Pacific Ocean, cattle grazing on the hillsides, and a California Condor circling overhead, the Central Coast provided an ideal backdrop for producers to hold…",
    "source": "Audubon",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "animals"
   },
   {
-   "title": "Should sacred forests count toward 30×30 global conservation goals?: Study",
-   "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
-   "dek": "Around the world, patches of forest remain protected not by law, but by belief. In the central and northern highlands of Ethiopia, native forest survives in groves around churches. In…",
+   "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
+   "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
+   "dek": "AUSTRALIA — Roughly 44,000 sable shearwaters breed on Lord Howe Island in Australia’s Tasman Sea, a protected white-sand tropical paradise. The females lay a single egg in an underground…",
    "source": "Mongabay",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "animals"
   },
   {
@@ -1611,19 +1631,19 @@
    "lane": "culture"
   },
   {
-   "title": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
-   "url": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
-   "dek": "The remains were collected by British colonial administrators and anthropologists during the first half of the 20th century. After six years of negotiations, the Pitt Rivers Museum…",
+   "title": "European Space Agency Unveils Unprecedented Catalog of Stars, Black Holes and Potential Exoplanets Spotted by Its Gaia Spacecraft",
+   "url": "https://www.smithsonianmag.com/smart-news/european-space-agency-unveils-unprecedented-catalog-of-stars-black-holes-and-potential-exoplanets-spotted-by-its-gaia-spacecraft-180989978/",
+   "dek": "Gaia retired in early 2025, but researchers have just released half the data it captured during its nearly 11-year mission. The observations will help shed light on our galaxy's origin…",
    "source": "Smithsonian",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "culture"
   },
   {
-   "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
-   "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
-   "dek": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as…",
+   "title": "Quick-Thinking Teen Rallies Family to Push 5,000-Pound SUV off Their Neighbor’s Chest (WATCH)",
+   "url": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch/",
+   "dek": "With the weight of a Chevy Tahoe pinned on his chest, Jake Williams knew there was no point in trying to scream for help—he couldn’t breathe for starters. The Ohioan was working on the SUV…",
    "source": "Good News Network",
-   "date": "2026-11-26",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1677,11 +1697,19 @@
    "lane": "news"
   },
   {
-   "title": "Madre de Dios: jóvenes indígenas impulsan alternativas económicas sostenibles frente a la minería ilegal y la falta de oportunidades laborales",
-   "url": "https://inforegion.pe/madre-de-dios-jovenes-indigenas-impulsan-alternativas-economicas-sostenibles-frente-a-la-mineria-ilegal-y-la-falta-de-oportunidades-laborales/",
-   "dek": "En Madre de Dios, tres jóvenes indígenas encontraron en el emprendimiento una op... La entrada Madre de Dios: jóvenes indígenas impulsan alternativas económicas sostenibles frente a la…",
+   "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
+   "url": "https://climatica.coop/tapa-climatica/",
+   "dek": "Esfera Climática organiza, junto al Col·legi de Periodistes de Catalunya, Climática y Covering Climate Now, una nueva edición de La Tapa Climàtica, un evento para periodistas en el que tres…",
+   "source": "Climática",
+   "date": "2026-12-04",
+   "lane": "news"
+  },
+  {
+   "title": "Miles de familias participarán en proyectos que buscan restaurar bosques y proteger fuentes de agua en la Amazonía peruana",
+   "url": "https://inforegion.pe/miles-de-familias-participaran-en-proyectos-que-buscan-restaurar-bosques-y-proteger-fuentes-de-agua-en-la-amazonia-peruana/",
+   "dek": "La degradación de los bosques representa uno de los principales desafíos ambient... La entrada Miles de familias participarán en proyectos que buscan restaurar bosques y proteger fuentes de…",
    "source": "Inforegión",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1733,28 +1761,20 @@
    "lane": "culture"
   },
   {
-   "title": "Cinco especies de félidos, incluido el imponente otorongo, habitan los bosques del Parque Nacional Tingo María y revelan la riqueza de su biodiversida",
-   "url": "https://inforegion.pe/cinco-especies-de-felidos-incluido-el-imponente-otorongo-habitan-los-bosques-del-parque-nacional-tingo-maria-y-revelan-la-riqueza-de-su-biodiversidad-video/",
-   "dek": "La entrada Cinco especies de félidos, incluido el imponente otorongo, habitan los bosques del Parque Nacional Tingo María y revelan la riqueza de su biodiversidad (vídeo) se publicó primero…",
-   "source": "Inforegión",
-   "date": "2026-12-02",
+   "title": "Pablo Izquierdo, coordinador de Ecoinsomnes: «No podemos rendirnos al desánimo, no es momento de bajar los brazos»",
+   "url": "https://climatica.coop/entrevista-pablo-izquierdo-ecoinsomnes/",
+   "dek": "El neurocientífico y especialista en comunicación de salud y medioambiente presenta su primer libro, 'Rebrotar', un ensayo en el que dibuja –de la mano de la regeneración de la naturaleza–…",
+   "source": "Climática",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
-   "title": "Davivienda destinará $25.000 millones para reconstruir 120 hogares junto a Fedecafe",
-   "url": "https://www.agronegocios.co/agricultura/davivienda-destinara-25-000-millones-para-reconstruir-120-hogares-junto-a-fedecafe-4539943",
-   "dek": "La iniciativa estará dirigida a los hogares más vulnerables, clasificados en los grupos A, B y C del Sisbén, ubicados en municipios cafeteros de siete departamentos",
-   "source": "Agronegocios",
-   "date": "2026-12-03",
-   "lane": "land"
-  },
-  {
-   "title": "Historias sobre la conservación del felino más grande de América: el jaguar",
-   "url": "https://es.mongabay.com/specials/2026/11/historias-sobre-la-conservacion-del-felino-mas-grande-de-america-el-jaguar/",
-   "dek": "A propósito del Día Internacional del Jaguar, que se celebra cada año el 29 de noviembre, resulta más que pertinente recordar la importancia de proteger al felino más grande de América y…",
-   "source": "Mongabay Latam",
-   "date": "2026-11-30",
-   "lane": "animals"
+   "title": "Proyecto de jóvenes que protegen los glaciares de la Cordillera Blanca obtiene el segundo lugar en los ETF Green Skills Award 2026",
+   "url": "https://inforegion.pe/proyecto-de-jovenes-que-protegen-los-glaciares-de-la-cordillera-blanca-obtiene-el-segundo-lugar-en-los-etf-green-skills-award-2026/",
+   "dek": "Quince jóvenes de comunidades del Callejón de Huaylas, en Áncash, participan en ... La entrada Proyecto de jóvenes que protegen los glaciares de la Cordillera Blanca obtiene el segundo…",
+   "source": "Inforegión",
+   "date": "2026-12-04",
+   "lane": "news"
   }
  ],
  "found_ja": [
@@ -1773,6 +1793,14 @@
    "source": "greenz.jp",
    "date": "2026-11-25",
    "lane": "news"
+  },
+  {
+   "title": "JA全農と協友アグリが共同開発 新規水稲用除草剤「シュタルク®」剤を発売",
+   "url": "https://agri.mynavi.jp/2026_12_04_629976/",
+   "dek": "近年の水稲栽培では、後発ノビエや雑草イネ、クログワイ、オモダカに加え、特定外来生物のナガエツルノゲイトウなど、従来の防除体系だけでは対応が難しい雑草が増加しています。そうした現場課題の解決に向け、JA全農と協友アグリは12月2日、新規有効成分「シュタルク®（一般名：シクロピラニル）」を含んだ水稲用除草剤の販売開始発表会を都内で開催しました。両者が共同開発を進めてきた新成分で、長…",
+   "source": "マイナビ農業",
+   "date": "2026-12-04",
+   "lane": "land"
   },
   {
    "title": "世界で広がる盆栽（BONSAI）：生きた芸術を支える知識と技術",
@@ -1807,28 +1835,20 @@
    "lane": "news"
   },
   {
+   "title": "青色申告特別控除が最大75万円に！ ソリマチ「農業簿記14」発売 AI機能や電子申告機能を強化",
+   "url": "https://agri.mynavi.jp/2026_12_03_629285/",
+   "dek": "農業者向けの会計ソフトを提供するソリマチ株式会社（以下、ソリマチ）は、2026年11月27日、最新バージョン「農業簿記14」を発売しました。2027年分の確定申告から適用予定の青色申告特別控除や、今後予定されている税制・制度改正にも対応しています。e-Taxによる電子申告やAIによる帳簿作成支援機能を強化し、農業者の記帳・申告業務をサポートします。",
+   "source": "マイナビ農業",
+   "date": "2026-12-03",
+   "lane": "land"
+  },
+  {
    "title": "2026年11月 日本の出来事",
    "url": "https://www.nippon.com/ja/articles/-/56837",
    "dek": "火災消失から7年、首里城正殿（那覇市）の復元が完成。横綱大の里は、昇進9場所目で初めて最高位での連覇。高市早苗首相は国際会議で訪中するも、習近平国家主席との首脳会議は実現せず、米国からは最大15％の新関税案を提示されるなど11月の日本の主な出来事を振り返る。",
    "source": "Nippon.com",
    "date": "2026-12-01",
    "lane": "culture"
-  },
-  {
-   "title": "高松宮殿下記念世界文化賞受賞！ ベルリン・ユダヤ博物館を手がけたダニエル・リベスキンドにインタビュー。",
-   "url": "https://casabrutus.com/categories/architecture/497047",
-   "dek": "1989年の〈ベルリン・ユダヤ博物館〉のコンペでセンセーションを巻き起こしたダニエル・リベスキンド。その彼が高松宮殿下記念世界文化賞を受賞しました。80歳を迎えた彼は今どんな景色を見ているのか、来日した彼に聞きました。",
-   "source": "Casa Brutus",
-   "date": "2026-12-02",
-   "lane": "culture"
-  },
-  {
-   "title": "「福祉」の枠を超えて、人と人が出会う。トントゥフェスティバルがまく、つながりの種",
-   "url": "https://ideasforgood.jp/2026/12/02/tonttu-festival-inclusive-community/",
-   "dek": "障害の有無を超え、約1万人が集った「トントゥフェスティバル」。共に楽しみ、働く体験を通じて、人と人とのつながりを育むフェスです。出会いが未来の居場所や役割につながる可能性を探ります。 The post 「福祉」の枠を超えて、人と人が出会う。トントゥフェスティバルがまく、つながりの種 first appeared on IDEAS FOR GOOD.",
-   "source": "IDEAS FOR GOOD",
-   "date": "2026-12-01",
-   "lane": "news"
   }
  ],
  "found_lt": [
@@ -1865,9 +1885,9 @@
    "lane": "culture"
   },
   {
-   "title": "Vyriausybę formuojantis Gadi Eisenkotas žada atkurti Izraelio įvaizdį",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/vyriausybe-formuojantis-gadi-eisenkotas-zada-atkurti-izraelio-ivaizdi-57-2821490?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Gadi Eisenkotas (Gadis Aizenkotas), kuris, atrodo, yra ant naujos Izraelio vyriausybės suformavimo slenksčio, penktadienį sakė, kad nori atkurti savo šalies tarptautinę padėtį.",
+   "title": "Iš naikinamo Ukrainos miesto pabėgusio žurnalisto išpažintis: pasaulis turi žinoti",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/is-naikinamo-ukrainos-miesto-pabegusio-zurnalisto-ispazintis-pasaulis-turi-zinoti-57-2819256?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Per 12,5 metų iš namų jam teko bėgti tris kartus. Tai Kramatorske gyvenusio ukrainiečio tikrovė. Jo liudijimas yra ir milijonų Ukrainos gyventojų liudijimas – dauguma išgyveno tą patį…",
    "source": "15min Kultūra",
    "date": "2026-12-04",
    "lane": "culture"
@@ -1905,6 +1925,14 @@
    "lane": "culture"
   },
   {
+   "title": "Vilniuje dingo nepilnametė: išvažiavo autobusu į miestą ir nebegrįžo",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/vilniuje-dingo-nepilnamete-isejo-is-namu-ir-nebegrizo-59-2821744?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Vilniaus policija ieško dingusios 2005 metais gimusios Augustės Bartuškevičiūtės. Mergina gruodžio 3 dieną išėjo iš namų Vilniuje ir iki šiol negrįžo.",
+   "source": "15min Kultūra",
+   "date": "2026-12-04",
+   "lane": "culture"
+  },
+  {
    "title": "Klaipėdoje atidaroma neįprasta klausykla: išsikalbėti bus galima medžiams",
    "url": "https://www.lrt.lt/naujienos/kultura/12/3134207/klaipedoje-atidaroma-neiprasta-klausykla-issikalbeti-bus-galima-medziams",
    "dek": "Šventinį metą Klaipėdoje duris atveria netradicinė sakrališka erdvė – klausykla, kurioje išsisakyti ar tiesiog pabūti su savo mintimis kvies medžiai, rašoma Klaipėdos „Memelio miesto“…",
@@ -1919,21 +1947,13 @@
    "source": "Gamtos tyrimai",
    "date": "2026-12-01",
    "lane": "animals"
-  },
-  {
-   "title": "Svečiuose pas Kauno maltiečius. Kas lieka, kai viską išdalini?",
-   "url": "https://kaunaspilnas.lt/sveciuose-pas-kauno-maltiecius-kas-lieka-kai-viska-isdalini/",
-   "dek": "Maltiečiai Lietuvoje atšventė savo 35-tąjį gimtadienį, 33 iš jų labdaros organizacija veikia ir Kaune. Šia proga susitikome su Kauno grupės vadove Jurgita Dovalcoviene ir projektų vadove…",
-   "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-02",
-   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "People Once Came to Hyderabad’s Stepwells for Water; Now They’re Coming Back for Art & Music",
-   "url": "https://thebetterindia.com/sustainability/baoli-art-sangam-hyderabad-stepwell-art-festival-12866135",
-   "dek": "Imagine spending an evening listening to classical music, surrounded by stone walls and centuries-old stairs that once led people to water. Or discovering the verses of a forgotten poet at…",
+   "title": "2026 Rewind: The Wins, the Records & the Comebacks That Made This Year Special for Indian Sports",
+   "url": "https://thebetterindia.com/sports/indian-sports-achievements-2026-historic-moments-12862875",
+   "dek": "A wrestler fought back from six points down to become a world champion. India's women lifted an Asian Games hockey gold after 44 years. And the country's para-athletes returned home with a…",
    "source": "The Better India",
    "date": "2026-12-04",
    "lane": "news"
@@ -1947,9 +1967,9 @@
    "lane": "news"
   },
   {
-   "title": "What happens when you stop taking GLP-1 drugs? Endocrinologist explains weight regain, why monitoring nutrition and physical activity matters",
-   "url": "https://www.hindustantimes.com/lifestyle/health/what-happens-when-you-stop-taking-glp1-drugs-endocrinologist-explains-weight-regain-why-monitoring-nutrition-and-physical-activity-matters-101796373860886.html",
-   "dek": "After stopping GLP-1 medicines, hunger and food cravings can return, and weight may rise. Endocrinologist Dr Trupti Nagendra explains why it happens.",
+   "title": "Dermatologist explains how hairstyles and frequent styling can affect hair health in winter, lists ways to minimise damage",
+   "url": "https://www.hindustantimes.com/lifestyle/health/dermatologist-explains-how-hairstyles-and-frequent-styling-can-affect-hair-health-in-winter-lists-ways-to-minimise-damage-101796389289599.html",
+   "dek": "Winter hair often feels dry and coarse, and while changing atmospheric conditions play a role, overdoing hair styling makes things worse, shares Dr Bhawuk Dhir.",
    "source": "Hindustan Times Health",
    "date": "2026-12-04",
    "lane": "running"
@@ -1987,9 +2007,9 @@
    "lane": "culture"
   },
   {
-   "title": "What Do Earthworms, Ants & Termites Have To Do With the Food on Your Plate? Quite a Lot",
-   "url": "https://thebetterindia.com/conservation/nature/earthworms-ants-termites-soil-health-india-12865145",
-   "dek": "When farmers in Punjab and Haryana began receiving payments for adopting regenerative farming practices in September this year, the development offered a glimpse of how India's agricultural…",
+   "title": "People Once Came to Hyderabad’s Stepwells for Water; Now They’re Coming Back for Art & Music",
+   "url": "https://thebetterindia.com/sustainability/baoli-art-sangam-hyderabad-stepwell-art-festival-12866135",
+   "dek": "Imagine spending an evening listening to classical music, surrounded by stone walls and centuries-old stairs that once led people to water. Or discovering the verses of a forgotten poet at…",
    "source": "The Better India",
    "date": "2026-12-04",
    "lane": "news"
@@ -2005,11 +2025,11 @@
  ],
  "found_tibet": [
   {
-   "title": "Tibetan scholar named 2026 Asia Democracy and Human Rights Award Laureate",
-   "url": "https://phayul.com/2026/12/tibetan-scholar-named-2026-asia-democracy-and-human-rights-award-laureate/",
-   "dek": "Tenzin Nyidon DHARAMSHALA, Dec. 1: Tibetan educational sociologist and rights advocate Dr. Gyal Lo has been named the 2026 recipient of the Taiwan Foundation for Democracy’s Asia Democracy…",
+   "title": "Dalai Lama departs for winter sojourn at Tashi Lhunpo Monastery in South India",
+   "url": "https://phayul.com/2026/12/dalai-lama-departs-for-winter-sojourn-at-tashi-lhunpo-monastery-in-south-india/",
+   "dek": "Tenzin Nyidon DHARAMSHALA, Dec. 4: Tibetan Buddhist leader His Holiness the 14th Dalai Lama departed Dharamshala on Friday morning for a visit to South India, where he is scheduled to stay…",
    "source": "Phayul",
-   "date": "2026-12-01",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -2026,6 +2046,14 @@
    "dek": "Dharamshala: On the occasion of World AIDS Day, 1 December 2026, Tibetan hospitals and healthcare centres organised HIV/AIDS awareness programmes across 36 Tibetan settlements. The…",
    "source": "Central Tibetan Administration",
    "date": "2026-12-03",
+   "lane": "news"
+  },
+  {
+   "title": "Tibetan scholar named 2026 Asia Democracy and Human Rights Award Laureate",
+   "url": "https://phayul.com/2026/12/tibetan-scholar-named-2026-asia-democracy-and-human-rights-award-laureate/",
+   "dek": "Tenzin Nyidon DHARAMSHALA, Dec. 1: Tibetan educational sociologist and rights advocate Dr. Gyal Lo has been named the 2026 recipient of the Taiwan Foundation for Democracy’s Asia Democracy…",
+   "source": "Phayul",
+   "date": "2026-12-01",
    "lane": "news"
   },
   {
