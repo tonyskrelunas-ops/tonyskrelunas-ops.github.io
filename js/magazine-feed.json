@@ -1,7 +1,27 @@
 {
- "generated": "2026-12-03T15:00:21",
+ "generated": "2026-12-04T13:25:28",
  "lead": null,
  "mine": [
+  {
+   "slug": "why-i-always-wear-a-hat",
+   "href": "/journal/why-i-always-wear-a-hat/",
+   "title": "Why I Always Wear a Hat",
+   "date": "2026-12-04",
+   "pillar": "Human Resilience",
+   "dek": "My great-grandpa always told me to dress with honor no matter what.",
+   "img": "/assets/img/journal-1204/why-i-always-wear-a-hat-1600.jpg",
+   "art": "/assets/art/four-capitals.svg"
+  },
+  {
+   "slug": "why-i-run-in-the-heat",
+   "href": "/journal/why-i-run-in-the-heat/",
+   "title": "Why I Run in the Heat",
+   "date": "2026-12-04",
+   "pillar": "Human Resilience",
+   "dek": "You kind of feel crazy out there, but I'm not the only one.",
+   "img": "/assets/img/journal-1204/why-i-run-in-the-heat-1600.jpg",
+   "art": "/assets/art/baltic-oak.svg"
+  },
   {
    "slug": "the-original-healers",
    "href": "/journal/the-original-healers/",
@@ -10,7 +30,7 @@
    "pillar": "Community Resilience",
    "dek": "We're the original healers, right?",
    "img": "/assets/img/journal-1201/the-original-healers-1600.jpg",
-   "art": "/assets/art/four-capitals.svg",
+   "art": "/assets/art/japan-bridge.svg",
    "tr": {
     "es": {
      "href": "/es/los-sanadores-originales/",
@@ -40,7 +60,7 @@
    "pillar": "Human Resilience",
    "dek": "You don't let the person kind of go back to themselves.",
    "img": "/assets/img/journal-1201/why-i-give-it-three-days-1600.jpg",
-   "art": "/assets/art/baltic-oak.svg",
+   "art": "/assets/art/dine-mountains.svg",
    "tr": {
     "es": {
      "href": "/es/por-que-le-doy-tres-dias/",
@@ -70,7 +90,7 @@
    "pillar": "Human Resilience",
    "dek": "Some days you're going to wake up negative, you just have those days.",
    "img": "/assets/img/journal-1127/it-was-just-not-my-day-1600.jpg",
-   "art": "/assets/art/japan-bridge.svg",
+   "art": "/assets/art/baltic-juosta.svg",
    "tr": {
     "es": {
      "href": "/es/simplemente-no-fue-mi-dia/",
@@ -100,7 +120,7 @@
    "pillar": "Human Resilience",
    "dek": "You're taught that your home is with you.",
    "img": "/assets/img/journal-1127/what-the-navigators-were-not-allowed-to-miss-1600.jpg",
-   "art": "/assets/art/dine-mountains.svg",
+   "art": "/assets/art/dine-dawn.svg",
    "tr": {
     "es": {
      "href": "/es/lo-que-los-navegantes-no-podian-extranar/",
@@ -130,7 +150,7 @@
    "pillar": "The Books",
    "dek": "I started writing because of the climate crisis and a dream I kept having of what is to come. Here it is in my own words, and the call it became.",
    "img": "/assets/img/journal-1126/the-dream-behind-everything-i-write-1600.jpg",
-   "art": "/assets/art/baltic-juosta.svg",
+   "art": "/assets/art/japan-enso.svg",
    "tr": {
     "es": {
      "href": "/es/el-sueno-detras-de-todo-lo-que-escribo/",
@@ -160,7 +180,7 @@
    "pillar": "Human Resilience",
    "dek": "I was going to use it as a training run, but my competitiveness really came out.",
    "img": "/assets/img/journal-1124/the-5k-i-meant-to-jog-1600.jpg",
-   "art": "/assets/art/dine-dawn.svg",
+   "art": "/assets/art/baltic-sun.svg",
    "tr": {
     "es": {
      "href": "/es/el-5k-que-pense-trotar/",
@@ -190,7 +210,7 @@
    "pillar": "Human Resilience",
    "dek": "We all put roadblocks up for us. Oh, I have this. I can't do this. This always happens.",
    "img": "/assets/img/journal-1124/what-i-asked-the-room-not-to-say-1600.jpg",
-   "art": "/assets/art/japan-enso.svg",
+   "art": "/assets/art/dine-hogan.svg",
    "tr": {
     "es": {
      "href": "/es/lo-que-pedi-a-la-sala-que-no-dijera/",
@@ -220,7 +240,7 @@
    "pillar": "Human Resilience",
    "dek": "They make you gifts, they make you food, they make you things that are light that you can carry.",
    "img": "/assets/img/journal-1120/gifts-light-enough-to-carry-1600.jpg",
-   "art": "/assets/art/baltic-sun.svg",
+   "art": "/assets/art/four-capitals.svg",
    "tr": {
     "es": {
      "href": "/es/regalos-lo-bastante-ligeros-para-llevarlos/",
@@ -250,7 +270,7 @@
    "pillar": "Human Resilience",
    "dek": "Your job is not to worry, your job is to stay in the moment, and the body can be taught to do that one small piece at a time.",
    "img": "/assets/img/journal-1120/why-i-keep-my-mouth-slightly-open-1600.jpg",
-   "art": "/assets/art/dine-hogan.svg",
+   "art": "/assets/art/baltic-oak.svg",
    "tr": {
     "es": {
      "href": "/es/por-que-mantengo-la-boca-ligeramente-abierta/",
@@ -280,7 +300,7 @@
    "pillar": "Human Resilience",
    "dek": "For anyone in the world, twenty to forty, who is struggling and feels they are not enough. Eight small daily practices that rebuilt my confidence from the ground up, and can rebuild yours.",
    "img": "/assets/img/journal-1116/returning-is-the-skill-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/japan-bridge.svg"
   },
   {
    "slug": "the-year-i-failed-out-of-college",
@@ -290,7 +310,7 @@
    "pillar": "Human Resilience",
    "dek": "When we lost Masan, I was in a daze. My grades were bad, and I lost my scholarship. My grandmother Ada let me rest a few nights, and then she put me to work.",
    "img": "/assets/img/journal-1114/the-year-i-failed-out-of-college-1600.jpg",
-   "art": "/assets/art/baltic-oak.svg",
+   "art": "/assets/art/dine-mountains.svg",
    "tr": {
     "es": {
      "href": "/es/el-ano-que-reprobe-la-universidad/",
@@ -320,7 +340,7 @@
    "pillar": "Community Resilience",
    "dek": "The method I carried from community to community for thirty years works just as well on one person, and on the home around that person.",
    "img": "/assets/img/journal-1114/what-a-million-community-plans-taught-me-about-one-life-1600.jpg",
-   "art": "/assets/art/japan-bridge.svg",
+   "art": "/assets/art/baltic-juosta.svg",
    "tr": {
     "es": {
      "href": "/es/lo-que-un-millon-de-planes-comunitarios-me-ensenaron/",
@@ -350,7 +370,7 @@
    "pillar": "Human Resilience",
    "dek": "Remember a day when everything just went right. A simple exercise from a leadership day in northern Arizona, and the one question that excited the room most.",
    "img": "/assets/img/journal-1110/the-day-everything-went-right-og-1200x630.jpg",
-   "art": "/assets/art/dine-mountains.svg",
+   "art": "/assets/art/dine-dawn.svg",
    "tr": {
     "es": {
      "href": "/es/el-dia-en-que-todo-salio-bien/",
@@ -380,7 +400,7 @@
    "pillar": "Intergenerational Healing",
    "dek": "The voice that says you are missing out, and the older question underneath it: who will this hold up?",
    "img": "/assets/img/journal-1110/the-work-only-my-grandmother-knew-about-og-1200x630.jpg",
-   "art": "/assets/art/baltic-juosta.svg",
+   "art": "/assets/art/japan-enso.svg",
    "tr": {
     "es": {
      "href": "/es/el-trabajo-que-solo-mi-abuela-conocia/",
@@ -410,7 +430,7 @@
    "pillar": "Human Resilience",
    "dek": "An evening at Prescott College. A greeting in Tzotzil, a navigator who gave away what he was told to keep, and a small stone that teaches a body how to run.",
    "img": "/assets/img/prescott-fire-circle.jpg",
-   "art": "/assets/art/dine-dawn.svg",
+   "art": "/assets/art/baltic-sun.svg",
    "tr": {
     "es": {
      "href": "/es/que-dice-tu-corazon/",
@@ -440,7 +460,7 @@
    "pillar": "Human Resilience",
    "dek": "You cannot think bad about others and keep a regulated nervous system. What decolonizing wellness asks of a home, and the old roles a calm home was built to raise.",
    "img": "/assets/img/a-home-calm-enough-to-teach-in.jpg",
-   "art": "/assets/art/japan-enso.svg",
+   "art": "/assets/art/dine-hogan.svg",
    "tr": {
     "es": {
      "href": "/es/un-hogar-tranquilo-para-ensenar/",
@@ -470,7 +490,7 @@
    "pillar": "Human Resilience",
    "dek": "In the long crossing, the first test is a spring that should be flowing and is dry. What you do next was taught long before you got there. A joke, a seat, and an old song.",
    "img": "/assets/img/a-joke-at-the-dry-spring.jpg",
-   "art": "/assets/art/baltic-sun.svg",
+   "art": "/assets/art/four-capitals.svg",
    "tr": {
     "es": {
      "href": "/es/un-chiste-en-el-manantial-seco/",
@@ -500,7 +520,7 @@
    "pillar": "Human Resilience",
    "dek": "On Labor Day morning, facing the San Francisco Peaks, I recorded a meditation about an old trail. The part that stays with me is the knowledge that was waiting in us all along.",
    "img": "/assets/img/little-piles-of-rock.jpg",
-   "art": "/assets/art/dine-hogan.svg",
+   "art": "/assets/art/baltic-oak.svg",
    "tr": {
     "es": {
      "href": "/es/montoncitos-de-piedra/",
@@ -530,7 +550,7 @@
    "pillar": "Human Resilience",
    "dek": "Hopi opened its door to this work. The far messengers, the science of the nervous system, and the tools a nation that has kept its covenant took home.",
    "img": "/assets/img/far-messengers-shore.jpg",
-   "art": "/assets/art/four-capitals.svg",
+   "art": "/assets/art/japan-bridge.svg",
    "tr": {
     "es": {
      "href": "/es/resiliencia-duradera-cultura-antigua/",
@@ -560,7 +580,7 @@
    "pillar": "Community Resilience",
    "dek": "The Council Fire is out with a new cover. Twelve keepers, the instructions our ancestors left, and a path through hard times that has been walked before.",
    "img": "/assets/img/the-council-fire-arrives-with-a-family-on-its-cover.jpg",
-   "art": "/assets/art/baltic-oak.svg",
+   "art": "/assets/art/dine-mountains.svg",
    "tr": {
     "es": {
      "href": "/es/the-council-fire-llega-con-una-familia/",
@@ -590,7 +610,7 @@
    "pillar": "Human Resilience",
    "dek": "The news carries the alarm. The far messengers carry what we need. Nine places where people protected a spring, a seed, a forest or a language this week.",
    "img": "/assets/img/where-hope-was-built-this-week.jpg",
-   "art": "/assets/art/japan-bridge.svg"
+   "art": "/assets/art/baltic-juosta.svg"
   },
   {
    "slug": "why-i-call-the-sheep-camp-a-retreat",
@@ -600,7 +620,7 @@
    "pillar": "Human Resilience",
    "dek": "Digging out a corral is hard, dirty work, and I call it a retreat. The research on what one word does to the body says a great deal about what a family hands down.",
    "img": "/assets/img/why-i-call-the-sheep-camp-a-retreat.jpg",
-   "art": "/assets/art/dine-mountains.svg",
+   "art": "/assets/art/dine-dawn.svg",
    "tr": {
     "es": {
      "href": "/es/por-que-le-llamo-retiro-al-campamento-de-borregos/",
@@ -630,7 +650,7 @@
    "pillar": "The Movement",
    "dek": "It began in 2021 under a different name. Five years later there are two novels out, a doctorate underway, and the same stubborn idea: that what a people reads every morning decides something",
    "img": "/assets/img/v2/horse-only-900px.jpg",
-   "art": "/assets/art/baltic-juosta.svg",
+   "art": "/assets/art/japan-enso.svg",
    "tr": {
     "es": {
      "href": "/es/por-que-empece-una-revista/",
@@ -660,7 +680,7 @@
    "pillar": "Human Resilience",
    "dek": "My great-grandmother corrected careless speech the way she corrected a tool set down in the wrong place. Forty years later I understand why they were the same error.",
    "img": "/assets/img/canyon-family.jpg",
-   "art": "/assets/art/dine-dawn.svg",
+   "art": "/assets/art/baltic-sun.svg",
    "tr": {
     "es": {
      "href": "/es/hable-solo-lo-que-quiera-construir/",
@@ -690,7 +710,7 @@
    "pillar": "Human Resilience",
    "dek": "My grandfather never had money and was never poor a day in his life. Abundance turns out to be a question about perception, not arithmetic.",
    "img": "/assets/img/land-healing.jpg",
-   "art": "/assets/art/japan-enso.svg",
+   "art": "/assets/art/dine-hogan.svg",
    "tr": {
     "es": {
      "href": "/es/el-deseo-angosta-la-mirada/",
@@ -720,7 +740,7 @@
    "pillar": "The Books",
    "dek": "Stone Breath has entered worldwide distribution: Apple Books, Kobo, booksellers from Berlin to Sydney. One universal link reaches all of it.",
    "img": "/assets/img/stone-breath-cover.jpg?v=1122",
-   "art": "/assets/art/baltic-sun.svg",
+   "art": "/assets/art/four-capitals.svg",
    "tr": {
     "ja": {
      "href": "/ja/ishi-no-kokyu-sekai-e/",
@@ -750,7 +770,7 @@
    "pillar": "Leadership & Business",
    "dek": "Phil Jackson put silence, story and a circle into the most pressured organization in American sport and won 72 games. He had to borrow the pieces.",
    "img": "/assets/img/ta/barrels-group-2000x1500.jpg",
-   "art": "/assets/art/dine-hogan.svg",
+   "art": "/assets/art/baltic-oak.svg",
    "tr": {
     "es": {
      "href": "/es/el-entrenador-que-tomo-prestado-el-circulo/",
@@ -780,7 +800,7 @@
    "pillar": "The Movement",
    "dek": "About twenty people came to the meditation. What they got was not a meditation. It was a crossing with a destination, and at the far end they were expected.",
    "img": "/assets/img/journal/the-first-fire/missy-and-henry.jpg",
-   "art": "/assets/art/four-capitals.svg",
+   "art": "/assets/art/japan-bridge.svg",
    "tr": {
     "es": {
      "href": "/es/el-primer-fuego/",
@@ -810,7 +830,7 @@
    "pillar": "Stories I Carry",
    "dek": "A Sámi reindeer herder, taught properly and entirely correct, standing on ice. What to do when the knowledge itself is no longer true.",
    "img": "/assets/img/land/aspen-grove.jpg",
-   "art": "/assets/art/baltic-oak.svg",
+   "art": "/assets/art/dine-mountains.svg",
    "tr": {
     "es": {
      "href": "/es/el-invierno-que-no-llego/",
@@ -840,7 +860,7 @@
    "pillar": "The Books · The Doctorate",
    "dek": "For most of human history, every people on earth kept a special kind of person. The one who went out. Who crossed what could not be crossed, received another people’s world, and carried it h",
    "img": "/assets/img/far-messengers-cover.jpg",
-   "art": "/assets/art/japan-bridge.svg"
+   "art": "/assets/art/baltic-juosta.svg"
   },
   {
    "slug": "the-ground-is-the-argument",
@@ -850,7 +870,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "I wrote a novel about what a people build after the extraction economy runs out. Then I watched farmers and Indigenous leaders build it, on real ground.",
    "img": "/assets/img/journal/one-in-a-trillion/05.jpg",
-   "art": "/assets/art/dine-mountains.svg"
+   "art": "/assets/art/dine-dawn.svg"
   },
   {
    "slug": "stone-breath-born-on-the-solstice",
@@ -860,7 +880,7 @@
    "pillar": "The Books",
    "dek": "A novel about the songs we carry across oceans — and the roots that a lifetime of forgetting could never take. Released on the solstice, on purpose.",
    "img": "/assets/img/journal/stone-breath-born-on-the-solstice/0.jpeg?v=1122",
-   "art": "/assets/art/baltic-juosta.svg"
+   "art": "/assets/art/japan-enso.svg"
   },
   {
    "slug": "they-tried-to-erase-a-whole-people",
@@ -870,7 +890,7 @@
    "pillar": "About / The Story",
    "dek": "Book smugglers, song keepers, and a basketball team in tie-dye. The story of a people who were supposed to vanish and came back singing.",
    "img": "/assets/img/world/baltic-forest.jpg",
-   "art": "/assets/art/dine-dawn.svg",
+   "art": "/assets/art/baltic-sun.svg",
    "tr": {
     "es": {
      "href": "/es/intentaron-borrar-a-todo-un-pueblo/",
@@ -900,7 +920,7 @@
    "pillar": "Global · One Operating System",
    "dek": "A people is not its territory — it is the thread: the language, the prayer, the way of raising children. Reflections from Machik Weekend in New York, and what the Tibetan community in exile ",
    "img": "/assets/img/far-messengers-mountain.jpg",
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/dine-hogan.svg"
   },
   {
    "slug": "twenty-five-years-to-the-podium-prescott-commencement",
@@ -910,7 +930,7 @@
    "pillar": "The Doctorate",
    "dek": "I started this doctorate as an extension of my MBA more than twenty-five years ago. Last year I gave the PhD commencement address at Prescott College. Here is what happened in between — and ",
    "img": "/assets/img/tony/speaking-podium-sash.jpg",
-   "art": "/assets/art/baltic-sun.svg",
+   "art": "/assets/art/four-capitals.svg",
    "tr": {
     "es": {
      "href": "/es/veinticinco-anos-hasta-ese-podio/",
@@ -940,7 +960,7 @@
    "pillar": "About / Reflections",
    "dek": "In a gallery full of grief and color, a room of strangers became a circle. I picked up a pen for the first time and wrote my way back.",
    "img": "/assets/img/journal/what-the-cottonwood-sings-roots-workshop/0.jpg",
-   "art": "/assets/art/dine-hogan.svg"
+   "art": "/assets/art/baltic-oak.svg"
   },
   {
    "slug": "one-in-a-trillion",
@@ -950,7 +970,7 @@
    "pillar": "Reflections",
    "dek": "Invited to Abundance Week at Rancho La Puerta to meet Tom Blue Wolf and Pat Mitchell — and the hour under the papel picado that came of it.",
    "img": "/assets/img/journal/one-in-a-trillion/00.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/japan-bridge.svg"
   },
   {
    "slug": "the-ancestral-code-for-living-to-100",
@@ -960,7 +980,7 @@
    "pillar": "Health & Longevity",
    "dek": "Across the world, the peoples who reach a hundred are not lucky — they are living a code their ancestors wrote into food, movement, purpose, and song. We did not lose it. We stopped reading ",
    "img": "/assets/img/journal/the-ancestral-code-for-living-to-100/0.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/dine-mountains.svg"
   },
   {
    "slug": "ai-robotics-repair-warming-world",
@@ -970,7 +990,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "A warming planet is asking hard questions. What if the intelligence we built to speed up extraction could be turned, deliberately, toward repair?",
    "img": "/assets/img/journal/ai-robotics-repair-warming-world/0.jpg",
-   "art": "/assets/art/japan-bridge.svg"
+   "art": "/assets/art/baltic-juosta.svg"
   },
   {
    "slug": "the-silent-theft",
@@ -980,7 +1000,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "We track every barrel, every dollar, every ton — and let the one irreplaceable resource evaporate: human genius. This is the anatomy of a silent theft, and the map back to an honorable harve",
    "img": "/assets/img/journal/the-silent-theft/0.jpg",
-   "art": "/assets/art/dine-mountains.svg"
+   "art": "/assets/art/dine-dawn.svg"
   },
   {
    "slug": "the-final-council-post-extraction-future",
@@ -990,7 +1010,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "A recurring dream of a council that vets the future before it is built, and a blueprint for encoding reciprocity into AI, robotics and the next economy.",
    "img": "/assets/img/journal/the-final-council-post-extraction-future/0.jpg",
-   "art": "/assets/art/baltic-juosta.svg"
+   "art": "/assets/art/japan-enso.svg"
   },
   {
    "slug": "seeds-of-the-ancestors",
@@ -1000,7 +1020,7 @@
    "pillar": "Food Systems & Agriculture",
    "dek": "The blueprint for a sustainable future is not a new invention waiting to be engineered. It is an ancient inheritance waiting to be remembered.",
    "img": "/assets/img/journal/seeds-of-the-ancestors/0.jpg",
-   "art": "/assets/art/dine-dawn.svg"
+   "art": "/assets/art/baltic-sun.svg"
   },
   {
    "slug": "walking-in-lightness-eating-in-balance",
@@ -1010,7 +1030,7 @@
    "pillar": "The Doctorate",
    "dek": "Navigating the complex terrain between global economic systems and the specific needs of Indigenous communities has been the defining work of my life.",
    "img": "/assets/img/journal/walking-in-lightness-eating-in-balance/0.jpg",
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/dine-hogan.svg"
   },
   {
    "slug": "monster-slayer-blueprint-turning-waste-into-renewal",
@@ -1020,7 +1040,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "Every people on Earth descends from a line of monster-slayers. The take-make-dispose economy is the beast of our age, and the tools are older than it.",
    "img": "/assets/img/journal/monster-slayer-blueprint-turning-waste-into-renewal/0.jpg",
-   "art": "/assets/art/baltic-sun.svg"
+   "art": "/assets/art/four-capitals.svg"
   },
   {
    "slug": "weaving-a-new-dream-what-is-the-world-dreaming-through-you",
@@ -1030,7 +1050,7 @@
    "pillar": "About / Movement",
    "dek": "We are taught to chase our own dreams. But there is an older, larger dream — the dream of the land itself — and it is trying to move through you. This is what it asks.",
    "img": "/assets/img/journal/weaving-a-new-dream-what-is-the-world-dreaming-through-you/0.jpg",
-   "art": "/assets/art/dine-hogan.svg"
+   "art": "/assets/art/baltic-oak.svg"
   },
   {
    "slug": "hitting-the-healing-trails-with-navajo-humor",
@@ -1040,7 +1060,7 @@
    "pillar": "Ancestral Wisdom & Culture",
    "dek": "In the land where the sun kisses the earth, And the winds whisper ancient tales,",
    "img": "/assets/img/journal/hitting-the-healing-trails-with-navajo-humor/0.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/japan-bridge.svg"
   },
   {
    "slug": "the-warriors-path",
@@ -1050,7 +1070,7 @@
    "pillar": "Author Journey",
    "dek": "Stepping out of grad school with an MBA and a vision to transform a nation, and what the years actually taught me about the warrior's path.",
    "img": "/assets/img/journal/the-warriors-path/0.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/dine-mountains.svg"
   },
   {
    "slug": "the-water-remembers-sacred-lake",
@@ -1060,7 +1080,7 @@
    "pillar": "About / Reflections",
    "dek": "My grandfather stood at the edge of a mountain lake and was called to sing an old song. What he taught me there: water has a memory, and so do we.",
    "img": "/assets/img/journal/the-water-remembers-sacred-lake/0.jpg",
-   "art": "/assets/art/japan-bridge.svg"
+   "art": "/assets/art/baltic-juosta.svg"
   },
   {
    "slug": "facing-the-changing-climate",
@@ -1070,7 +1090,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "Ya’at’eeh, Relatives. As global temperatures rise, the way we cultivate food is undergoing significant changes.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/dine-mountains.svg"
+   "art": "/assets/art/dine-dawn.svg"
   },
   {
    "slug": "wealth-wisdom-from-sheepherders-of-the-planet",
@@ -1080,7 +1100,7 @@
    "pillar": "Health & Longevity",
    "dek": "Across the herding peoples of the earth, wealth was never counted in currency but in flocks, dawns, clan bonds, and resilience that outlasts a drought.",
    "img": "/assets/img/journal/wealth-wisdom-from-sheepherders-of-the-planet/0.jpeg",
-   "art": "/assets/art/baltic-juosta.svg"
+   "art": "/assets/art/japan-enso.svg"
   },
   {
    "slug": "roots-of-resilience-wisdom-week-rancho-la-puerta",
@@ -1090,7 +1110,7 @@
    "pillar": "Health &amp; Wellness / Retreats",
    "dek": "Under the stars at Rancho La Puerta, elders and strangers became a circle. A week on how healing begins the moment we are truly seen.",
    "img": "/assets/img/journal/roots-of-resilience-wisdom-week-rancho-la-puerta/0.jpeg",
-   "art": "/assets/art/dine-dawn.svg"
+   "art": "/assets/art/baltic-sun.svg"
   },
   {
    "slug": "creating-traditional-inter-generational-wealth",
@@ -1100,7 +1120,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "The richest people I know own almost nothing a bank would recognize — and everything the great-grandchildren will need. A meditation on the wealth that is grown, not extracted, and passed do",
    "img": "/assets/img/savanna.jpg",
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/dine-hogan.svg"
   },
   {
    "slug": "ancient-farming-hedge-against-climate-change",
@@ -1110,7 +1130,7 @@
    "pillar": "Food Systems & Agriculture",
    "dek": "Across the drylands of the world, a handful of master farmers still coax miracle harvests from wind and sand using knowledge older than any market. As the climate shifts, their methods may b",
    "img": "/assets/img/journal/ancient-farming-hedge-against-climate-change/0.jpg",
-   "art": "/assets/art/baltic-sun.svg"
+   "art": "/assets/art/four-capitals.svg"
   },
   {
    "slug": "honoring-my-father-on-fathers-day",
@@ -1120,7 +1140,7 @@
    "pillar": "About / The Story",
    "dek": "A son's letter to the father who took him as his own — a city boy who followed love to the high country, learned the old ways, and became a pillar. A tribute to every dad who carries a famil",
    "img": "/assets/img/journal/honoring-my-father-on-fathers-day/0.jpg",
-   "art": "/assets/art/dine-hogan.svg"
+   "art": "/assets/art/baltic-oak.svg"
   },
   {
    "slug": "honorable-trade-oldest-economies-planet-in-transition",
@@ -1130,7 +1150,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "For ten thousand years, whole continents ran on economies built not for shareholder wealth but for honor, love, and excitement. As the globe searches for a way through climate change, these ",
    "img": "/assets/img/council-band.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/japan-bridge.svg"
   },
   {
    "slug": "long-lives-as-modeled-by-our-ancestors",
@@ -1140,7 +1160,7 @@
    "pillar": "Health & Longevity",
    "dek": "TribeAwaken joins Northern Arizona University's Department of Health Sciences on improving the health and well-being of Native communities.",
    "img": "/assets/img/journal/long-lives-as-modeled-by-our-ancestors/0.jpeg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/dine-mountains.svg"
   },
   {
    "slug": "overcoming-fear-and-limiting-beliefs",
@@ -1150,7 +1170,7 @@
    "pillar": "Author Journey",
    "dek": "As a kid, I grew up in a modest traditional Navajo home far from the city and mainly with livestock and no electricity. A lot of times we would stay at sheep camp with grandparents all summe",
    "img": "/assets/img/journal/overcoming-fear-and-limiting-beliefs/0.jpg",
-   "art": "/assets/art/japan-bridge.svg"
+   "art": "/assets/art/baltic-juosta.svg"
   },
   {
    "slug": "time-tested-tribal-tools-against-the-coronavirus",
@@ -1160,7 +1180,7 @@
    "pillar": "Ancestral Wisdom & Culture",
    "dek": "Many of you have questions about the pandemic and it seems the more you read and research, the more confused you get. What do we do to stay safe? What are the best ways to strengthen our imm",
    "img": "/assets/img/journal/time-tested-tribal-tools-against-the-coronavirus/0.jpg",
-   "art": "/assets/art/dine-mountains.svg"
+   "art": "/assets/art/dine-dawn.svg"
   },
   {
    "slug": "in-a-spa-state-of-mind",
@@ -1170,7 +1190,7 @@
    "pillar": "Health & Longevity",
    "dek": "What is a wellness spa? The word spa conjures up images of mud baths, soothing facials, relaxing massages, and rejuvenating body scrubs.",
    "img": "/assets/img/journal/in-a-spa-state-of-mind/0.jpg",
-   "art": "/assets/art/baltic-juosta.svg"
+   "art": "/assets/art/japan-enso.svg"
   },
   {
    "slug": "advantage-inside-vantage-outside",
@@ -1180,7 +1200,7 @@
    "pillar": "Leadership & Business",
    "dek": "Inspiration from an interview with Gary Vaynerchuk, Entrepreneur and Author",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/dine-dawn.svg"
+   "art": "/assets/art/baltic-sun.svg"
   },
   {
    "slug": "a-magazine-to-uplift-our-community",
@@ -1190,7 +1210,7 @@
    "pillar": "Community & Tribal Economy",
    "dek": "A Conversation with the Founder of “the Abundance Mindset Magazine” Magazine",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/dine-hogan.svg"
   },
   {
    "slug": "from-sheep-to-the-customer",
@@ -1200,7 +1220,7 @@
    "pillar": "Community & Tribal Economy",
    "dek": "Native Grill serves “Navajo soul food” to travelers along Highway 89 and to their loyal customers in Cameron, Arizona. Alfreida Littleboy and her mother started their business in 2013 and pu",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/baltic-sun.svg"
+   "art": "/assets/art/four-capitals.svg"
   },
   {
    "slug": "triumph-tiger-1200-xca-biker-review",
@@ -1210,7 +1230,7 @@
    "pillar": "Author Journey",
    "dek": "The founder of TribeAwaken.Com, Tony Skrelunas, wanted to share his passion for motorcycles with others who may be inspired to also try out a bike.",
    "img": "/assets/img/journal/triumph-tiger-1200-xca-biker-review/0.jpg",
-   "art": "/assets/art/dine-hogan.svg"
+   "art": "/assets/art/baltic-oak.svg"
   },
   {
    "slug": "buy-navajo-buy-local",
@@ -1220,7 +1240,7 @@
    "pillar": "Community & Tribal Economy",
    "dek": "On buying Navajo and buying local: why keeping the dollar home in a community is economics, not sentiment, and what it builds when it stays.",
    "img": "/assets/img/journal/buy-navajo-buy-local/0.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/japan-bridge.svg"
   },
   {
    "slug": "seven-point-tribal-review-economic-transition",
@@ -1230,7 +1250,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "Tribal communities such as Hopi, Navajo, and Crow are being impacted by the transition away from coal fired power generation to more economical alternatives. In northern Arizona, in Navajo a",
    "img": "/assets/img/journal/seven-point-tribal-review-economic-transition/0.png",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/dine-mountains.svg"
   },
   {
    "slug": "a-business-must-pivot-with-care",
@@ -1240,7 +1260,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "Our oral histories tell of times that almost destroyed our people. In every one, survival turned on the same thing: how carefully the pivot was made.",
    "img": "/assets/img/journal/a-business-must-pivot-with-care/0.jpg",
-   "art": "/assets/art/japan-bridge.svg"
+   "art": "/assets/art/baltic-juosta.svg"
   },
   {
    "slug": "keeping-our-dollars-in-our-community",
@@ -1250,7 +1270,7 @@
    "pillar": "Community & Tribal Economy",
    "dek": "Special to TribeAwaken to offer Economic Diversification Strategy to former coal and power plant communities",
    "img": "/assets/img/journal/keeping-our-dollars-in-our-community/0.jpg",
-   "art": "/assets/art/dine-mountains.svg"
+   "art": "/assets/art/dine-dawn.svg"
   },
   {
    "slug": "inspiration-for-new-grocery-stores",
@@ -1260,7 +1280,7 @@
    "pillar": "Health & Longevity",
    "dek": "In the not too distant past, it was very common for many tribal elders to live to be over 100. In my Navajo culture, centenarians were celebrated and 102 years of age was a virtue to strive ",
    "img": "/assets/img/journal/inspiration-for-new-grocery-stores/0.jpg",
-   "art": "/assets/art/baltic-juosta.svg"
+   "art": "/assets/art/japan-enso.svg"
   },
   {
    "slug": "its-ok-to-take-the-lead",
@@ -1270,7 +1290,7 @@
    "pillar": "Leadership & Business",
    "dek": "As the founder of tribes.humans.net, it was a daunting task to pull all the pieces together. Talk about doing business all over the world, in big cities, working globally with investors, pro",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/dine-dawn.svg"
+   "art": "/assets/art/baltic-sun.svg"
   },
   {
    "slug": "exercise-and-the-many-benefits",
@@ -1280,7 +1300,7 @@
    "pillar": "Health & Longevity",
    "dek": "The two do not sound connected, but working out serves mental health as much as physical, and the combination is the whole point.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/dine-hogan.svg"
   },
   {
    "slug": "30000-years-tribal-trade-americas",
@@ -1290,7 +1310,7 @@
    "pillar": "From the journal",
    "dek": "Tony Skrelūnas's commencement address to the Native American graduates of Northern Arizona University, on the great trade civilizations of the Americas.",
    "img": "/assets/img/journal/30000-years-tribal-trade-americas/0.jpg",
-   "art": "/assets/art/baltic-sun.svg"
+   "art": "/assets/art/four-capitals.svg"
   },
   {
    "slug": "what-waking-up-early-did-for-me",
@@ -1300,7 +1320,7 @@
    "pillar": "Health & Longevity",
    "dek": "What could waking early do for me and what do I hope to achieve in this tiny turnaround of life? Waking up early would allow me a more productive day, longer days, make me more successful in",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/dine-hogan.svg"
+   "art": "/assets/art/baltic-oak.svg"
   },
   {
    "slug": "were-running-out-of-sand",
@@ -1310,7 +1330,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "“Sand, sand is everywhere”, take a few steps outside and there’s sand right below your feet. Oh, it’s concrete? Yeah that’s sand too. Your phone? Melted sand.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/japan-bridge.svg"
   },
   {
    "slug": "what-arranged-marriages-can-teach-us",
@@ -1320,7 +1340,7 @@
    "pillar": "About / Reflections",
    "dek": "What can we learn from our arranged marriages of the past in our modern day dating processes and eventual marriage of the right life partner? This article is to get conversation going.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/dine-mountains.svg"
   },
   {
    "slug": "discipline-and-a-strong-life-partner",
@@ -1330,7 +1350,7 @@
    "pillar": "About / Reflections",
    "dek": "What it takes to succeed under the kind of pressure most people could not handle, and the role a strong life partner plays in it.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/japan-bridge.svg",
+   "art": "/assets/art/baltic-juosta.svg",
    "tr": {
     "es": {
      "href": "/es/el-mayor-exito-exige-disciplina-y-una-pareja-fuerte/",
@@ -1360,7 +1380,7 @@
    "pillar": "About / Reflections",
    "dek": "The main meaning of being tribal is to completely engage in the value of ensuring that your kids, your relatives, your neighbors, your tribe succeed.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/dine-mountains.svg"
+   "art": "/assets/art/dine-dawn.svg"
   },
   {
    "slug": "helping-young-tribal-runners",
@@ -1370,7 +1390,7 @@
    "pillar": "Health & Longevity",
    "dek": "The question that hasn’t been asked is “is it possible to support talented runners in a supportive tribal community setting? And how could it be done?”",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/baltic-juosta.svg"
+   "art": "/assets/art/japan-enso.svg"
   },
   {
    "slug": "keeping-the-tribal-dollar-home",
@@ -1380,7 +1400,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "As a child growing up on the Navajo reservation at a placed called Big Mountain, I always looked forward to traveling to the Tonalea Trading Post.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/dine-dawn.svg"
+   "art": "/assets/art/baltic-sun.svg"
   },
   {
    "slug": "three-pillars-of-tribal-customer-service",
@@ -1390,7 +1410,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "Great customer service is good business and good for our culture. In the Navajo tradition, it comes down to 3 values: Woshdee, Bahozho, and K’enidzin.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/dine-hogan.svg"
   },
   {
    "slug": "trading-goods-and-services-worldwide",
@@ -1400,7 +1420,7 @@
    "pillar": "Regenerative Development & New Economy",
    "dek": "Tribes.Humans.Net is a new platform we created as a peer to peer network to enable inter tribal trade within our communities and outside.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/baltic-sun.svg"
+   "art": "/assets/art/four-capitals.svg"
   },
   {
    "slug": "refueling-our-souls-with-a-tribal-dacha",
@@ -1410,7 +1430,7 @@
    "pillar": "Health & Longevity",
    "dek": "As an honorable tribal person searching for a strong foundation of family, we value a home in the community where we grew up. This enables us to maintain ties to the earth and family.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/dine-hogan.svg"
+   "art": "/assets/art/baltic-oak.svg"
   },
   {
    "slug": "in-the-mind-of-a-bull-rider",
@@ -1420,7 +1440,7 @@
    "pillar": "Health & Longevity",
    "dek": "Bull riding, America’s fastest growing sport, one of America’s most dangerous sports, and one of Native America’s biggest sports.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/japan-bridge.svg"
   },
   {
    "slug": "success-with-harmony-rise-early-pray-grind",
@@ -1430,7 +1450,7 @@
    "pillar": "Health & Longevity",
    "dek": "You may ask yourself what does it take to succeed? There are many self help gurus in our world all offering good strategy from their experiences.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/dine-mountains.svg"
   },
   {
    "slug": "creativity-makes-the-planet-go-round",
@@ -1440,7 +1460,7 @@
    "pillar": "About / Reflections",
    "dek": "To the Creative: Do what you love, enjoy what you do, make life worth it. It’s very cliché but it’s true.",
    "img": "/assets/img/family/lamplight-desk.jpg",
-   "art": "/assets/art/japan-bridge.svg"
+   "art": "/assets/art/baltic-juosta.svg"
   },
   {
    "slug": "30000-years-wellness-wisdom-phd-book-series-movement",
@@ -1450,7 +1470,7 @@
    "pillar": "About / Movement",
    "dek": "Our families were the most sophisticated success seminars ever designed. We did not lose those teachings because they stopped working.",
    "img": "/assets/img/journal/30000-years-wellness-wisdom-phd-book-series-movement/0.jpeg",
-   "art": "/assets/art/dine-mountains.svg"
+   "art": "/assets/art/dine-dawn.svg"
   },
   {
    "slug": "the-body-is-infrastructure",
@@ -1460,7 +1480,7 @@
    "pillar": "Health & Wellness Development",
    "dek": "A gym is not a luxury. It is quiet infrastructure for a people's survival, and here is how communities the world over can build places to move.",
    "img": "/assets/img/far-messengers-mountain.jpg",
-   "art": "/assets/art/baltic-juosta.svg"
+   "art": "/assets/art/japan-enso.svg"
   },
   {
    "slug": "the-man-who-raced-hills-into-his-70s",
@@ -1470,7 +1490,7 @@
    "pillar": "Health & Longevity",
    "dek": "He built motorcycles that now sell for six figures and raced them up near-vertical hills past the age most men retire. But the real machine, the one that kept him alive, was quieter than any",
    "img": "/assets/img/journal/the-man-who-raced-hills-into-his-70s/0.jpg",
-   "art": "/assets/art/dine-dawn.svg"
+   "art": "/assets/art/baltic-sun.svg"
   },
   {
    "slug": "the-part-i-forgot-about-the-stone",
@@ -1480,7 +1500,7 @@
    "pillar": "From the journal",
    "dek": "",
    "img": null,
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/dine-hogan.svg"
   },
   {
    "slug": "what-i-carried-to-hopi",
@@ -1490,7 +1510,7 @@
    "pillar": "From the journal",
    "dek": "",
    "img": null,
-   "art": "/assets/art/baltic-sun.svg"
+   "art": "/assets/art/four-capitals.svg"
   }
  ],
  "found": [
@@ -1513,17 +1533,17 @@
   {
    "title": "How Street Art Brings Neighborhoods to Life",
    "url": "https://greatergood.berkeley.edu/podcasts/item/how_street_art_brings_neighborhoods_to_life",
-   "dek": "Public art can do more than beautify our surroundings, it can offer moments of awe, connection to our communities, and preserve cultural memories.",
+   "dek": "Public art can do more than beautify our surroundings; it can offer moments of awe, connect us to our communities, and preserve cultural memories.",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
   },
   {
-   "title": "The North Face 50 Mile Championships Are Back in 2027!",
-   "url": "https://www.irunfar.com/tnf-50-article",
-   "dek": "The post The North Face 50 Mile Championships Are Back in 2027! appeared first on iRunFar. After eight years away, The North Face Endurance Challenge 50 Mile Championships are coming back…",
+   "title": "Fall Teachings: An Essay by Ben Dhiman",
+   "url": "https://www.irunfar.com/fall-teachings-an-essay-by-ben-dhiman",
+   "dek": "The post Fall Teachings: An Essay by Ben Dhiman appeared first on iRunFar. Ben Dhiman, iRunFar's newest editorialist, writes about riding the waves of running and life. Fall Teachings: An…",
    "source": "iRunFar",
-   "date": "2026-12-01",
+   "date": "2026-12-04",
    "lane": "running"
   },
   {
@@ -1535,19 +1555,19 @@
    "lane": "running"
   },
   {
-   "title": "Valencia Marathon preview: Canada’s best head to Spain with their sights on the national record",
-   "url": "https://runningmagazine.ca/shakeout-podcast/valencia-marathon-preview-canadas-best-head-to-spain-with-their-sights-on-the-national-record/",
-   "dek": "Canadian Olympians, record holders, and national champions go head-to-head in Spain in pursuit of Olympic qualification The post Valencia Marathon preview: Canada’s best head to Spain with…",
+   "title": "British ultrarunner in critical condition after road incident in Colombia",
+   "url": "https://runningmagazine.ca/the-scene/british-ultrarunner-in-critical-condition-after-road-incident-in-colombia/",
+   "dek": "Mike Humphreys had completed the equivalent of 291 marathons in 247 consecutive days while raising money and awareness for motor neurone disease The post British ultrarunner in critical…",
    "source": "Canadian Running",
    "date": "2026-12-03",
    "lane": "running"
   },
   {
-   "title": "How to Winterize Garden Tools and More",
-   "url": "https://www.hobbyfarms.com/how-to-winterize-garden-tools-more/",
-   "dek": "Knowing how to winterize garden tools and accessories can help prevent damage when freezing temperatures arrive. Hoses, nozzles, bird feeders, birdbaths and flower pots can all be…",
+   "title": "How to Take Care of Goats in Winter: Shelter, Feed and More",
+   "url": "https://www.hobbyfarms.com/goats-winter-preparation-health/",
+   "dek": "Your herd needs a little TLC as temperatures drop. Here are tips on shelter, food, water and general health to keep your goats well through the winter. The post How to Take Care of Goats in…",
    "source": "Hobby Farms",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "land"
   },
   {
@@ -1567,17 +1587,17 @@
    "lane": "land"
   },
   {
-   "title": "Audubon Upper Mississippi River Launches Adopt-a-Flyway Program to Enhance 700 acres of Migratory Bird Habitat in Minnesota",
-   "url": "https://www.audubon.org/umr/news/audubon-upper-mississippi-river-launches-adopt-flyway-program-enhance-700-acres-of",
-   "dek": "Roseville, Minn. (Dec. 2, 2026) — Today, Audubon Upper Mississippi River officially launched its Adopt-a-Flyway program, partnering with private and public landowners across Minnesota to…",
+   "title": "Join Audubon’s 127th Christmas Bird Count to Protect Birds and Find Community",
+   "url": "https://www.audubon.org/news/join-audubons-127th-christmas-bird-count-protect-birds-and-find-community",
+   "dek": "NEW YORK — The National Audubon Society invites bird lovers and community scientists across the Western Hemisphere and the Pacific to participate in the 127th annual Audubon Christmas Bird…",
    "source": "Audubon",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "animals"
   },
   {
-   "title": "Jaguarundi: Scientists race to protect a little-known Latin American wildcat",
-   "url": "https://news.mongabay.com/2026/12/jaguarundi-scientists-race-to-protect-a-little-known-latin-american-wildcat/",
-   "dek": "The jaguarundi (Herpailurus yagouaroundi) is one of Latin America’s least-studied felines. With an elegant body nearly twice the size of a domestic cat, small ears and a long tail, many…",
+   "title": "Should sacred forests count toward 30×30 global conservation goals?: Study",
+   "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
+   "dek": "Around the world, patches of forest remain protected not by law, but by belief. In the central and northern highlands of Ethiopia, native forest survives in groves around churches. In…",
    "source": "Mongabay",
    "date": "2026-12-03",
    "lane": "animals"
@@ -1591,11 +1611,11 @@
    "lane": "culture"
   },
   {
-   "title": "A Historically Black Women's College Sold This 1931 Harlem Renaissance Painting of Harriet Tubman for a Record $14.5 Million at Auction, Sparking Deba",
-   "url": "https://www.smithsonianmag.com/smart-news/a-historically-black-college-sold-this-1931-harlem-renaissance-painting-of-harriet-tubman-for-a-record-145-million-sparking-debate-among-alumnae-180989972/",
-   "dek": "The six-foot-long \"Harriet Tubman\" painting was specially commissioned for Bennett College, where it once hung in a residence hall. The school says the sale will help fund student wellness…",
+   "title": "The Remains of 39 Indigenous Naga Ancestors Were Once on Display in an Oxford Museum. After 80 Years, They've Returned to India to Be Laid to Rest",
+   "url": "https://www.smithsonianmag.com/smart-news/the-remains-of-39-indigenous-naga-ancestors-were-once-on-display-in-an-oxford-museum-after-80-years-they-have-returned-to-india-to-be-laid-to-rest-180989979/",
+   "dek": "The remains were collected by British colonial administrators and anthropologists during the first half of the 20th century. After six years of negotiations, the Pitt Rivers Museum…",
    "source": "Smithsonian",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "culture"
   },
   {
@@ -1623,11 +1643,11 @@
    "lane": "research"
   },
   {
-   "title": "This Week In Running: November 30, 2026",
-   "url": "https://www.irunfar.com/this-week-in-running-november-30-2026",
-   "dek": "The post This Week In Running: November 30, 2026 appeared first on iRunFar. This Week in Running’s trail and ultra recap for November 30, 2026. This Week In Running: November 30, 2026 by…",
+   "title": "Growing Collegiate Trail Running: A Profile of Josh Eberly",
+   "url": "https://www.irunfar.com/josh-eberly-profile",
+   "dek": "The post Growing Collegiate Trail Running: A Profile of Josh Eberly appeared first on iRunFar. A conversation with Josh Eberly, head coach of the Western Colorado University trail running…",
    "source": "iRunFar",
-   "date": "2026-11-30",
+   "date": "2026-12-03",
    "lane": "running"
   },
   {
@@ -1657,27 +1677,19 @@
    "lane": "news"
   },
   {
-   "title": "Cinco especies de félidos, incluido el imponente otorongo, habitan los bosques del Parque Nacional Tingo María y revelan la riqueza de su biodiversida",
-   "url": "https://inforegion.pe/cinco-especies-de-felidos-incluido-el-imponente-otorongo-habitan-los-bosques-del-parque-nacional-tingo-maria-y-revelan-la-riqueza-de-su-biodiversidad-video/",
-   "dek": "La entrada Cinco especies de félidos, incluido el imponente otorongo, habitan los bosques del Parque Nacional Tingo María y revelan la riqueza de su biodiversidad (vídeo) se publicó primero…",
+   "title": "Madre de Dios: jóvenes indígenas impulsan alternativas económicas sostenibles frente a la minería ilegal y la falta de oportunidades laborales",
+   "url": "https://inforegion.pe/madre-de-dios-jovenes-indigenas-impulsan-alternativas-economicas-sostenibles-frente-a-la-mineria-ilegal-y-la-falta-de-oportunidades-laborales/",
+   "dek": "En Madre de Dios, tres jóvenes indígenas encontraron en el emprendimiento una op... La entrada Madre de Dios: jóvenes indígenas impulsan alternativas económicas sostenibles frente a la…",
    "source": "Inforegión",
-   "date": "2026-12-02",
+   "date": "2026-12-03",
    "lane": "news"
   },
   {
-   "title": "¡Nostalgia! Galletas de animalitos, el mejor dulce de los aguinaldos navideños",
-   "url": "https://www.mexicodesconocido.com.mx/galletas-de-animalitos.html",
-   "dek": "¡Ya nadie las come! Pero en el pasado las galletas de animalitos fueron parte de las bolsas de aguinaldo de las posadas. The post ¡Nostalgia! Galletas de animalitos, el mejor dulce de los…",
-   "source": "México Desconocido",
-   "date": "2026-12-01",
-   "lane": "land"
-  },
-  {
-   "title": "Andrés Orozco asumirá como el nuevo gerente de la Organización Roa Florhuila",
-   "url": "https://www.agronegocios.co/agricultura/andres-orozco-asumira-como-el-nuevo-gerente-general-de-la-organizacion-roa-florhuila-4539196",
-   "dek": "Entre los objetivos de la nueva gerencia estará fortalecer su posicionamiento en el mercado colombiano e impulsar nuevas oportunidades de crecimiento",
+   "title": "Genetics Market reúne genética de cinco razas bovinas en una central del Magdalena",
+   "url": "https://www.agronegocios.co/finca/genetics-market-reune-genetica-de-cinco-razas-bovinas-en-una-central-del-magdalena-4540069",
+   "dek": "La empresa integra una central de donadoras, laboratorio propio y biotecnología reproductiva para facilitar el acceso a embriones y ovocitos bovinos",
    "source": "Agronegocios",
-   "date": "2026-12-02",
+   "date": "2026-12-04",
    "lane": "land"
   },
   {
@@ -1689,11 +1701,11 @@
    "lane": "animals"
   },
   {
-   "title": "Narrando México a través de la arquitectura del Museo Nacional de Antropología",
-   "url": "https://www.local.mx/cultura/museo-nacional-antropologia-historia-arquitectura/",
-   "dek": "El recinto de Chapultepec acaba de obtener el primer lugar de The World’s 100 Best Museums 2026/27. Inaugurado en 1964, el proyecto de Pedro Ramírez Vázquez convirtió la arquitectura…",
+   "title": "La memoria del agua. Recorrer el Cerro Tetzcotzinco a través del arte y el paisaje",
+   "url": "https://www.local.mx/cultura/memoria-del-agua-cerro-tetzcotzinco-anahuacalli/",
+   "dek": "El Museo Anahuacalli abre las puertas de su Bodega de Colecciones para presentar el trabajo de Silvestre Borgatello, un ensayo visual sobre las transformaciones del territorio, la memoria y…",
    "source": "Local.mx",
-   "date": "2026-11-25",
+   "date": "2026-12-03",
    "lane": "culture"
   },
   {
@@ -1705,11 +1717,11 @@
    "lane": "culture"
   },
   {
-   "title": "Salvar a los hijos",
-   "url": "https://www.zendalibros.com/salvar-a-los-hijos/",
-   "dek": "Entraremos a Medea y sus hijos con la impresión de que cabrá bastante humor en la obra, pero se trata de un humor serio, de esos que sirven para analizar y dejarnos pensando: «hombre de muy…",
+   "title": "Viaje al fin de la noche",
+   "url": "https://www.zendalibros.com/viaje-al-fin-de-la-noche/",
+   "dek": "Hay en La hora antes del alba un desafío permanente por no vivir de las rentas de su exitoso precedente y abrir vías narrativas y estéticas que conduzcan a territorios ajenos a fórmulas…",
    "source": "Zenda Libros",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "culture"
   },
   {
@@ -1721,29 +1733,37 @@
    "lane": "culture"
   },
   {
-   "title": "Huánuco: Primeras lluvias activan quebradas, incrementan el caudal del río Huallaga y generan restricciones en el tránsito vehicular en Puños",
-   "url": "https://inforegion.pe/huanuco-primeras-lluvias-activan-quebradas-incrementan-el-caudal-del-rio-huallaga-y-generan-restricciones-en-el-transito-vehicular-en-punos/",
-   "dek": "En Santa María del Valle, la activación de la quebrada La Despensa puso en riesg... La entrada Huánuco: Primeras lluvias activan quebradas, incrementan el caudal del río Huallaga y generan…",
+   "title": "Cinco especies de félidos, incluido el imponente otorongo, habitan los bosques del Parque Nacional Tingo María y revelan la riqueza de su biodiversida",
+   "url": "https://inforegion.pe/cinco-especies-de-felidos-incluido-el-imponente-otorongo-habitan-los-bosques-del-parque-nacional-tingo-maria-y-revelan-la-riqueza-de-su-biodiversidad-video/",
+   "dek": "La entrada Cinco especies de félidos, incluido el imponente otorongo, habitan los bosques del Parque Nacional Tingo María y revelan la riqueza de su biodiversidad (vídeo) se publicó primero…",
    "source": "Inforegión",
    "date": "2026-12-02",
    "lane": "news"
   },
   {
-   "title": "Diciembre tendrá nueve exposiciones equinas confirmadas en diferentes regiones",
-   "url": "https://www.agronegocios.co/ferias/diciembre-tendra-nueve-exposiciones-equinas-confirmadas-en-diferentes-regiones-4538199",
-   "dek": "Fedecquinas publicó el calendario de eventos equinos para el último mes de 2026. La programación incluye competencias de grado A, grado B y Liga de Ascenso",
+   "title": "Davivienda destinará $25.000 millones para reconstruir 120 hogares junto a Fedecafe",
+   "url": "https://www.agronegocios.co/agricultura/davivienda-destinara-25-000-millones-para-reconstruir-120-hogares-junto-a-fedecafe-4539943",
+   "dek": "La iniciativa estará dirigida a los hogares más vulnerables, clasificados en los grupos A, B y C del Sisbén, ubicados en municipios cafeteros de siete departamentos",
    "source": "Agronegocios",
-   "date": "2026-12-01",
+   "date": "2026-12-03",
    "lane": "land"
+  },
+  {
+   "title": "Historias sobre la conservación del felino más grande de América: el jaguar",
+   "url": "https://es.mongabay.com/specials/2026/11/historias-sobre-la-conservacion-del-felino-mas-grande-de-america-el-jaguar/",
+   "dek": "A propósito del Día Internacional del Jaguar, que se celebra cada año el 29 de noviembre, resulta más que pertinente recordar la importancia de proteger al felino más grande de América y…",
+   "source": "Mongabay Latam",
+   "date": "2026-11-30",
+   "lane": "animals"
   }
  ],
  "found_ja": [
   {
-   "title": "「福祉」の枠を超えて、人と人が出会う。トントゥフェスティバルがまく、つながりの種",
-   "url": "https://ideasforgood.jp/2026/12/02/tonttu-festival-inclusive-community/",
-   "dek": "障害の有無を超え、約1万人が集った「トントゥフェスティバル」。共に楽しみ、働く体験を通じて、人と人とのつながりを育むフェスです。出会いが未来の居場所や役割につながる可能性を探ります。 The post 「福祉」の枠を超えて、人と人が出会う。トントゥフェスティバルがまく、つながりの種 first appeared on IDEAS FOR GOOD.",
+   "title": "【2/5＠東京】脱炭素を、庁内と官民をつなぐ糸口に。環境省関東環境局主催のマッチングイベント参加自治体募集",
+   "url": "https://ideasforgood.jp/2026/12/04/machigoto-meeting/",
+   "dek": "【参加自治体募集｜12/15締切】まちの課題を、企業の脱炭素の技術で解けないか。環境省関東環境局が、自治体と企業のマッチングイベント「まちゴト脱炭素ミーティング」（2/5・東京）の参加自治体を募集しています。参加費は無料です。 The post 【2/5＠東京】脱炭素を、庁内と官民をつなぐ糸口に。環境省関東環境局主催のマッチングイベント参加自治体募集 first…",
    "source": "IDEAS FOR GOOD",
-   "date": "2026-12-01",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1755,14 +1775,6 @@
    "lane": "news"
   },
   {
-   "title": "青色申告特別控除が最大75万円に！ ソリマチ「農業簿記14」発売 AI機能や電子申告機能を強化",
-   "url": "https://agri.mynavi.jp/2026_12_03_629285/",
-   "dek": "農業者向けの会計ソフトを提供するソリマチ株式会社（以下、ソリマチ）は、2026年11月27日、最新バージョン「農業簿記14」を発売しました。2027年分の確定申告から適用予定の青色申告特別控除や、今後予定されている税制・制度改正にも対応しています。e-Taxによる電子申告やAIによる帳簿作成支援機能を強化し、農業者の記帳・申告業務をサポートします。",
-   "source": "マイナビ農業",
-   "date": "2026-12-03",
-   "lane": "land"
-  },
-  {
    "title": "世界で広がる盆栽（BONSAI）：生きた芸術を支える知識と技術",
    "url": "https://www.nippon.com/ja/articles/-/57789",
    "dek": "樹齢数百年にも及ぶ樹木を小さな鉢の中に凝縮し、自然の情景を映し出す。日本の伝統文化・盆栽が、海外でも「BONSAI」と呼ばれ、愛好家のすそ野を広げている。",
@@ -1771,19 +1783,19 @@
    "lane": "culture"
   },
   {
-   "title": "高松宮殿下記念世界文化賞受賞！ ベルリン・ユダヤ博物館を手がけたダニエル・リベスキンドにインタビュー。",
-   "url": "https://casabrutus.com/categories/architecture/497047",
-   "dek": "1989年の〈ベルリン・ユダヤ博物館〉のコンペでセンセーションを巻き起こしたダニエル・リベスキンド。その彼が高松宮殿下記念世界文化賞を受賞しました。80歳を迎えた彼は今どんな景色を見ているのか、来日した彼に聞きました。",
+   "title": "【インタビュー】ディーター・ラムスから何を継ぐのか。深澤直人が監修する展覧会が多摩美〈Sala Blu〉で開催中。",
+   "url": "https://casabrutus.com/categories/design/496966",
+   "dek": "2026年4月に新しく誕生した多摩美術大学上野毛キャンパス本部棟。その1階にある新ギャラリー〈Sala Blu〉の柿落としとして、ディーター・ラムスの展覧会が行われています。総合監修は多摩美術大学副学長でもある、プロダクトデザイナーの深澤直人。本展はラムス本人との対話を経て実現したと深澤は語ります。",
    "source": "Casa Brutus",
-   "date": "2026-12-02",
+   "date": "2026-12-04",
    "lane": "culture"
   },
   {
-   "title": "医療の質と環境配慮は両立できるか。フィリップスが30年以上続ける「エコデザイン」",
-   "url": "https://ideasforgood.jp/2026/11/30/philips-ecodesign-healthcare/",
-   "dek": "医療の質と環境配慮は、どうすれば両立できるのか。1994年から製品開発に「エコデザイン」を導入してきたフィリップス。MRIの長寿命化や液体ヘリウム使用量の削減、電動歯ブラシへの環境配慮素材の採用など、医療の安全性と品質を守りながら環境負荷を減らす取り組みを聞きました。 The post 医療の質と環境配慮は両立できるか。フィリップスが30年以上続ける「エコデザイン」…",
+   "title": "その防災、子ども一人ひとりに合っている？ 特別支援学校のPTA会長が身の回りの「仕方がない」を問い直す理由",
+   "url": "https://ideasforgood.jp/2026/12/04/disability-disaster-preparedness-inclusive-design/",
+   "dek": "障害のある双子の父親であり、特別支援学校のPTA会長を務める深津康幸さん。自ら制作した防災ハンドブックをはじめ、PTAの仕組みの見直し、地域の交流拠点づくり、子どもの偏食から生まれた商品開発など、活動は多岐にわたります。共通するのは、「仕方がない」とされてきた暮らしの前提を問い直す姿勢。深津さんの実践から、誰もが自分らしく暮らせる選択肢を増やすためのヒントを探ります。 The…",
    "source": "IDEAS FOR GOOD",
-   "date": "2026-11-29",
+   "date": "2026-12-03",
    "lane": "news"
   },
   {
@@ -1795,38 +1807,78 @@
    "lane": "news"
   },
   {
-   "title": "100均グッズでミニトマトを室内栽培したら1年弱で313個収穫できた！ 夏の失敗から得た教訓と復活の全貌",
-   "url": "https://agri.mynavi.jp/2026_12_02_626502/",
-   "dek": "「ミニトマトって、マンションの室内でも育つの？」。本記事のタイトルを見て、そう思った方は少なくないでしょう。私は窓際でレタスを育てる水耕栽培に慣れてきた頃、同じ方法でミニトマトを育ててみたくなり、100円ショップのゴミ箱とカゴを組み合わせて容器にし、種蒔きから収穫まで約11ヶ月、記録を取り続けました。結果は、室内の窓際だけで313個、合計2,221gの収穫です。ただ、その道のり…",
-   "source": "マイナビ農業",
-   "date": "2026-12-01",
-   "lane": "land"
-  },
-  {
    "title": "2026年11月 日本の出来事",
    "url": "https://www.nippon.com/ja/articles/-/56837",
    "dek": "火災消失から7年、首里城正殿（那覇市）の復元が完成。横綱大の里は、昇進9場所目で初めて最高位での連覇。高市早苗首相は国際会議で訪中するも、習近平国家主席との首脳会議は実現せず、米国からは最大15％の新関税案を提示されるなど11月の日本の主な出来事を振り返る。",
    "source": "Nippon.com",
    "date": "2026-12-01",
    "lane": "culture"
+  },
+  {
+   "title": "高松宮殿下記念世界文化賞受賞！ ベルリン・ユダヤ博物館を手がけたダニエル・リベスキンドにインタビュー。",
+   "url": "https://casabrutus.com/categories/architecture/497047",
+   "dek": "1989年の〈ベルリン・ユダヤ博物館〉のコンペでセンセーションを巻き起こしたダニエル・リベスキンド。その彼が高松宮殿下記念世界文化賞を受賞しました。80歳を迎えた彼は今どんな景色を見ているのか、来日した彼に聞きました。",
+   "source": "Casa Brutus",
+   "date": "2026-12-02",
+   "lane": "culture"
+  },
+  {
+   "title": "「福祉」の枠を超えて、人と人が出会う。トントゥフェスティバルがまく、つながりの種",
+   "url": "https://ideasforgood.jp/2026/12/02/tonttu-festival-inclusive-community/",
+   "dek": "障害の有無を超え、約1万人が集った「トントゥフェスティバル」。共に楽しみ、働く体験を通じて、人と人とのつながりを育むフェスです。出会いが未来の居場所や役割につながる可能性を探ります。 The post 「福祉」の枠を超えて、人と人が出会う。トントゥフェスティバルがまく、つながりの種 first appeared on IDEAS FOR GOOD.",
+   "source": "IDEAS FOR GOOD",
+   "date": "2026-12-01",
+   "lane": "news"
   }
  ],
  "found_lt": [
   {
-   "title": "T. Ševčenkos paroda Vilniaus paveikslų galerijoje atskleis žymiausio Ukrainos poeto ryšį su Lietuva",
-   "url": "https://www.bernardinai.lt/t-sevcenkos-paroda-vilniaus-paveikslu-galerijoje-atskleis-zymiausio-ukrainos-poeto-rysi-su-lietuva/",
-   "dek": "Gruodžio 8 d. Lietuvos nacionalinio dailės muziejaus (LNDM) Vilniaus paveikslų galerijoje atidaroma paroda „Laisvės šešėliai: Taraso Ševčenkos kūryba“. Ji kvies artimiau pažinti Tarasą…",
-   "source": "Bernardinai",
-   "date": "2026-12-03",
-   "lane": "news"
+   "title": "JAV ragina skubiai atnaujinti šifravimą: KTU mokslininkai siūlo sprendimus Lietuvai",
+   "url": "https://mokslolietuva.lt/2026/12/jav-ragina-skubiai-atnaujinti-sifravima-ktu-mokslininkai-siulo-sprendimus-lietuvai/",
+   "dek": "JAV Nacionalinio saugumo agentūrai (NSA) paraginus paspartinti perėjimą prie kvantiniams kompiuteriams atsparių šifravimo metodų, Kauno technologijos universiteto (KTU) mokslininkai Krašto …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-04",
+   "lane": "research"
   },
   {
-   "title": "VDU profesorius Jonas Ruškus: negalia yra natūrali žmonijos patirties ir visuomenės įvairovės išraiška",
-   "url": "https://mokslolietuva.lt/2026/12/vdu-profesorius-jonas-ruskus-negalia-yra-naturali-zmonijos-patirties-ir-visuomenes-ivairoves-israiska/",
-   "dek": "„Nuo Nepriklausomybės atkūrimo Lietuva padarė didelę pažangą žmonių su negalia teisių pripažinimo srityje, ypač socialinių, ekonominių ir kultūrinių teisių. Tai …",
-   "source": "Mokslo Lietuva",
+   "title": "Projektas apie inovatyvius sprendimus šaltalankinės musės kontrolei ekologiniuose ūkiuose",
+   "url": "https://gamtostyrimai.lt/projektas-apie-inovatyvius-sprendimus-saltalankines-muses-kontrolei-ekologiniuose-ukiuose/",
+   "dek": "Valstybinis mokslinių tyrimų institutas Gamtos tyrimų centras drauge su partneriais – Lietuvos Respublikos žemės ūkio rūmais ir ūkininkais, šią vasarą pradėjo tyrimus, kuriais siekiama…",
+   "source": "Gamtos tyrimai",
+   "date": "2026-12-04",
+   "lane": "animals"
+  },
+  {
+   "title": "Kalėdinis Kaunas: šventinių pramogų ir atradimų kupinas gruodis",
+   "url": "https://kaunaspilnas.lt/kaledinis-kaunas-sventiniu-pramogu-ir-atradimu-kupinas-gruodis/",
+   "dek": "Įžiebęs pagrindinę miesto eglę, Kaunas kviečia mėgautis gražiausių metų švenčių laukimu. Rotušės ir Vienybės aikštėse įsikūrusiuose kalėdiniuose miesteliuose – pramogos visai šeimai…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-04",
+   "lane": "culture"
+  },
+  {
+   "title": "Atvirukas iš beržo tošies ir aguonpienis ant tremtinių Kūčių stalo – slaptų Kalėdų istorijos",
+   "url": "https://lnm.lt/aktualijos/atvirukas-is-berzo-tosies-ir-aguonpienis-ant-tremtiniu-kuciu-stalo-slaptu-kaledu-istorijos/",
+   "dek": "Per pirmąsias Kalėdas tremtyje ant bendro stalo atsirado aguonpienio. Tauragiškis, kurį vienuolikos metų su šeima ištrėmė į Irkutsko sritį, prisiminė, kad vaišes lietuvių šeimos susinešė…",
+   "source": "Nacionalinis muziejus",
    "date": "2026-12-03",
-   "lane": "research"
+   "lane": "culture"
+  },
+  {
+   "title": "Vyriausybę formuojantis Gadi Eisenkotas žada atkurti Izraelio įvaizdį",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/vyriausybe-formuojantis-gadi-eisenkotas-zada-atkurti-izraelio-ivaizdi-57-2821490?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Gadi Eisenkotas (Gadis Aizenkotas), kuris, atrodo, yra ant naujos Izraelio vyriausybės suformavimo slenksčio, penktadienį sakė, kad nori atkurti savo šalies tarptautinę padėtį.",
+   "source": "15min Kultūra",
+   "date": "2026-12-04",
+   "lane": "culture"
+  },
+  {
+   "title": "„Ar gali pasitikėti mašina?“: menininkų duetas AATB moko robotus žaisti",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3130294/ar-gali-pasitiketi-masina-menininku-duetas-aatb-moko-robotus-zaisti",
+   "dek": "Pramoniniai robotai kuriami tam, kad dirbtų kuo greičiau ir efektyviau, be atokvėpio minučių. Tuo tarpu MO muziejaus parodoje „Ar tai tikra? Menas, technologijos ir mes“ įsikūrusi robotinė…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-04",
+   "lane": "culture"
   },
   {
    "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
@@ -1845,36 +1897,20 @@
    "lane": "culture"
   },
   {
-   "title": "Atvirukas iš beržo tošies ir aguonpienis ant tremtinių Kūčių stalo – slaptų Kalėdų istorijos",
-   "url": "https://lnm.lt/aktualijos/atvirukas-is-berzo-tosies-ir-aguonpienis-ant-tremtiniu-kuciu-stalo-slaptu-kaledu-istorijos/",
-   "dek": "Per pirmąsias Kalėdas tremtyje ant bendro stalo atsirado aguonpienio. Tauragiškis, kurį vienuolikos metų su šeima ištrėmė į Irkutsko sritį, prisiminė, kad vaišes lietuvių šeimos susinešė…",
+   "title": "Nuo kūčiuko iki perlų vėrinio: ką lietuviai dovanojo per Kalėdas prieš šimtmetį?",
+   "url": "https://lnm.lt/aktualijos/nuo-kuciuko-iki-perlu-verinio-ka-lietuviai-dovanojo-per-kaledas-pries-simtmeti/",
+   "dek": "Šiandien Kalėdas sunkiai įsivaizduojame be po eglute laukiančių dovanų, tačiau tokia šventinė tradicija Lietuvoje gyvuoja vos apie šimtmetį. Anuomet vaikai džiaugdavosi po Kūčių staltiese…",
    "source": "Nacionalinis muziejus",
-   "date": "2026-12-03",
+   "date": "2026-12-02",
    "lane": "culture"
   },
   {
-   "title": "Lenkijoje dėl įtarimų planavus teroro aktą sulaikytas paauglys",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/lenkijoje-del-itarimu-planavus-teroro-akta-sulaikytas-paauglys-57-2820676?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Lenkijos saugumo tarnybos pietiniame Čenstakavos mieste sulaikė keturiolikos metų paauglį, įtariamą planavus teroro išpuolį.",
-   "source": "15min Kultūra",
-   "date": "2026-12-03",
-   "lane": "culture"
-  },
-  {
-   "title": "Nesuderintas pianinas ir viena gražiausių scenų dramoje „Žemi lūkesčiai“",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3133335/nesuderintas-pianinas-ir-viena-graziausiu-scenu-dramoje-zemi-lukesciai",
-   "dek": "Kaip sutaupyti 10 tūkstančių eurų ir netyčia sukurti vieną įsimintiniausių filmo scenų? Norvegų režisierius Eivindas Landsvikas šį klausimą galėtų atsakyti iš savo patirties, rašoma filmo…",
+   "title": "Klaipėdoje atidaroma neįprasta klausykla: išsikalbėti bus galima medžiams",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3134207/klaipedoje-atidaroma-neiprasta-klausykla-issikalbeti-bus-galima-medziams",
+   "dek": "Šventinį metą Klaipėdoje duris atveria netradicinė sakrališka erdvė – klausykla, kurioje išsisakyti ar tiesiog pabūti su savo mintimis kvies medžiai, rašoma Klaipėdos „Memelio miesto“…",
    "source": "LRT Kultūra",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "culture"
-  },
-  {
-   "title": "Atvirukas iš beržo tošies ir aguonpienis ant tremtinių Kūčių stalo – slaptų Kalėdų istorijos",
-   "url": "https://mokslolietuva.lt/2026/12/atvirukas-is-berzo-tosies-ir-aguonpienis-ant-tremtiniu-kuciu-stalo-slaptu-kaledu-istorijos/",
-   "dek": "Per pirmąsias Kalėdas tremtyje ant bendro stalo atsirado aguonpienio. Tauragiškis, kurį vienuolikos metų su šeima ištrėmė į Irkutsko sritį, prisiminė, …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-03",
-   "lane": "research"
   },
   {
    "title": "Įvyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“",
@@ -1891,31 +1927,15 @@
    "source": "Kaunas pilnas kultūros",
    "date": "2026-12-02",
    "lane": "culture"
-  },
-  {
-   "title": "Nuo kūčiuko iki perlų vėrinio: ką lietuviai dovanojo per Kalėdas prieš šimtmetį?",
-   "url": "https://lnm.lt/aktualijos/nuo-kuciuko-iki-perlu-verinio-ka-lietuviai-dovanojo-per-kaledas-pries-simtmeti/",
-   "dek": "Šiandien Kalėdas sunkiai įsivaizduojame be po eglute laukiančių dovanų, tačiau tokia šventinė tradicija Lietuvoje gyvuoja vos apie šimtmetį. Anuomet vaikai džiaugdavosi po Kūčių staltiese…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-12-02",
-   "lane": "culture"
-  },
-  {
-   "title": "Gyvenimo pilnatvė literatūrinėje šviesoje: apie Daujotytės romaną „Toks paprastas“",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3133306/gyvenimo-pilnatve-literaturineje-sviesoje-apie-daujotytes-romana-toks-paprastas",
-   "dek": "Vos 226 puslapių Viktorijos Daujotytės romane sutelpa Lietuvos istorijos patirčių ataidai, savo ir svetimo-kito problematika, žmogaus augimas, formavimasis, savęs ir savojo kelio ieškojimo…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-03",
-   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "How 5 Soil Testing Tools Are Helping Indian Farmers Avoid Spending on Unnecessary Fertilisers",
-   "url": "https://thebetterindia.com/farming/portable-soil-testing-tools-indian-farmers-12863382",
-   "dek": "Before sowing a new crop, a farmer has several decisions to make. Which seeds to buy? How much fertiliser to use? How much money to set aside for these expenses? But one of the most…",
+   "title": "People Once Came to Hyderabad’s Stepwells for Water; Now They’re Coming Back for Art & Music",
+   "url": "https://thebetterindia.com/sustainability/baoli-art-sangam-hyderabad-stepwell-art-festival-12866135",
+   "dek": "Imagine spending an evening listening to classical music, surrounded by stone walls and centuries-old stairs that once led people to water. Or discovering the verses of a forgotten poet at…",
    "source": "The Better India",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1927,11 +1947,11 @@
    "lane": "news"
   },
   {
-   "title": "Paediatrician shares when parents should be concerned about child’s growth, lists dietary guidelines that can help",
-   "url": "https://www.hindustantimes.com/lifestyle/health/paediatrician-shares-when-parents-should-be-concerned-about-child-s-growth-lists-dietary-guidelines-that-can-help-101796287970315.html",
-   "dek": "Not all children grow at the same pace, but some may need special attention to their diet to catch up, explains Dr Sufla Saxena.",
+   "title": "What happens when you stop taking GLP-1 drugs? Endocrinologist explains weight regain, why monitoring nutrition and physical activity matters",
+   "url": "https://www.hindustantimes.com/lifestyle/health/what-happens-when-you-stop-taking-glp1-drugs-endocrinologist-explains-weight-regain-why-monitoring-nutrition-and-physical-activity-matters-101796373860886.html",
+   "dek": "After stopping GLP-1 medicines, hunger and food cravings can return, and weight may rise. Endocrinologist Dr Trupti Nagendra explains why it happens.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "running"
   },
   {
@@ -1967,11 +1987,11 @@
    "lane": "culture"
   },
   {
-   "title": "An Assam Scientist Looked Closely at 2 Tiny Moths & Discovered Species Unknown to Science",
-   "url": "https://thebetterindia.com/wildlife/new-moth-species-assam-hollongapar-sanctuary-12863613",
-   "dek": "On 2 October 2025, near Assam’s Hollongapar Gibbon Sanctuary in Jorhat district, a tiny brown moth was drawn towards a lamp set up during a field survey. With delicate white markings and a…",
+   "title": "What Do Earthworms, Ants & Termites Have To Do With the Food on Your Plate? Quite a Lot",
+   "url": "https://thebetterindia.com/conservation/nature/earthworms-ants-termites-soil-health-india-12865145",
+   "dek": "When farmers in Punjab and Haryana began receiving payments for adopting regenerative farming practices in September this year, the development offered a glimpse of how India's agricultural…",
    "source": "The Better India",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -2014,14 +2034,6 @@
    "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 25: A 23-year-old Tibetan student, Samten Choedon, has been awarded a prestigious Gold Medal at the University of Delhi’s 103rd Convocation, held on November…",
    "source": "Phayul",
    "date": "2026-11-25",
-   "lane": "news"
-  },
-  {
-   "title": "Tibetan arts curriculum launched to promote traditional craftsmanship and creativity",
-   "url": "https://phayul.com/2026/11/tibetan-arts-curriculum-launched-to-promote-traditional-craftsmanship-and-creativity/",
-   "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 23: A new curriculum textbook on traditional Tibetan arts and craftsmanship, titled “Understanding Zo-Rigpa: An Invitation to See, Understand, and Create,”…",
-   "source": "Phayul",
-   "date": "2026-11-23",
    "lane": "news"
   }
  ]
