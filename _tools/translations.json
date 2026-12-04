@@ -598,5 +598,25 @@
    "dek": "Nepaliekate žmogaus tarsi grįžti į save.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "the-ground-is-the-argument": {
+  "es": {
+   "href": "/es/el-suelo-es-el-argumento/",
+   "title": "El suelo es el argumento: agricultura regenerativa y el futuro que describe The Council Fire",
+   "dek": "Escribí una novela sobre lo que construye un pueblo cuando se acaba la economía de la extracción. Después vi a una sala llena de agricultores, ganaderos y líderes indígenas construirlo, en tierra real, con un análisis de suelo para probarlo.",
+   "pillar": "Desarrollo regenerativo y nueva economía"
+  },
+  "ja": {
+   "href": "/ja/jimen-koso-ga-giron-de-aru/",
+   "title": "地面こそが議論である：再生型農業と、『The Council Fire』が描く未来",
+   "dek": "私は、採取型の経済が尽きたあとに人々が築くものについて、小説を書いた。そのあと、農家、牧場主、先住民の指導者でいっぱいの部屋が、それを実際の土地の上で、証明する土壌検査とともに築くのを見た。",
+   "pillar": "再生型開発と新しい経済"
+  },
+  "lt": {
+   "href": "/lt/zeme-yra-argumentas/",
+   "title": "Žemė yra argumentas: regeneracinis žemės ūkis ir ateitis, kurią aprašo „The Council Fire“",
+   "dek": "Parašiau romaną apie tai, ką žmonės stato, kai išseka išgavimo ekonomika. Paskui mačiau salę, pilną ūkininkų, ganytojų ir čiabuvių vadovų, statančių tai tikroje žemėje, su dirvožemio tyrimu kaip įrodymu.",
+   "pillar": "Regeneracinis vystymasis ir nauja ekonomika"
+  }
  }
 }
