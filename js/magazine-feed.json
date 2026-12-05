@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T20:43:12",
+ "generated": "2026-12-05T13:41:34",
  "lead": null,
  "mine": [
   {
@@ -20,7 +20,27 @@
    "pillar": "Human Resilience",
    "dek": "You kind of feel crazy out there, but I'm not the only one.",
    "img": "/assets/img/journal-1204/why-i-run-in-the-heat-1600.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/por-que-corro-con-calor/",
+     "title": "Por qué corro con calor",
+     "dek": "Uno se siente medio loco allá afuera, pero no soy el único.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/atsusa-no-naka-wo-hashiru-riyu/",
+     "title": "私が暑さの中を走る理由",
+     "dek": "そこにいると、自分がどうかしているような気がしてくる。けれども、そう感じているのは私ひとりではない。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/kodel-begu-per-karsti/",
+     "title": "Kodėl bėgu per karštį",
+     "dek": "Ten jautiesi tarsi pamišęs, bet aš ne vienintelis.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-original-healers",
@@ -1535,11 +1555,11 @@
  ],
  "found": [
   {
-   "title": "Tennessee High School Senior Runs Back into Burning Home to Save His Family",
-   "url": "https://www.goodnewsnetwork.org/tennessee-teen-saves-family-house-fire/",
-   "dek": "A Tennessee high school senior is being credited with saving his family as flames tore through their Clarksville home. He helped get his seven siblings, grandmother and their pets out of…",
+   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
+   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
+   "dek": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
    "source": "Good News Network",
-   "date": "2026-12-04",
+   "date": "2026-11-26",
    "lane": "news"
   },
   {
@@ -1559,9 +1579,9 @@
    "lane": "research"
   },
   {
-   "title": "Fall Teachings: An Essay by Ben Dhiman",
-   "url": "https://www.irunfar.com/fall-teachings-an-essay-by-ben-dhiman",
-   "dek": "The post Fall Teachings: An Essay by Ben Dhiman appeared first on iRunFar. Ben Dhiman, iRunFar's newest editorialist, writes about riding the waves of running and life. Fall Teachings: An…",
+   "title": "Best Running Belts of 2026",
+   "url": "https://www.irunfar.com/best-running-belt",
+   "dek": "The post Best Running Belts of 2026 appeared first on iRunFar. A guide to the best running belts and waistpacks for road running, trail running, and ultrarunning. Best Running Belts of 2026…",
    "source": "iRunFar",
    "date": "2026-12-04",
    "lane": "running"
@@ -1575,9 +1595,9 @@
    "lane": "running"
   },
   {
-   "title": "Australian teenage sprint phenom smashes 58-year-old national record",
-   "url": "https://runningmagazine.ca/the-scene/australian-teenage-sprint-phenom-smashes-58-year-old-national-record/",
-   "dek": "At just 15, Charlotte Ehioghae clocked 22.53 in the 200m, setting a new U20 mark and leaving the athletics world stunned The post Australian teenage sprint phenom smashes 58-year-old…",
+   "title": "World record-holder Joshua Cheptegei headlines Shanghai Marathon",
+   "url": "https://runningmagazine.ca/sections/runs-races/world-record-holder-joshua-cheptegei-headlines-shanghai-marathon/",
+   "dek": "With its World Marathon Major fate about to be decided, can a star-studded field help Shanghai Marathon seal the deal? The post World record-holder Joshua Cheptegei headlines Shanghai…",
    "source": "Canadian Running",
    "date": "2026-12-04",
    "lane": "running"
@@ -1615,11 +1635,11 @@
    "lane": "animals"
   },
   {
-   "title": "Lost: Seabird chicks that ingest plastic less likely to return to colony to breed",
-   "url": "https://news.mongabay.com/2026/12/lost-seabird-chicks-that-ingest-plastic-less-likely-to-return-to-colony-to-breed/",
-   "dek": "AUSTRALIA — Roughly 44,000 sable shearwaters breed on Lord Howe Island in Australia’s Tasman Sea, a protected white-sand tropical paradise. The females lay a single egg in an underground…",
+   "title": "World Soil Day: Sustainability for the soil that sustains us",
+   "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
+   "dek": "Every Dec. 5 World Soil Day is celebrated to “raise awareness of the key role of soils for food production, ecosystem services and human well-being, and to promote the sustainable…",
    "source": "Mongabay",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "lane": "animals"
   },
   {
@@ -1639,11 +1659,11 @@
    "lane": "culture"
   },
   {
-   "title": "Quick-Thinking Teen Rallies Family to Push 5,000-Pound SUV off Their Neighbor’s Chest (WATCH)",
-   "url": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch/",
-   "dek": "With the weight of a Chevy Tahoe pinned on his chest, Jake Williams knew there was no point in trying to scream for help—he couldn’t breathe for starters. The Ohioan was working on the SUV…",
+   "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
+   "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
+   "dek": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as…",
    "source": "Good News Network",
-   "date": "2026-12-04",
+   "date": "2026-11-26",
    "lane": "news"
   },
   {
@@ -1663,11 +1683,11 @@
    "lane": "research"
   },
   {
-   "title": "Growing Collegiate Trail Running: A Profile of Josh Eberly",
-   "url": "https://www.irunfar.com/josh-eberly-profile",
-   "dek": "The post Growing Collegiate Trail Running: A Profile of Josh Eberly appeared first on iRunFar. A conversation with Josh Eberly, head coach of the Western Colorado University trail running…",
+   "title": "Fall Teachings: An Essay by Ben Dhiman",
+   "url": "https://www.irunfar.com/fall-teachings-an-essay-by-ben-dhiman",
+   "dek": "The post Fall Teachings: An Essay by Ben Dhiman appeared first on iRunFar. Ben Dhiman, iRunFar's newest editorialist, writes about riding the waves of running and life. Fall Teachings: An…",
    "source": "iRunFar",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "running"
   },
   {
@@ -1705,12 +1725,20 @@
    "lane": "news"
   },
   {
-   "title": "Miles de familias participarán en proyectos que buscan restaurar bosques y proteger fuentes de agua en la Amazonía peruana",
-   "url": "https://inforegion.pe/miles-de-familias-participaran-en-proyectos-que-buscan-restaurar-bosques-y-proteger-fuentes-de-agua-en-la-amazonia-peruana/",
-   "dek": "La degradación de los bosques representa uno de los principales desafíos ambient... La entrada Miles de familias participarán en proyectos que buscan restaurar bosques y proteger fuentes de…",
+   "title": "Puno busca proteger 105 mil hectáreas de bosques montanos con propuesta de Área de Conservación Regional",
+   "url": "https://inforegion.pe/puno-busca-proteger-105-mil-hectareas-de-bosques-montanos-con-propuesta-de-area-de-conservacion-regional/",
+   "dek": "Puno también alberga una importante extensión de bosques amazónicos. En las prov... La entrada Puno busca proteger 105 mil hectáreas de bosques montanos con propuesta de Área de…",
    "source": "Inforegión",
    "date": "2026-12-04",
    "lane": "news"
+  },
+  {
+   "title": "Ruta Navideña del Ajusco en la CDMX, un recorrido entre pinos, fogatas y delicias campiranas",
+   "url": "https://www.mexicodesconocido.com.mx/ruta-navidena-del-ajusco-en-la-cdmx.html",
+   "dek": "Ir por el árbol de Navidad con la familia y disfrutar una comida de campo es una de las mejores experiencias que puedes vivir esta temporada, ¡sin salir de la CDMX! The post Ruta Navideña…",
+   "source": "México Desconocido",
+   "date": "2026-12-04",
+   "lane": "land"
   },
   {
    "title": "Genetics Market reúne genética de cinco razas bovinas en una central del Magdalena",
@@ -1745,14 +1773,6 @@
    "lane": "culture"
   },
   {
-   "title": "Viaje al fin de la noche",
-   "url": "https://www.zendalibros.com/viaje-al-fin-de-la-noche/",
-   "dek": "Hay en La hora antes del alba un desafío permanente por no vivir de las rentas de su exitoso precedente y abrir vías narrativas y estéticas que conduzcan a territorios ajenos a fórmulas…",
-   "source": "Zenda Libros",
-   "date": "2026-12-04",
-   "lane": "culture"
-  },
-  {
    "title": "Los apocalipsis también fallan",
    "url": "https://www.revistaanfibia.com/los-apocalipsis-tambien-fallan/",
    "dek": "Frackibacter Vaccamortensis: descargá el libro gratis, acá. –Señora, ¿usted sabe dónde está? Acá el agua se vende. Gabriela Cabezón Cámara está en Añelo, Vaca Muerta, en plan road-book…",
@@ -1769,9 +1789,9 @@
    "lane": "news"
   },
   {
-   "title": "Proyecto de jóvenes que protegen los glaciares de la Cordillera Blanca obtiene el segundo lugar en los ETF Green Skills Award 2026",
-   "url": "https://inforegion.pe/proyecto-de-jovenes-que-protegen-los-glaciares-de-la-cordillera-blanca-obtiene-el-segundo-lugar-en-los-etf-green-skills-award-2026/",
-   "dek": "Quince jóvenes de comunidades del Callejón de Huaylas, en Áncash, participan en ... La entrada Proyecto de jóvenes que protegen los glaciares de la Cordillera Blanca obtiene el segundo…",
+   "title": "Miles de familias participarán en proyectos que buscan restaurar bosques y proteger fuentes de agua en la Amazonía peruana",
+   "url": "https://inforegion.pe/miles-de-familias-participaran-en-proyectos-que-buscan-restaurar-bosques-y-proteger-fuentes-de-agua-en-la-amazonia-peruana/",
+   "dek": "La degradación de los bosques representa uno de los principales desafíos ambient... La entrada Miles de familias participarán en proyectos que buscan restaurar bosques y proteger fuentes de…",
    "source": "Inforegión",
    "date": "2026-12-04",
    "lane": "news"
@@ -1853,6 +1873,14 @@
  ],
  "found_lt": [
   {
+   "title": "Kunigas ir poetas J. Jasėnas: „Anykščiuose liko kaliošai, o Zarasuose – širdis“",
+   "url": "https://www.bernardinai.lt/kunigas-ir-poetas-j-jasenas-anyksciuose-liko-kaliosai-o-zarasuose-sirdis/",
+   "dek": "Lapkričio mėnesį Zarasų viešojoje bibliotekoje vyko ypatingas literatūrinis susitikimas – zarasiškiams pristatytos net keturios kunigo, poeto ir eseisto Justo Jasėno knygos: „5 žemės“…",
+   "source": "Bernardinai",
+   "date": "2026-12-05",
+   "lane": "news"
+  },
+  {
    "title": "JAV ragina skubiai atnaujinti šifravimą: KTU mokslininkai siūlo sprendimus Lietuvai",
    "url": "https://mokslolietuva.lt/2026/12/jav-ragina-skubiai-atnaujinti-sifravima-ktu-mokslininkai-siulo-sprendimus-lietuvai/",
    "dek": "JAV Nacionalinio saugumo agentūrai (NSA) paraginus paspartinti perėjimą prie kvantiniams kompiuteriams atsparių šifravimo metodų, Kauno technologijos universiteto (KTU) mokslininkai Krašto …",
@@ -1885,19 +1913,19 @@
    "lane": "culture"
   },
   {
-   "title": "Iš naikinamo Ukrainos miesto pabėgusio žurnalisto išpažintis: pasaulis turi žinoti",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/is-naikinamo-ukrainos-miesto-pabegusio-zurnalisto-ispazintis-pasaulis-turi-zinoti-57-2819256?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Per 12,5 metų iš namų jam teko bėgti tris kartus. Tai Kramatorske gyvenusio ukrainiečio tikrovė. Jo liudijimas yra ir milijonų Ukrainos gyventojų liudijimas – dauguma išgyveno tą patį…",
+   "title": "Pokyčiai dėl privalomo matematikos egzamino svarstomi darbo grupėje, pirmieji jos pasiūlymai – kovą",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/pokyciai-del-privalomo-matematikos-egzamino-svarstomi-darbo-grupeje-pirmieji-jos-pasiulymai-kova-56-2821942?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Premjero Mindaugo Sinkevičiaus sudaryta darbo grupė svarsto galimus matematikos valstybinio brandos egzamino (VBE) privalomumo pokyčius, pirmuosius rezultatus ketinama pristatyti iki kitų…",
    "source": "15min Kultūra",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "lane": "culture"
   },
   {
-   "title": "„Ar gali pasitikėti mašina?“: menininkų duetas AATB moko robotus žaisti",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3130294/ar-gali-pasitiketi-masina-menininku-duetas-aatb-moko-robotus-zaisti",
-   "dek": "Pramoniniai robotai kuriami tam, kad dirbtų kuo greičiau ir efektyviau, be atokvėpio minučių. Tuo tarpu MO muziejaus parodoje „Ar tai tikra? Menas, technologijos ir mes“ įsikūrusi robotinė…",
+   "title": "Nacionaliniame M. K. Čiurlionio dailės muziejuje atidaryta paroda „Skausmo siuvėja“",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3134463/nacionaliniame-m-k-ciurlionio-dailes-muziejuje-atidaryta-paroda-skausmo-siuveja",
+   "dek": "Nacionaliniame Mikalojaus Konstantino Čiurlionio dailės muziejuje atidaryta Elžbietos Daugvilienės paroda „Skausmo siuvėja“. Savamokslės menininkės darbai iš skirpsto medžio žievės pilni…",
    "source": "LRT Kultūra",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "lane": "culture"
   },
   {
@@ -1925,28 +1953,20 @@
    "lane": "culture"
   },
   {
-   "title": "Vilniuje dingo nepilnametė: išvažiavo autobusu į miestą ir nebegrįžo",
-   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/vilniuje-dingo-nepilnamete-isejo-is-namu-ir-nebegrizo-59-2821744?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Vilniaus policija ieško dingusios 2005 metais gimusios Augustės Bartuškevičiūtės. Mergina gruodžio 3 dieną išėjo iš namų Vilniuje ir iki šiol negrįžo.",
+   "title": "Beirute kilo „Hezbollah“ rėmėjų ir Libano pajėgų susirėmimai",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/beirute-kilo-hezbollah-remeju-ir-libano-pajegu-susiremimai-57-2821922?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Tarp „Hezbollah“ rėmėjų ir saugumo pajėgų Beirute penktadienį vėl kilo susirėmimai, Iranui remiamai grupuotei pažadėjus tęsti spaudimą vyriausybei dėl stiprėjančių represijų.",
    "source": "15min Kultūra",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "lane": "culture"
   },
   {
-   "title": "Klaipėdoje atidaroma neįprasta klausykla: išsikalbėti bus galima medžiams",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3134207/klaipedoje-atidaroma-neiprasta-klausykla-issikalbeti-bus-galima-medziams",
-   "dek": "Šventinį metą Klaipėdoje duris atveria netradicinė sakrališka erdvė – klausykla, kurioje išsisakyti ar tiesiog pabūti su savo mintimis kvies medžiai, rašoma Klaipėdos „Memelio miesto“…",
+   "title": "Muziejus įsigijo 7 tūkst. negatyvų: akimirkose – kelias į Nepriklausomybę",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3134450/muziejus-isigijo-7-tukst-negatyvu-akimirkose-kelias-i-nepriklausomybe",
+   "dek": "Nacionalinis muziejus praturtėjo unikaliais kadrais – 7 tūkstančiais negatyvų apie Lietuvos kelią į Nepriklausomybę ir pirmuosius laisvės metus. Istorines akimirkas užfiksavo fotografai…",
    "source": "LRT Kultūra",
    "date": "2026-12-04",
    "lane": "culture"
-  },
-  {
-   "title": "Įvyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“",
-   "url": "https://gamtostyrimai.lt/ivyko-podoktoranturos-tyreju-konferencija-exploring-biodiversity-interactions-and-environmental-change/",
-   "dek": "2026 m. gruodžio 1 d. Gamtos tyrimų centre vyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“, kurios metu buvo pristatyti naujausi…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-12-01",
-   "lane": "animals"
   }
  ],
  "found_india": [
@@ -1967,11 +1987,11 @@
    "lane": "news"
   },
   {
-   "title": "Dermatologist explains how hairstyles and frequent styling can affect hair health in winter, lists ways to minimise damage",
-   "url": "https://www.hindustantimes.com/lifestyle/health/dermatologist-explains-how-hairstyles-and-frequent-styling-can-affect-hair-health-in-winter-lists-ways-to-minimise-damage-101796389289599.html",
-   "dek": "Winter hair often feels dry and coarse, and while changing atmospheric conditions play a role, overdoing hair styling makes things worse, shares Dr Bhawuk Dhir.",
+   "title": "If you play a sport after work, the 4 pm snack matters more than dinner: Nutritionist explains carbs at night are fine",
+   "url": "https://www.hindustantimes.com/lifestyle/health/if-you-play-a-sport-after-work-the-4-pm-snack-matters-more-than-dinner-nutritionist-explains-carbs-at-night-are-fine-101796464763804.html",
+   "dek": "You’re probably not eating enough to play your evening sport. Nutritionist Antara Jaggi shares common mistakes to avoid and simple rules you should follow.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "lane": "running"
   },
   {
@@ -2033,6 +2053,30 @@
    "lane": "news"
   },
   {
+   "title": "‘Tibet’ boss of CPC and his four deputies ‘elected’, though already on post since Sep’26",
+   "url": "https://www.tibetanreview.net/tibet-boss-of-cpc-and-his-four-deputies-elected-though-already-on-post-since-sep26/",
+   "dek": "(TibetanReview.net, Dec04’26) – The First Plenary Session of the 11th Tibet Autonomous Regional Committee of the Communist Party of China (CPC) was held on Dec 1 and “elected” Hu Changsheng…",
+   "source": "Tibetan Review",
+   "date": "2026-12-04",
+   "lane": "news"
+  },
+  {
+   "title": "Tibetan Association of Southern California Organises Successful Fundraising Event in Support of Central Tibetan Administration",
+   "url": "https://tibet.net/tibetan-association-of-southern-california-organises-successful-fundraising-event-in-support-of-central-tibetan-administration/",
+   "dek": "Southern California: The Tibetan Association of Southern California, one of the Tibetan community associations in North America, recently organised a successful fundraising event in support…",
+   "source": "Central Tibetan Administration",
+   "date": "2026-12-05",
+   "lane": "news"
+  },
+  {
+   "title": "Tibetan scholar named 2026 Asia Democracy and Human Rights Award Laureate",
+   "url": "https://phayul.com/2026/12/tibetan-scholar-named-2026-asia-democracy-and-human-rights-award-laureate/",
+   "dek": "Tenzin Nyidon DHARAMSHALA, Dec. 1: Tibetan educational sociologist and rights advocate Dr. Gyal Lo has been named the 2026 recipient of the Taiwan Foundation for Democracy’s Asia Democracy…",
+   "source": "Phayul",
+   "date": "2026-12-01",
+   "lane": "news"
+  },
+  {
    "title": "Taiwanese foundation honours Tibetan child education advocate targeted by China",
    "url": "https://www.tibetanreview.net/taiwanese-foundation-honours-tibetan-child-education-advocate-targeted-by-china/",
    "dek": "(TibetanReview.net, Dec02’26) – The Taiwan Foundation for Democracy has announced Dec 1 that it will present its 2026 Asia Democracy and Human Rights Award to Dr Gyal Lo in recognition of…",
@@ -2046,14 +2090,6 @@
    "dek": "Dharamshala: On the occasion of World AIDS Day, 1 December 2026, Tibetan hospitals and healthcare centres organised HIV/AIDS awareness programmes across 36 Tibetan settlements. The…",
    "source": "Central Tibetan Administration",
    "date": "2026-12-03",
-   "lane": "news"
-  },
-  {
-   "title": "Tibetan scholar named 2026 Asia Democracy and Human Rights Award Laureate",
-   "url": "https://phayul.com/2026/12/tibetan-scholar-named-2026-asia-democracy-and-human-rights-award-laureate/",
-   "dek": "Tenzin Nyidon DHARAMSHALA, Dec. 1: Tibetan educational sociologist and rights advocate Dr. Gyal Lo has been named the 2026 recipient of the Taiwan Foundation for Democracy’s Asia Democracy…",
-   "source": "Phayul",
-   "date": "2026-12-01",
    "lane": "news"
   },
   {
