@@ -14,9 +14,9 @@ La degradación de los bosques representa uno de los principales desafíos ambie
 この記事はgreenz peopleからのギフト（寄付）で届けられています。あなたもgreenz peopleになって、すてきな記事を誰かに届けてみませんか？ 海のない土地で、海の生き物を育てる。 陸上養殖漁業は、陸上に設けた水槽で魚介類を育てる新たなフードテックです。水質や水温を管理する設備を整えることで、工場跡地や耕作放棄地等、海から  
 <https://greenz.jp/2026/11/20/insect-technology/>
 
-**Pokyčiai dėl privalomo matematikos egzamino svarstomi darbo grupėje, pirmieji jos pasiūlymai – kovą** — 15min Kultūra · LT  
-Premjero Mindaugo Sinkevičiaus sudaryta darbo grupė svarsto galimus matematikos valstybinio brandos egzamino (VBE) privalomumo pokyčius, pirmuosius rezultatus ketinama pr  
-<https://www.15min.lt/naujiena/aktualu/lietuva/pokyciai-del-privalomo-matematikos-egzamino-svarstomi-darbo-grupeje-pirmieji-jos-pasiulymai-kova-56-2821942?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed>
+**Nuo kūčiuko iki perlų vėrinio: ką lietuviai dovanojo per Kalėdas prieš šimtmetį?** — Nacionalinis muziejus · LT  
+Šiandien Kalėdas sunkiai įsivaizduojame be po eglute laukiančių dovanų, tačiau tokia šventinė tradicija Lietuvoje gyvuoja vos apie šimtmetį. Anuomet vaikai džiaugdavosi p  
+<https://lnm.lt/aktualijos/nuo-kuciuko-iki-perlu-verinio-ka-lietuviai-dovanojo-per-kaledas-pries-simtmeti/>
 
 **2026 Rewind: The Wins, the Records & the Comebacks That Made This Year Special for Indian Sports** — The Better India · INDIA  
 A wrestler fought back from six points down to become a world champion. India's women lifted an Asian Games hockey gold after 44 years. And the country's para-athletes re  
@@ -38,9 +38,9 @@ Rolando Rodríguez B.rrodriguez@prensa.com ¿Qué tienen en común la construcci
 障害のある双子の父親であり、特別支援学校のPTA会長を務める深津康幸さん。自ら制作した防災ハンドブックをはじめ、PTAの仕組みの見直し、地域の交流拠点づくり、子どもの偏食から生まれた商品開発など、活動は多岐にわたります。共通するのは、「仕方がない」とされてきた暮らしの前提を問い直す姿勢。深津さんの実践から、誰もが自分らしく暮らせる選択肢を  
 <https://ideasforgood.jp/2026/12/04/disability-disaster-preparedness-inclusive-design/>
 
-**Nuo kūčiuko iki perlų vėrinio: ką lietuviai dovanojo per Kalėdas prieš šimtmetį?** — Nacionalinis muziejus · LT  
-Šiandien Kalėdas sunkiai įsivaizduojame be po eglute laukiančių dovanų, tačiau tokia šventinė tradicija Lietuvoje gyvuoja vos apie šimtmetį. Anuomet vaikai džiaugdavosi p  
-<https://lnm.lt/aktualijos/nuo-kuciuko-iki-perlu-verinio-ka-lietuviai-dovanojo-per-kaledas-pries-simtmeti/>
+**Nacionaliniame M. K. Čiurlionio dailės muziejuje atidaryta paroda „Skausmo siuvėja“** — LRT Kultūra · LT  
+Nacionaliniame Mikalojaus Konstantino Čiurlionio dailės muziejuje atidaryta Elžbietos Daugvilienės paroda „Skausmo siuvėja“. Savamokslės menininkės darbai iš skirpsto med  
+<https://www.lrt.lt/naujienos/kultura/12/3134463/nacionaliniame-m-k-ciurlionio-dailes-muziejuje-atidaryta-paroda-skausmo-siuveja>
 
 **Petukari or Xihu: River Kin of The Mising** — Roundglass Sustain · INDIA  
 To protect the Ganges river dolphin, we must understand and protect the deep cultural, emotional, and practical bonds that connect indigenous riverine communities to the   

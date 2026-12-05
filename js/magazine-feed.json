@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T13:41:34",
+ "generated": "2026-12-05T20:21:49",
  "lead": null,
  "mine": [
   {
@@ -1579,9 +1579,9 @@
    "lane": "research"
   },
   {
-   "title": "Best Running Belts of 2026",
-   "url": "https://www.irunfar.com/best-running-belt",
-   "dek": "The post Best Running Belts of 2026 appeared first on iRunFar. A guide to the best running belts and waistpacks for road running, trail running, and ultrarunning. Best Running Belts of 2026…",
+   "title": "Fall Teachings: An Essay by Ben Dhiman",
+   "url": "https://www.irunfar.com/fall-teachings-an-essay-by-ben-dhiman",
+   "dek": "The post Fall Teachings: An Essay by Ben Dhiman appeared first on iRunFar. Ben Dhiman, iRunFar's newest editorialist, writes about riding the waves of running and life. Fall Teachings: An…",
    "source": "iRunFar",
    "date": "2026-12-04",
    "lane": "running"
@@ -1683,9 +1683,9 @@
    "lane": "research"
   },
   {
-   "title": "Fall Teachings: An Essay by Ben Dhiman",
-   "url": "https://www.irunfar.com/fall-teachings-an-essay-by-ben-dhiman",
-   "dek": "The post Fall Teachings: An Essay by Ben Dhiman appeared first on iRunFar. Ben Dhiman, iRunFar's newest editorialist, writes about riding the waves of running and life. Fall Teachings: An…",
+   "title": "Best Running Belts of 2026",
+   "url": "https://www.irunfar.com/best-running-belt",
+   "dek": "The post Best Running Belts of 2026 appeared first on iRunFar. A guide to the best running belts and waistpacks for road running, trail running, and ultrarunning. Best Running Belts of 2026…",
    "source": "iRunFar",
    "date": "2026-12-04",
    "lane": "running"
@@ -1873,9 +1873,9 @@
  ],
  "found_lt": [
   {
-   "title": "Kunigas ir poetas J. Jasėnas: „Anykščiuose liko kaliošai, o Zarasuose – širdis“",
-   "url": "https://www.bernardinai.lt/kunigas-ir-poetas-j-jasenas-anyksciuose-liko-kaliosai-o-zarasuose-sirdis/",
-   "dek": "Lapkričio mėnesį Zarasų viešojoje bibliotekoje vyko ypatingas literatūrinis susitikimas – zarasiškiams pristatytos net keturios kunigo, poeto ir eseisto Justo Jasėno knygos: „5 žemės“…",
+   "title": "Balsas dykumoje",
+   "url": "https://www.bernardinai.lt/balsas-dykumoje/",
+   "dek": "Antrojo advento sekmadienio liturginių tekstų nuotaiką nusako pirmajame skaitinyje skambantis viltingas pranašo Izaijo raginimas: „Užlipk ant aukšto kalno, džiugiosios naujienos skelbėjau…",
    "source": "Bernardinai",
    "date": "2026-12-05",
    "lane": "news"
@@ -1913,9 +1913,9 @@
    "lane": "culture"
   },
   {
-   "title": "Pokyčiai dėl privalomo matematikos egzamino svarstomi darbo grupėje, pirmieji jos pasiūlymai – kovą",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/pokyciai-del-privalomo-matematikos-egzamino-svarstomi-darbo-grupeje-pirmieji-jos-pasiulymai-kova-56-2821942?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Premjero Mindaugo Sinkevičiaus sudaryta darbo grupė svarsto galimus matematikos valstybinio brandos egzamino (VBE) privalomumo pokyčius, pirmuosius rezultatus ketinama pristatyti iki kitų…",
+   "title": "Kretingos mokyklos eglė neatsigina komplimentų: kaip kilo mintis?",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/kretingos-mokyklos-egle-neatsigina-komplimentu-kaip-kilo-mintis-56-2821204?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Kretingos Simono Daukanto progimnazijos bendruomenė visą mėnesį savo rankomis kūrė avis iš antrinių žaliavų. Minkšti ir pūkuoti žaislai tapo mokyklos puošmena, jau sulaukusia daugybės…",
    "source": "15min Kultūra",
    "date": "2026-12-05",
    "lane": "culture"
@@ -1927,6 +1927,14 @@
    "source": "LRT Kultūra",
    "date": "2026-12-05",
    "lane": "culture"
+  },
+  {
+   "title": "Koncertas Vatikane: tarp žiūrovų – Leonas XIV ir vargstantieji",
+   "url": "https://www.bernardinai.lt/koncertas-vatikane-tarp-ziurovu-leonas-xiv-ir-vargstantieji/",
+   "dek": "Didžiojoje audiencijų salėje vargstantiesiems skirta maždaug pusė vietų.",
+   "source": "Bernardinai",
+   "date": "2026-12-05",
+   "lane": "news"
   },
   {
    "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
@@ -1953,14 +1961,6 @@
    "lane": "culture"
   },
   {
-   "title": "Beirute kilo „Hezbollah“ rėmėjų ir Libano pajėgų susirėmimai",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/beirute-kilo-hezbollah-remeju-ir-libano-pajegu-susiremimai-57-2821922?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Tarp „Hezbollah“ rėmėjų ir saugumo pajėgų Beirute penktadienį vėl kilo susirėmimai, Iranui remiamai grupuotei pažadėjus tęsti spaudimą vyriausybei dėl stiprėjančių represijų.",
-   "source": "15min Kultūra",
-   "date": "2026-12-05",
-   "lane": "culture"
-  },
-  {
    "title": "Muziejus įsigijo 7 tūkst. negatyvų: akimirkose – kelias į Nepriklausomybę",
    "url": "https://www.lrt.lt/naujienos/kultura/12/3134450/muziejus-isigijo-7-tukst-negatyvu-akimirkose-kelias-i-nepriklausomybe",
    "dek": "Nacionalinis muziejus praturtėjo unikaliais kadrais – 7 tūkstančiais negatyvų apie Lietuvos kelią į Nepriklausomybę ir pirmuosius laisvės metus. Istorines akimirkas užfiksavo fotografai…",
@@ -1971,11 +1971,11 @@
  ],
  "found_india": [
   {
-   "title": "2026 Rewind: The Wins, the Records & the Comebacks That Made This Year Special for Indian Sports",
-   "url": "https://thebetterindia.com/sports/indian-sports-achievements-2026-historic-moments-12862875",
-   "dek": "A wrestler fought back from six points down to become a world champion. India's women lifted an Asian Games hockey gold after 44 years. And the country's para-athletes returned home with a…",
+   "title": "Chennai's Missing Tiger From Vandaloor: 4 Times India Safely Rescued Wild Animals That Escaped Zoos",
+   "url": "https://thebetterindia.com/wildlife/chennai-vandalur-zoo-tiger-escape-rescue-stories-12870008",
+   "dek": "It was an unusual Saturday afternoon at Chennai’s Vandaloor Zoo. As footfall gradually increased, authorities issued a safety alert to all visitors. A 12-year-old male tiger living at…",
    "source": "The Better India",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "lane": "news"
   },
   {
@@ -1987,9 +1987,9 @@
    "lane": "news"
   },
   {
-   "title": "If you play a sport after work, the 4 pm snack matters more than dinner: Nutritionist explains carbs at night are fine",
-   "url": "https://www.hindustantimes.com/lifestyle/health/if-you-play-a-sport-after-work-the-4-pm-snack-matters-more-than-dinner-nutritionist-explains-carbs-at-night-are-fine-101796464763804.html",
-   "dek": "You’re probably not eating enough to play your evening sport. Nutritionist Antara Jaggi shares common mistakes to avoid and simple rules you should follow.",
+   "title": "From joint pressure to mobility concerns, an orthopaedic surgeon explains how body weight can affect your knees",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-joint-pressure-to-mobility-concerns-an-orthopaedic-surgeon-explains-how-body-weight-can-affect-your-knees-101796470413063.html",
+   "dek": "Can carrying extra kilos affect your knees more than you realise? An orthopaedic expert explains the link between body weight, knee pain and joint health.",
    "source": "Hindustan Times Health",
    "date": "2026-12-05",
    "lane": "running"
@@ -2027,9 +2027,9 @@
    "lane": "culture"
   },
   {
-   "title": "People Once Came to Hyderabad’s Stepwells for Water; Now They’re Coming Back for Art & Music",
-   "url": "https://thebetterindia.com/sustainability/baoli-art-sangam-hyderabad-stepwell-art-festival-12866135",
-   "dek": "Imagine spending an evening listening to classical music, surrounded by stone walls and centuries-old stairs that once led people to water. Or discovering the verses of a forgotten poet at…",
+   "title": "2026 Rewind: The Wins, the Records & the Comebacks That Made This Year Special for Indian Sports",
+   "url": "https://thebetterindia.com/sports/indian-sports-achievements-2026-historic-moments-12862875",
+   "dek": "A wrestler fought back from six points down to become a world champion. India's women lifted an Asian Games hockey gold after 44 years. And the country's para-athletes returned home with a…",
    "source": "The Better India",
    "date": "2026-12-04",
    "lane": "news"
@@ -2053,11 +2053,11 @@
    "lane": "news"
   },
   {
-   "title": "‘Tibet’ boss of CPC and his four deputies ‘elected’, though already on post since Sep’26",
-   "url": "https://www.tibetanreview.net/tibet-boss-of-cpc-and-his-four-deputies-elected-though-already-on-post-since-sep26/",
-   "dek": "(TibetanReview.net, Dec04’26) – The First Plenary Session of the 11th Tibet Autonomous Regional Committee of the Communist Party of China (CPC) was held on Dec 1 and “elected” Hu Changsheng…",
+   "title": "UNICEF asked to stop toeing China’s ‘Xizang’ line, protect Tibetan child rights",
+   "url": "https://www.tibetanreview.net/unicef-asked-to-stop-toeing-chinas-xizang-line-protect-tibetan-child-rights/",
+   "dek": "(TibetanReview.net, Dec05’26) – Washington-based International Campaign for Tibet (ICT) has on Nov 30 urged the United Nations Children’s Fund (UNICEF) to stop referring to Tibet as…",
    "source": "Tibetan Review",
-   "date": "2026-12-04",
+   "date": "2026-12-05",
    "lane": "news"
   },
   {
@@ -2077,11 +2077,11 @@
    "lane": "news"
   },
   {
-   "title": "Taiwanese foundation honours Tibetan child education advocate targeted by China",
-   "url": "https://www.tibetanreview.net/taiwanese-foundation-honours-tibetan-child-education-advocate-targeted-by-china/",
-   "dek": "(TibetanReview.net, Dec02’26) – The Taiwan Foundation for Democracy has announced Dec 1 that it will present its 2026 Asia Democracy and Human Rights Award to Dr Gyal Lo in recognition of…",
+   "title": "‘Tibet’ boss of CPC and his four deputies ‘elected’, though already on post since Sep’26",
+   "url": "https://www.tibetanreview.net/tibet-boss-of-cpc-and-his-four-deputies-elected-though-already-on-post-since-sep26/",
+   "dek": "(TibetanReview.net, Dec04’26) – The First Plenary Session of the 11th Tibet Autonomous Regional Committee of the Communist Party of China (CPC) was held on Dec 1 and “elected” Hu Changsheng…",
    "source": "Tibetan Review",
-   "date": "2026-12-02",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -2098,6 +2098,14 @@
    "dek": "Tenzin Nyidon DHARAMSHALA, Nov. 25: A 23-year-old Tibetan student, Samten Choedon, has been awarded a prestigious Gold Medal at the University of Delhi’s 103rd Convocation, held on November…",
    "source": "Phayul",
    "date": "2026-11-25",
+   "lane": "news"
+  },
+  {
+   "title": "Taiwanese foundation honours Tibetan child education advocate targeted by China",
+   "url": "https://www.tibetanreview.net/taiwanese-foundation-honours-tibetan-child-education-advocate-targeted-by-china/",
+   "dek": "(TibetanReview.net, Dec02’26) – The Taiwan Foundation for Democracy has announced Dec 1 that it will present its 2026 Asia Democracy and Human Rights Award to Dr Gyal Lo in recognition of…",
+   "source": "Tibetan Review",
+   "date": "2026-12-02",
    "lane": "news"
   }
  ]
