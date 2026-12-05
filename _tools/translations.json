@@ -618,5 +618,25 @@
    "dek": "Parašiau romaną apie tai, ką žmonės stato, kai išseka išgavimo ekonomika. Paskui mačiau salę, pilną ūkininkų, ganytojų ir čiabuvių vadovų, statančių tai tikroje žemėje, su dirvožemio tyrimu kaip įrodymu.",
    "pillar": "Regeneracinis vystymasis ir nauja ekonomika"
   }
+ },
+ "why-i-run-in-the-heat": {
+  "es": {
+   "href": "/es/por-que-corro-con-calor/",
+   "title": "Por qué corro con calor",
+   "dek": "Uno se siente medio loco allá afuera, pero no soy el único.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/atsusa-no-naka-wo-hashiru-riyu/",
+   "title": "私が暑さの中を走る理由",
+   "dek": "そこにいると、自分がどうかしているような気がしてくる。けれども、そう感じているのは私ひとりではない。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/kodel-begu-per-karsti/",
+   "title": "Kodėl bėgu per karštį",
+   "dek": "Ten jautiesi tarsi pamišęs, bet aš ne vienintelis.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
