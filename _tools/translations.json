@@ -638,5 +638,25 @@
    "dek": "Ten jautiesi tarsi pamišęs, bet aš ne vienintelis.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "why-i-always-wear-a-hat": {
+  "es": {
+   "href": "/es/por-que-siempre-uso-sombrero/",
+   "title": "Por qué siempre uso sombrero",
+   "dek": "Mi bisabuelo siempre me decía que me vistiera con honor, pase lo que pase.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/itsumo-boushi-wo-kaburu-riyuu/",
+   "title": "私がいつも帽子をかぶる理由",
+   "dek": "曾祖父はいつも私に、何があっても誇りをもって身なりを整えよ、と言った。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/kodel-visada-nesioju-skrybele/",
+   "title": "Kodėl visada nešioju skrybėlę",
+   "dek": "Mano prosenelis visada man sakydavo rengtis su garbe, kad ir kas bebūtų.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
