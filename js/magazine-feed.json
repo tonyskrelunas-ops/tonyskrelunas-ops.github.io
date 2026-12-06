@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T20:21:49",
+ "generated": "2026-12-06T13:42:22",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "My great-grandpa always told me to dress with honor no matter what.",
    "img": "/assets/img/journal-1204/why-i-always-wear-a-hat-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/por-que-siempre-uso-sombrero/",
+     "title": "Por qué siempre uso sombrero",
+     "dek": "Mi bisabuelo siempre me decía que me vistiera con honor, pase lo que pase.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/itsumo-boushi-wo-kaburu-riyuu/",
+     "title": "私がいつも帽子をかぶる理由",
+     "dek": "曾祖父はいつも私に、何があっても誇りをもって身なりを整えよ、と言った。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/kodel-visada-nesioju-skrybele/",
+     "title": "Kodėl visada nešioju skrybėlę",
+     "dek": "Mano prosenelis visada man sakydavo rengtis su garbe, kad ir kas bebūtų.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "why-i-run-in-the-heat",
@@ -1555,11 +1575,11 @@
  ],
  "found": [
   {
-   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-   "dek": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
+   "title": "Tennessee High School Senior Runs Back into Burning Home to Save His Family",
+   "url": "https://www.goodnewsnetwork.org/tennessee-teen-saves-family-house-fire/",
+   "dek": "A Tennessee high school senior is being credited with saving his family as flames tore through their Clarksville home. He helped get his seven siblings, grandmother and their pets out of…",
    "source": "Good News Network",
-   "date": "2026-11-26",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1659,11 +1679,11 @@
    "lane": "culture"
   },
   {
-   "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
-   "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
-   "dek": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as…",
+   "title": "Quick-Thinking Teen Rallies Family to Push 5,000-Pound SUV off Their Neighbor’s Chest (WATCH)",
+   "url": "https://www.goodnewsnetwork.org/quick-thinking-teen-rallies-family-to-push-5000-pound-suv-off-their-neighbors-chest-watch/",
+   "dek": "With the weight of a Chevy Tahoe pinned on his chest, Jake Williams knew there was no point in trying to scream for help—he couldn’t breathe for starters. The Ohioan was working on the SUV…",
    "source": "Good News Network",
-   "date": "2026-11-26",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1717,14 +1737,6 @@
    "lane": "news"
   },
   {
-   "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
-   "url": "https://climatica.coop/tapa-climatica/",
-   "dek": "Esfera Climática organiza, junto al Col·legi de Periodistes de Catalunya, Climática y Covering Climate Now, una nueva edición de La Tapa Climàtica, un evento para periodistas en el que tres…",
-   "source": "Climática",
-   "date": "2026-12-04",
-   "lane": "news"
-  },
-  {
    "title": "Puno busca proteger 105 mil hectáreas de bosques montanos con propuesta de Área de Conservación Regional",
    "url": "https://inforegion.pe/puno-busca-proteger-105-mil-hectareas-de-bosques-montanos-con-propuesta-de-area-de-conservacion-regional/",
    "dek": "Puno también alberga una importante extensión de bosques amazónicos. En las prov... La entrada Puno busca proteger 105 mil hectáreas de bosques montanos con propuesta de Área de…",
@@ -1765,11 +1777,11 @@
    "lane": "culture"
   },
   {
-   "title": "Michel Houellebecq: «El olvido de uno mismo es necesario para la felicidad»",
-   "url": "https://www.jotdown.es/2026/12/michel-houellebecq-entrevista/",
-   "dek": "Michel Houellebecq vuelve al festival JA! de Bilbao, una celebración del humor, el arte y la literatura dedicada este año a la ciencia ficción, cuyo programa de dos semanas, con…",
-   "source": "Jot Down",
-   "date": "2026-12-02",
+   "title": "5 poemas de Google Maps no responde, de María Rosal",
+   "url": "https://www.zendalibros.com/5-poemas-de-google-maps-no-responde-de-maria-rosal/",
+   "dek": "Frente a la desorientación del mundo contemporáneo, este poemario, merecedor del V Premio de Poesía Ciudad de Lucena Lara Cantizani, busca asideros entre la memoria y los afectos. Presente…",
+   "source": "Zenda Libros",
+   "date": "2026-12-06",
    "lane": "culture"
   },
   {
@@ -1781,20 +1793,28 @@
    "lane": "culture"
   },
   {
-   "title": "Pablo Izquierdo, coordinador de Ecoinsomnes: «No podemos rendirnos al desánimo, no es momento de bajar los brazos»",
-   "url": "https://climatica.coop/entrevista-pablo-izquierdo-ecoinsomnes/",
-   "dek": "El neurocientífico y especialista en comunicación de salud y medioambiente presenta su primer libro, 'Rebrotar', un ensayo en el que dibuja –de la mano de la regeneración de la naturaleza–…",
-   "source": "Climática",
-   "date": "2026-12-04",
-   "lane": "news"
-  },
-  {
    "title": "Miles de familias participarán en proyectos que buscan restaurar bosques y proteger fuentes de agua en la Amazonía peruana",
    "url": "https://inforegion.pe/miles-de-familias-participaran-en-proyectos-que-buscan-restaurar-bosques-y-proteger-fuentes-de-agua-en-la-amazonia-peruana/",
    "dek": "La degradación de los bosques representa uno de los principales desafíos ambient... La entrada Miles de familias participarán en proyectos que buscan restaurar bosques y proteger fuentes de…",
    "source": "Inforegión",
    "date": "2026-12-04",
    "lane": "news"
+  },
+  {
+   "title": "Ciudad de Artes Indígenas de Nayarit, punto de encuentro cultural en Tepic",
+   "url": "https://www.mexicodesconocido.com.mx/ciudad-de-artes-indigenas-de-nayarit.html",
+   "dek": "En Tepic, la Ciudad de las Artes Indígenas reúne el talento creativo de los pueblos wixárika, náayeri, o’dam y meshikans entre talleres y salas de exhibición que merece una visita durante…",
+   "source": "México Desconocido",
+   "date": "2026-12-04",
+   "lane": "land"
+  },
+  {
+   "title": "Historias sobre la conservación del felino más grande de América: el jaguar",
+   "url": "https://es.mongabay.com/specials/2026/11/historias-sobre-la-conservacion-del-felino-mas-grande-de-america-el-jaguar/",
+   "dek": "A propósito del Día Internacional del Jaguar, que se celebra cada año el 29 de noviembre, resulta más que pertinente recordar la importancia de proteger al felino más grande de América y…",
+   "source": "Mongabay Latam",
+   "date": "2026-11-30",
+   "lane": "animals"
   }
  ],
  "found_ja": [
@@ -1823,11 +1843,11 @@
    "lane": "land"
   },
   {
-   "title": "世界で広がる盆栽（BONSAI）：生きた芸術を支える知識と技術",
-   "url": "https://www.nippon.com/ja/articles/-/57789",
-   "dek": "樹齢数百年にも及ぶ樹木を小さな鉢の中に凝縮し、自然の情景を映し出す。日本の伝統文化・盆栽が、海外でも「BONSAI」と呼ばれ、愛好家のすそ野を広げている。",
+   "title": "サケ : 朝ごはんからすしまで、和食の万能選手―「母川回帰」より養殖優勢に",
+   "url": "https://www.nippon.com/ja/articles/-/57872",
+   "dek": "川で生まれ、海で育ち、秋にふるさとの川へ戻ってくるサケ。サケの塩焼きは朝ごはんの定番で、おにぎりの具材としても人気。正月には新巻ザケ、回転ずしのサーモンなど食卓に欠かせない魚の素顔を知れば、いつもの一切れがもっとおいしくなる。",
    "source": "Nippon.com",
-   "date": "2026-12-02",
+   "date": "2026-12-06",
    "lane": "culture"
   },
   {
@@ -1863,23 +1883,15 @@
    "lane": "land"
   },
   {
-   "title": "2026年11月 日本の出来事",
-   "url": "https://www.nippon.com/ja/articles/-/56837",
-   "dek": "火災消失から7年、首里城正殿（那覇市）の復元が完成。横綱大の里は、昇進9場所目で初めて最高位での連覇。高市早苗首相は国際会議で訪中するも、習近平国家主席との首脳会議は実現せず、米国からは最大15％の新関税案を提示されるなど11月の日本の主な出来事を振り返る。",
+   "title": "世界で広がる盆栽（BONSAI）：生きた芸術を支える知識と技術",
+   "url": "https://www.nippon.com/ja/articles/-/57789",
+   "dek": "樹齢数百年にも及ぶ樹木を小さな鉢の中に凝縮し、自然の情景を映し出す。日本の伝統文化・盆栽が、海外でも「BONSAI」と呼ばれ、愛好家のすそ野を広げている。",
    "source": "Nippon.com",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "culture"
   }
  ],
  "found_lt": [
-  {
-   "title": "Balsas dykumoje",
-   "url": "https://www.bernardinai.lt/balsas-dykumoje/",
-   "dek": "Antrojo advento sekmadienio liturginių tekstų nuotaiką nusako pirmajame skaitinyje skambantis viltingas pranašo Izaijo raginimas: „Užlipk ant aukšto kalno, džiugiosios naujienos skelbėjau…",
-   "source": "Bernardinai",
-   "date": "2026-12-05",
-   "lane": "news"
-  },
   {
    "title": "JAV ragina skubiai atnaujinti šifravimą: KTU mokslininkai siūlo sprendimus Lietuvai",
    "url": "https://mokslolietuva.lt/2026/12/jav-ragina-skubiai-atnaujinti-sifravima-ktu-mokslininkai-siulo-sprendimus-lietuvai/",
@@ -1913,28 +1925,12 @@
    "lane": "culture"
   },
   {
-   "title": "Kretingos mokyklos eglė neatsigina komplimentų: kaip kilo mintis?",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/kretingos-mokyklos-egle-neatsigina-komplimentu-kaip-kilo-mintis-56-2821204?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Kretingos Simono Daukanto progimnazijos bendruomenė visą mėnesį savo rankomis kūrė avis iš antrinių žaliavų. Minkšti ir pūkuoti žaislai tapo mokyklos puošmena, jau sulaukusia daugybės…",
-   "source": "15min Kultūra",
-   "date": "2026-12-05",
-   "lane": "culture"
-  },
-  {
    "title": "Nacionaliniame M. K. Čiurlionio dailės muziejuje atidaryta paroda „Skausmo siuvėja“",
    "url": "https://www.lrt.lt/naujienos/kultura/12/3134463/nacionaliniame-m-k-ciurlionio-dailes-muziejuje-atidaryta-paroda-skausmo-siuveja",
    "dek": "Nacionaliniame Mikalojaus Konstantino Čiurlionio dailės muziejuje atidaryta Elžbietos Daugvilienės paroda „Skausmo siuvėja“. Savamokslės menininkės darbai iš skirpsto medžio žievės pilni…",
    "source": "LRT Kultūra",
    "date": "2026-12-05",
    "lane": "culture"
-  },
-  {
-   "title": "Koncertas Vatikane: tarp žiūrovų – Leonas XIV ir vargstantieji",
-   "url": "https://www.bernardinai.lt/koncertas-vatikane-tarp-ziurovu-leonas-xiv-ir-vargstantieji/",
-   "dek": "Didžiojoje audiencijų salėje vargstantiesiems skirta maždaug pusė vietų.",
-   "source": "Bernardinai",
-   "date": "2026-12-05",
-   "lane": "news"
   },
   {
    "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
@@ -1967,6 +1963,30 @@
    "source": "LRT Kultūra",
    "date": "2026-12-04",
    "lane": "culture"
+  },
+  {
+   "title": "Įvyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“",
+   "url": "https://gamtostyrimai.lt/ivyko-podoktoranturos-tyreju-konferencija-exploring-biodiversity-interactions-and-environmental-change/",
+   "dek": "2026 m. gruodžio 1 d. Gamtos tyrimų centre vyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“, kurios metu buvo pristatyti naujausi…",
+   "source": "Gamtos tyrimai",
+   "date": "2026-12-01",
+   "lane": "animals"
+  },
+  {
+   "title": "Svečiuose pas Kauno maltiečius. Kas lieka, kai viską išdalini?",
+   "url": "https://kaunaspilnas.lt/sveciuose-pas-kauno-maltiecius-kas-lieka-kai-viska-isdalini/",
+   "dek": "Maltiečiai Lietuvoje atšventė savo 35-tąjį gimtadienį, 33 iš jų labdaros organizacija veikia ir Kaune. Šia proga susitikome su Kauno grupės vadove Jurgita Dovalcoviene ir projektų vadove…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-02",
+   "lane": "culture"
+  },
+  {
+   "title": "Slaptos Kalėdos, kosminė misija ir senieji burtai: Lietuvos nacionalinis muziejus kviečia turiningai laukti švenčių",
+   "url": "https://lnm.lt/aktualijos/slaptos-kaledos-kosmine-misija-ir-senieji-burtai-lietuvos-nacionalinis-muziejus-kviecia-turiningai-laukti-svenciu/",
+   "dek": "Lietuvos nacionalinio muziejaus (LNM) padaliniai Vilniuje, Kudirkos Naumiestyje, Ožkabaliuose ir Palangoje pristato plačią šventinių renginių programą. Lankytojai galės ieškoti Geležinio…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-01",
+   "lane": "culture"
   }
  ],
  "found_india": [
@@ -1987,11 +2007,11 @@
    "lane": "news"
   },
   {
-   "title": "From joint pressure to mobility concerns, an orthopaedic surgeon explains how body weight can affect your knees",
-   "url": "https://www.hindustantimes.com/lifestyle/health/from-joint-pressure-to-mobility-concerns-an-orthopaedic-surgeon-explains-how-body-weight-can-affect-your-knees-101796470413063.html",
-   "dek": "Can carrying extra kilos affect your knees more than you realise? An orthopaedic expert explains the link between body weight, knee pain and joint health.",
+   "title": "How to feel full while eating less with filling foods that make a calorie deficit easier to stick to",
+   "url": "https://www.hindustantimes.com/lifestyle/health/how-to-feel-full-while-eating-less-with-filling-foods-that-make-a-calorie-deficit-easier-to-stick-to-weight-loss-diet-indian-101796551954687.html",
+   "dek": "If you’re trying to eat in a calorie deficit, some foods can help you stay full without feeling miserable, according to a dietitian — here is what to eat more.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-05",
+   "date": "2026-12-06",
    "lane": "running"
   },
   {
