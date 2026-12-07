@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T20:22:51",
+ "generated": "2026-12-07T13:42:05",
  "lead": null,
  "mine": [
   {
@@ -1200,7 +1200,27 @@
    "pillar": "About / The Story",
    "dek": "A son's letter to the father who took him as his own — a city boy who followed love to the high country, learned the old ways, and became a pillar. A tribute to every dad who carries a famil",
    "img": "/assets/img/journal/honoring-my-father-on-fathers-day/0.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/shizhe-e-carta-del-dia-del-padre/",
+     "title": "Shizhé'é: una carta del Día del Padre al hombre que me eligió",
+     "dek": "La carta de un hijo al padre que lo hizo suyo: un muchacho de ciudad que siguió al amor hasta la montaña alta, aprendió las costumbres antiguas y se volvió un pilar. Un homenaje a todo padre que carga en silencio a su familia a cuestas.",
+     "pillar": "Acerca de / La historia"
+    },
+    "ja": {
+     "href": "/ja/shizhe-e-erabareta-chichi-e-no-tegami/",
+     "title": "Shizhé'é――私を選んでくれた父への、父の日の手紙",
+     "dek": "自分を息子として迎えてくれた父への、ひとりの息子の手紙。街育ちの青年が、愛を追って高地へ行き、古いやり方を学び、一族の柱となった。家族を黙って背負うすべての父親への賛歌。",
+     "pillar": "私について／物語"
+    },
+    "lt": {
+     "href": "/lt/shizhe-e-tevo-dienos-laiskas/",
+     "title": "Shizhé'é: Tėvo dienos laiškas žmogui, kuris mane išsirinko",
+     "dek": "Sūnaus laiškas tėvui, priėmusiam jį kaip savo: miesto vaikinui, kuris sekė meile į aukštų kalnų šalį, išmoko senųjų papročių ir tapo atrama. Pagarba kiekvienam tėčiui, tyliai nešančiam šeimą ant pečių.",
+     "pillar": "Apie / Istorija"
+    }
+   }
   },
   {
    "slug": "honorable-trade-oldest-economies-planet-in-transition",
@@ -1599,11 +1619,11 @@
    "lane": "research"
   },
   {
-   "title": "10 Years Daily: A Running Streak Outlives Its Raison d’Etre",
-   "url": "https://www.irunfar.com/10-years-daily-a-running-streak-outlives-its-raison-detre",
-   "dek": "The post 10 Years Daily: A Running Streak Outlives Its Raison d’Etre appeared first on iRunFar. Just over 10 years ago, while in San Francisco covering (the newly revived) The North Face…",
+   "title": "This Week In Running: December 7, 2026",
+   "url": "https://www.irunfar.com/this-week-in-running-december-7-2026",
+   "dek": "The post This Week In Running: December 7, 2026 appeared first on iRunFar. This Week in Running’s trail and ultra recap for December 7, 2026. This Week In Running: December 7, 2026 by…",
    "source": "iRunFar",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "lane": "running"
   },
   {
@@ -1611,14 +1631,6 @@
    "url": "https://www.trailrunnermag.com/people/news/courtney-dauwalter-misses-otq-at-2026-cim-but-trail-runners-crush/",
    "dek": "Leading the charge, Allie Ostrander takes second in her debut and David Sinclair lands on the podium in a PR.",
    "source": "Trail Runner",
-   "date": "2026-12-06",
-   "lane": "running"
-  },
-  {
-   "title": "French trail runners ordered to pay thousands in damages and banned from Chile",
-   "url": "https://runningmagazine.ca/trail-running/french-trail-runners-ordered-to-pay-thousands-in-damages-and-banned-from-chile/",
-   "dek": "The 14 French runners who trespassed at a protected archaeological site in Chile's Atacama Desert must pay a collective C$69,400 before leaving the country The post French trail runners…",
-   "source": "Canadian Running",
    "date": "2026-12-06",
    "lane": "running"
   },
@@ -1655,11 +1667,11 @@
    "lane": "animals"
   },
   {
-   "title": "World Soil Day: Sustainability for the soil that sustains us",
-   "url": "https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/",
-   "dek": "Every Dec. 5 World Soil Day is celebrated to “raise awareness of the key role of soils for food production, ecosystem services and human well-being, and to promote the sustainable…",
+   "title": "First GPS-tracked baby condor",
+   "url": "https://news.mongabay.com/short-article/2026/12/first-gps-tracked-baby-condor/",
+   "dek": "An Andean condor chick researchers have named Uchuy has become the first wild condor in Peru to receive a satellite GPS transmitter while still in its nest. The tracking device will reveal…",
    "source": "Mongabay",
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "lane": "animals"
   },
   {
@@ -1717,17 +1729,17 @@
    "source": "Trail Runner",
    "date": "2026-12-03",
    "lane": "running"
+  },
+  {
+   "title": "Plants Toxic to Chickens: What’s Safe for the Holidays",
+   "url": "https://www.hobbyfarms.com/are-christmas-plants-toxic-to-chickens/",
+   "dek": "Traditional Holiday Plants Are Toxic to Humans & Pets, But for Chickens They're No Big Deal The post Plants Toxic to Chickens: What’s Safe for the Holidays appeared first on Hobby Farms.",
+   "source": "Hobby Farms",
+   "date": "2026-12-03",
+   "lane": "land"
   }
  ],
  "found_es": [
-  {
-   "title": "Iverco, Carretero y Etesa: viejos negocios, nuevos contratos",
-   "url": "https://www.agenciaocote.com/blog/2026/11/16/iverco-carretero-etesa-viejos-negocios-nuevos-contratos/",
-   "dek": "Rolando Rodríguez B.rrodriguez@prensa.com ¿Qué tienen en común la construcción y modernización de torres y líneas de electricidad con la venta de instrumentos musicales al Estado? A primera…",
-   "source": "Agencia Ocote",
-   "date": "2026-11-16",
-   "lane": "news"
-  },
   {
    "title": "Del almacén a pie de calle",
    "url": "https://ethic.es/del-almacen-a-pie-de-calle/",
@@ -1785,11 +1797,19 @@
    "lane": "culture"
   },
   {
-   "title": "5 poemas de Google Maps no responde, de María Rosal",
-   "url": "https://www.zendalibros.com/5-poemas-de-google-maps-no-responde-de-maria-rosal/",
-   "dek": "Frente a la desorientación del mundo contemporáneo, este poemario, merecedor del V Premio de Poesía Ciudad de Lucena Lara Cantizani, busca asideros entre la memoria y los afectos. Presente…",
+   "title": "Mathias Döpfner, el nuevo magnate de Fleet Street",
+   "url": "https://www.jotdown.es/2026/12/mathias-dopfner-el-nuevo-magnate-de-fleet-street/",
+   "dek": "En 2004, un grupo de empresarios de la prensa británica fue invitado a una jornada de pesca con mosca en el río Test, en el sur de Inglaterra. El banco de inversión encargado de organizar…",
+   "source": "Jot Down",
+   "date": "2026-12-07",
+   "lane": "culture"
+  },
+  {
+   "title": "Antonio García de Diego: “Sabina me ha enseñado mucho, es muy sabio como músico”",
+   "url": "https://www.zendalibros.com/antonio-garcia-de-diego-sabina-me-ha-ensenado-mucho-es-muy-sabio-como-musico/",
+   "dek": "Zenda entrevista a Antonio García de Diego (Los Cerralbos, 1949) pocos días después de que La Banda Sabinera colgara el sold out en La Riviera y en torno al primer aniversario, día arriba…",
    "source": "Zenda Libros",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "lane": "culture"
   },
   {
@@ -1851,14 +1871,6 @@
    "lane": "culture"
   },
   {
-   "title": "【インタビュー】ディーター・ラムスから何を継ぐのか。深澤直人が監修する展覧会が多摩美〈Sala Blu〉で開催中。",
-   "url": "https://casabrutus.com/categories/design/496966",
-   "dek": "2026年4月に新しく誕生した多摩美術大学上野毛キャンパス本部棟。その1階にある新ギャラリー〈Sala Blu〉の柿落としとして、ディーター・ラムスの展覧会が行われています。総合監修は多摩美術大学副学長でもある、プロダクトデザイナーの深澤直人。本展はラムス本人との対話を経て実現したと深澤は語ります。",
-   "source": "Casa Brutus",
-   "date": "2026-12-04",
-   "lane": "culture"
-  },
-  {
    "title": "その防災、子ども一人ひとりに合っている？ 特別支援学校のPTA会長が身の回りの「仕方がない」を問い直す理由",
    "url": "https://ideasforgood.jp/2026/12/04/disability-disaster-preparedness-inclusive-design/",
    "dek": "障害のある双子の父親であり、特別支援学校のPTA会長を務める深津康幸さん。自ら制作した防災ハンドブックをはじめ、PTAの仕組みの見直し、地域の交流拠点づくり、子どもの偏食から生まれた商品開発など、活動は多岐にわたります。共通するのは、「仕方がない」とされてきた暮らしの前提を問い直す姿勢。深津さんの実践から、誰もが自分らしく暮らせる選択肢を増やすためのヒントを探ります。 The…",
@@ -1889,15 +1901,31 @@
    "source": "Nippon.com",
    "date": "2026-12-02",
    "lane": "culture"
+  },
+  {
+   "title": "「福祉」の枠を超えて、人と人が出会う。トントゥフェスティバルがまく、つながりの種",
+   "url": "https://ideasforgood.jp/2026/12/02/tonttu-festival-inclusive-community/",
+   "dek": "障害の有無を超え、約1万人が集った「トントゥフェスティバル」。共に楽しみ、働く体験を通じて、人と人とのつながりを育むフェスです。出会いが未来の居場所や役割につながる可能性を探ります。 The post 「福祉」の枠を超えて、人と人が出会う。トントゥフェスティバルがまく、つながりの種 first appeared on IDEAS FOR GOOD.",
+   "source": "IDEAS FOR GOOD",
+   "date": "2026-12-01",
+   "lane": "news"
   }
  ],
  "found_lt": [
   {
-   "title": "Po senovės Egipto miestu aptiktas paslaptingas statinys",
-   "url": "https://mokslolietuva.lt/2026/12/po-senoves-egipto-miestu-aptiktas-paslaptingas-statinys/",
-   "dek": "Egipto šiaurės vakaruose, Nilo deltoje, archeologai, bandydami naują skenavimo įrangą, po senovės miesto griuvėsiais aptiko paslaptingą statinį. Palydovinės nuotraukos atskleidė …",
+   "title": "Nuo dangiškojo sodo iki karsto: bibliniai augalai, kurie veši ir Vilniaus universiteto Botanikos sode",
+   "url": "https://www.bernardinai.lt/nuo-dangiskojo-sodo-iki-karsto-bibliniai-augalai-kurie-vesi-ir-vilniaus-universiteto-botanikos-sode/",
+   "dek": "Augalai nuo seno lydėjo žmogų ne tik kasdienybėje, bet ir religijoje, mitologijoje, mene bei kultūroje. Biblijoje minima daugybė simbolinių augalų. Kai kurie jų auga ir Vilniaus…",
+   "source": "Bernardinai",
+   "date": "2026-12-07",
+   "lane": "news"
+  },
+  {
+   "title": "Dirbtinis intelektas gali tapti nauja mokslo pradžia, teigia Nobelio premijos medicinos srityje laureatai",
+   "url": "https://mokslolietuva.lt/2026/12/dirbtinis-intelektas-gali-tapti-nauja-mokslo-pradzia-teigia-nobelio-premijos-medicinos-srityje-laureatai/",
+   "dek": "Dirbtinis intelektas gali tapti nauja mokslo pradžia ir atverti kelią naujiems atradimams – su sąlyga, kad tyrėjai naudos jį kaip …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "lane": "research"
   },
   {
@@ -1909,67 +1937,27 @@
    "lane": "animals"
   },
   {
-   "title": "(Ne)laikas ir šviesa: nauja paroda „Drobėje“",
-   "url": "https://kaunaspilnas.lt/nelaikas-ir-sviesa-nauja-paroda-drobeje/",
-   "dek": "Lietuvos dailininkų sąjungos Kauno skyriaus galerijoje „Drobė“ (Drobės g. 62-308, Kaunas) gruodžio 9 d. 18 val. atidaroma tapytojo Tomo Stanaičio paroda „(Ne)laikas, (Ne)erdvė, (Ne)šviesa“…",
+   "title": "Trys Lietuvos nacionaliniai muziejai Japonijoje pristatys lietuvių liaudies meną",
+   "url": "https://kaunaspilnas.lt/trys-lietuvos-nacionaliniai-muziejai-japonijoje-pristatys-lietuviu-liaudies-mena/",
+   "dek": "2027 m. sausio 16 d. Tokijo metropoliteno Teien meno muziejuje, įsikūrusiame buvusiuose princo Asakos art deco rūmuose, duris atvers paroda „Laikas meilei ir maldoms: lietuvių rankų darbo…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "lane": "culture"
   },
   {
-   "title": "Atvirukas iš beržo tošies ir aguonpienis ant tremtinių Kūčių stalo – slaptų Kalėdų istorijos",
-   "url": "https://lnm.lt/aktualijos/atvirukas-is-berzo-tosies-ir-aguonpienis-ant-tremtiniu-kuciu-stalo-slaptu-kaledu-istorijos/",
-   "dek": "Per pirmąsias Kalėdas tremtyje ant bendro stalo atsirado aguonpienio. Tauragiškis, kurį vienuolikos metų su šeima ištrėmė į Irkutsko sritį, prisiminė, kad vaišes lietuvių šeimos susinešė…",
+   "title": "Trys Lietuvos nacionaliniai muziejai Japonijoje pristatys lietuvių liaudies meną",
+   "url": "https://lnm.lt/aktualijos/trys-lietuvos-nacionaliniai-muziejai-japonijoje-pristatys-lietuviu-liaudies-mena/",
+   "dek": "2027 m. sausio 16 d. Tokijo metropoliteno Teien meno muziejuje, įsikūrusiame buvusiuose princo Asakos art deco rūmuose, duris atvers paroda „Laikas meilei ir maldoms: lietuvių rankų darbo…",
    "source": "Nacionalinis muziejus",
-   "date": "2026-12-03",
+   "date": "2026-12-07",
    "lane": "culture"
   },
   {
-   "title": "Nobelio medicinos premijos laureatai: DI gali pastūmėti mokslą į naują pradžią",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/nobelio-medicinos-premijos-laureatai-di-gali-pastumeti-moksla-i-nauja-pradzia-57-2822388?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Dirbtinis intelektas (DI) gali pastūmėti mokslą į naują pradžią ir paskatinti atradimus, jei mokslininkai juo naudosis kaip įrankiu, o ne visiškai juo kliausis, sekmadienį pareiškė du šių…",
+   "title": "Pareigūnų pagauta skraidyklė naudoti nebetinkama",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/pareigunu-pagauta-skraidykle-naudoti-nebetinkama-59-2823040?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Šalčininkų rajone pasieniečiai, perėmę valdymą, nutupdė į Lietuvą su nelegalių rūkalų kroviniu įskridusį bepilotį orlaivį. Šiemet valstybės sieną su Baltarusija saugantys VSAT pareigūnai…",
    "source": "15min Kultūra",
-   "date": "2026-12-06",
-   "lane": "culture"
-  },
-  {
-   "title": "Kūčios ir verbos UNESCO paveldas: saugoma tradicija, o ne objektas",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3136066/kucios-ir-verbos-unesco-paveldas-saugoma-tradicija-o-ne-objektas",
-   "dek": "Vilniaus verbų rišimo ir Kūčių šventimo tradicijos šią savaitę įrašytos į UNESCO nematerialiojo kultūros paveldo sąrašą. Sprendimas priimtas 21-ojoje UNESCO sesijoje Kinijos mieste Siamene…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-06",
-   "lane": "culture"
-  },
-  {
-   "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
-   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-tyrimai-pristatyti-tarptautineje-emec-2026-konferencijoje/",
-   "dek": "Lapkričio 24–27 d. Klaipėdoje vyko tarptautinė konferencija „European Meeting on Environmental Chemistry“ (EMEC 2026), subūrusi daugiau kaip 500 mokslininkų iš 32 pasaulio valstybių…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-12-02",
-   "lane": "animals"
-  },
-  {
-   "title": "Kalėdinis Kaunas: šventinių pramogų ir atradimų kupinas gruodis",
-   "url": "https://kaunaspilnas.lt/kaledinis-kaunas-sventiniu-pramogu-ir-atradimu-kupinas-gruodis/",
-   "dek": "Įžiebęs pagrindinę miesto eglę, Kaunas kviečia mėgautis gražiausių metų švenčių laukimu. Rotušės ir Vienybės aikštėse įsikūrusiuose kalėdiniuose miesteliuose – pramogos visai šeimai…",
-   "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-04",
-   "lane": "culture"
-  },
-  {
-   "title": "Nuo kūčiuko iki perlų vėrinio: ką lietuviai dovanojo per Kalėdas prieš šimtmetį?",
-   "url": "https://lnm.lt/aktualijos/nuo-kuciuko-iki-perlu-verinio-ka-lietuviai-dovanojo-per-kaledas-pries-simtmeti/",
-   "dek": "Šiandien Kalėdas sunkiai įsivaizduojame be po eglute laukiančių dovanų, tačiau tokia šventinė tradicija Lietuvoje gyvuoja vos apie šimtmetį. Anuomet vaikai džiaugdavosi po Kūčių staltiese…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-12-02",
-   "lane": "culture"
-  },
-  {
-   "title": "Sigitas Tamkevičius. Sekmadienio Evangelija. „Taisykite Viešpačiui kelią!“",
-   "url": "https://www.15min.lt/naujiena/aktualu/komentarai/sigitas-tamkevicius-sekmadienio-evangelija-taisykite-viespaciui-kelia-500-2822274?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Jėzaus Kristaus, Dievo Sūnaus, Gerosios Naujienos pradžia, kaip pranašo Izaijo parašyta: Štai aš siunčiu pirma tavęs savo pasiuntinį, kuris nuties tau kelią. Tyruose šaukiančiojo balsas…",
-   "source": "15min Kultūra",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "lane": "culture"
   },
   {
@@ -1981,37 +1969,69 @@
    "lane": "culture"
   },
   {
-   "title": "Įvyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“",
-   "url": "https://gamtostyrimai.lt/ivyko-podoktoranturos-tyreju-konferencija-exploring-biodiversity-interactions-and-environmental-change/",
-   "dek": "2026 m. gruodžio 1 d. Gamtos tyrimų centre vyko podoktorantūros tyrėjų konferencija „Exploring Biodiversity, Interactions and Environmental Change“, kurios metu buvo pristatyti naujausi…",
+   "title": "Disponavimu vaikų pornografija kaltinamo kunigo R. Peciuno byloje apklausti specialistai iš policijos",
+   "url": "https://www.bernardinai.lt/disponavimu-vaiku-pornografija-kaltinamo-kunigo-r-peciuno-byloje-apklausti-specialistai-is-policijos/",
+   "dek": "Disponavimu vaikų pornografija kaltinamo ir laikinai nuo pareigų nušalinto kunigo Ryšardo Peciuno baudžiamojoje byloje pirmadienį teismas apklausė du informacinių technologijų specialistus…",
+   "source": "Bernardinai",
+   "date": "2026-12-07",
+   "lane": "news"
+  },
+  {
+   "title": "„Northway Biotech“ sėkmingai įvertinta JAV FDA – tieks vaisto veikliąją medžiagą Švedijos bendrovei JAV rinkai",
+   "url": "https://mokslolietuva.lt/2026/12/northway-biotech-sekmingai-ivertinta-jav-fda-tieks-vaisto-veikliaja-medziaga-svedijos-bendrovei-jav-rinkai/",
+   "dek": "JAV maisto ir vaistų administracija (FDA) patvirtino Švedijos bendrovės „Xbrane Biopharma“ sukurtą biologinį panašų vaistą „Lucamzi™“ (ranibizumabą-blrz), kurio referencinis vaistas …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-07",
+   "lane": "research"
+  },
+  {
+   "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
+   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-tyrimai-pristatyti-tarptautineje-emec-2026-konferencijoje/",
+   "dek": "Lapkričio 24–27 d. Klaipėdoje vyko tarptautinė konferencija „European Meeting on Environmental Chemistry“ (EMEC 2026), subūrusi daugiau kaip 500 mokslininkų iš 32 pasaulio valstybių…",
    "source": "Gamtos tyrimai",
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "lane": "animals"
+  },
+  {
+   "title": "Kauno radijo gamyklos istorija sugrįžta į Prisikėlimo baziliką",
+   "url": "https://kaunaspilnas.lt/kauno-radijo-gamyklos-istorija-sugrizta-i-prisikelimo-bazilika/",
+   "dek": "Kauno radijo gamyklos ir susivienijimo „Banga“ istorija sugrįžta į Prisikėlimo baziliką: po jos skliautais bus pristatoma knyga apie pramonės milžinę ir jos žmones. Gruodžio 19 d…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-07",
+   "lane": "culture"
+  },
+  {
+   "title": "Atvirukas iš beržo tošies ir aguonpienis ant tremtinių Kūčių stalo – slaptų Kalėdų istorijos",
+   "url": "https://lnm.lt/aktualijos/atvirukas-is-berzo-tosies-ir-aguonpienis-ant-tremtiniu-kuciu-stalo-slaptu-kaledu-istorijos/",
+   "dek": "Per pirmąsias Kalėdas tremtyje ant bendro stalo atsirado aguonpienio. Tauragiškis, kurį vienuolikos metų su šeima ištrėmė į Irkutsko sritį, prisiminė, kad vaišes lietuvių šeimos susinešė…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-03",
+   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "Chennai's Missing Tiger From Vandaloor: 4 Times India Safely Rescued Wild Animals That Escaped Zoos",
-   "url": "https://thebetterindia.com/wildlife/chennai-vandalur-zoo-tiger-escape-rescue-stories-12870008",
-   "dek": "It was an unusual Saturday afternoon at Chennai’s Vandaloor Zoo. As footfall gradually increased, authorities issued a safety alert to all visitors. A 12-year-old male tiger living at…",
+   "title": "This Gujarat Woman & Her Team Used 3000 Kg of Factory Waste to Turn a Crumbling Anganwadi Into a Happy Classroom",
+   "url": "https://thebetterindia.com/sustainability/gujarat-anganwadi-greenbanana-industrial-waste-sustainable-construction-12874029",
+   "dek": "“The earlier building was very old, the slide was broken, and there was seepage on the walls. Many times, we would hesitate to send our children there. We would worry about whether the…",
    "source": "The Better India",
-   "date": "2026-12-05",
+   "date": "2026-12-07",
    "lane": "news"
   },
   {
-   "title": "A farmer’s problem is not always a farming problem",
-   "url": "https://villagesquare.in/a-farmers-problem-is-not-always-a-farming-problem/",
-   "dek": "When I entered the rural development sector, I believed understanding farming meant understanding crops – soil health, seed selection, irrigation, fertilisers, pests, diseases and…",
+   "title": "Training young women to lead",
+   "url": "https://villagesquare.in/training-young-women-to-lead/",
+   "dek": "When I first spent time in the villages around Kangra in 2020, many homes had just one smartphone. If there was a son and a daughter, the boy got it for his online classes. The girl was…",
    "source": "Village Square",
-   "date": "2026-11-25",
+   "date": "2026-12-07",
    "lane": "news"
   },
   {
-   "title": "How to feel full while eating less with filling foods that make a calorie deficit easier to stick to",
-   "url": "https://www.hindustantimes.com/lifestyle/health/how-to-feel-full-while-eating-less-with-filling-foods-that-make-a-calorie-deficit-easier-to-stick-to-weight-loss-diet-indian-101796551954687.html",
-   "dek": "If you’re trying to eat in a calorie deficit, some foods can help you stay full without feeling miserable, according to a dietitian — here is what to eat more.",
+   "title": "Is your winter diet missing omega-3? Nutritionist explains why this essential fatty acid matters more during colder months",
+   "url": "https://www.hindustantimes.com/lifestyle/health/is-your-winter-diet-missing-omega-3-nutritionist-explains-why-this-essential-fatty-acid-matters-more-during-colder-months-101796377048418.html",
+   "dek": "Omega-3 fatty acids may support heart function, help regulate inflammation, and contribute to skin-barrier health during colder months.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-06",
+   "date": "2026-12-07",
    "lane": "running"
   },
   {
@@ -2031,35 +2051,35 @@
    "lane": "animals"
   },
   {
-   "title": "Aruna Sairam on opening up her playlist and stepping beyond the stage",
-   "url": "https://www.thehindu.com/entertainment/music/aruna-sairam-carnatic-music-serendipity-arts-festival/article71708273.ece",
-   "dek": "At 74, Aruna Sairam continues to explore new musical worlds as she curates Indian music at Serendipity Arts Festival in Goa",
+   "title": "Sharing circles launched in Bengaluru as part of Manotsava 2026",
+   "url": "https://www.thehindu.com/life-and-style/sharing-circles-launched-in-bengaluru-as-part-of-manotsava-2026/article71363261.ece",
+   "dek": "Some of the issues which are being discussed in these circles include adoption, managing family expectations, finding support systems, reflecting on midlife, negotiating difficult family…",
    "source": "The Hindu Society",
-   "date": "2026-12-03",
+   "date": "2026-12-06",
    "lane": "culture"
   },
   {
-   "title": "India Pledges $1.6 Billion To Nepal, But Key Disputes Remain Unresolved",
-   "url": "https://madrascourier.com/policy/india-pledges-1-6-billion-to-nepal-but-key-disputes-remain-unresolved/?utm_source=rss&utm_medium=rss&utm_campaign=india-pledges-1-6-billion-to-nepal-but-key-disputes-remain-unresolved",
-   "dek": "A landmark financial package boosts ties between India and Nepal, but air access, border disputes and long-pending agreements remain unresolved. The post India Pledges $1.6 Billion To…",
+   "title": "China And America Race To Return To The Moon",
+   "url": "https://madrascourier.com/opinion/china-and-america-race-to-return-to-the-moon/?utm_source=rss&utm_medium=rss&utm_campaign=china-and-america-race-to-return-to-the-moon",
+   "dek": "America and China have different routes to the lunar surface. The coming year will reveal which is more likely to succeed. The post China And America Race To Return To The Moon first…",
    "source": "Madras Courier",
-   "date": "2026-11-25",
+   "date": "2026-12-07",
    "lane": "culture"
   },
   {
-   "title": "2026 Rewind: The Wins, the Records & the Comebacks That Made This Year Special for Indian Sports",
-   "url": "https://thebetterindia.com/sports/indian-sports-achievements-2026-historic-moments-12862875",
-   "dek": "A wrestler fought back from six points down to become a world champion. India's women lifted an Asian Games hockey gold after 44 years. And the country's para-athletes returned home with a…",
+   "title": "This Jaipur Designer Worked With Charpai Weavers to Turn Food Wrappers Into Art at India Biennale",
+   "url": "https://thebetterindia.com/sustainability/charpai-sarai-india-biennale-food-wrappers-12873608",
+   "dek": "What happens to a packet of chips after you've finished eating? In most homes, it goes straight into the dustbin. But Jaipur-based designer Ayush Kasliwal and traditional artisans have…",
    "source": "The Better India",
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "lane": "news"
   },
   {
-   "title": "A Haryana film asks what villages lose as they modernise",
-   "url": "https://villagesquare.in/the-calf-doll-a-haryana-film-asks-what-villages-lose-as-they-modernise/",
-   "dek": "In 2023, while visiting his village of Dayalpur in Haryana, Ankur Hooda’s grandfather’s cow gave birth to a stillborn calf. The family turned to an old ritual, the calf doll, meant to help…",
+   "title": "A farmer’s problem is not always a farming problem",
+   "url": "https://villagesquare.in/a-farmers-problem-is-not-always-a-farming-problem/",
+   "dek": "When I entered the rural development sector, I believed understanding farming meant understanding crops – soil health, seed selection, irrigation, fertilisers, pests, diseases and…",
    "source": "Village Square",
-   "date": "2026-11-23",
+   "date": "2026-11-25",
    "lane": "news"
   }
  ],
@@ -2102,14 +2122,6 @@
    "dek": "(TibetanReview.net, Dec04’26) – The First Plenary Session of the 11th Tibet Autonomous Regional Committee of the Communist Party of China (CPC) was held on Dec 1 and “elected” Hu Changsheng…",
    "source": "Tibetan Review",
    "date": "2026-12-04",
-   "lane": "news"
-  },
-  {
-   "title": "Tibetan Hospitals and Healthcare Centres Organise HIV/AIDS Awareness Programmes on World AIDS Day",
-   "url": "https://tibet.net/tibetan-hospitals-and-healthcare-centres-organise-hiv-aids-awareness-programmes-on-world-aids-day/",
-   "dek": "Dharamshala: On the occasion of World AIDS Day, 1 December 2026, Tibetan hospitals and healthcare centres organised HIV/AIDS awareness programmes across 36 Tibetan settlements. The…",
-   "source": "Central Tibetan Administration",
-   "date": "2026-12-03",
    "lane": "news"
   },
   {
