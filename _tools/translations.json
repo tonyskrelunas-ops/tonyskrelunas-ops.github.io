@@ -658,5 +658,25 @@
    "dek": "Mano prosenelis visada man sakydavo rengtis su garbe, kad ir kas bebūtų.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "honoring-my-father-on-fathers-day": {
+  "es": {
+   "href": "/es/shizhe-e-carta-del-dia-del-padre/",
+   "title": "Shizhé'é: una carta del Día del Padre al hombre que me eligió",
+   "dek": "La carta de un hijo al padre que lo hizo suyo: un muchacho de ciudad que siguió al amor hasta la montaña alta, aprendió las costumbres antiguas y se volvió un pilar. Un homenaje a todo padre que carga en silencio a su familia a cuestas.",
+   "pillar": "Acerca de / La historia"
+  },
+  "ja": {
+   "href": "/ja/shizhe-e-erabareta-chichi-e-no-tegami/",
+   "title": "Shizhé'é――私を選んでくれた父への、父の日の手紙",
+   "dek": "自分を息子として迎えてくれた父への、ひとりの息子の手紙。街育ちの青年が、愛を追って高地へ行き、古いやり方を学び、一族の柱となった。家族を黙って背負うすべての父親への賛歌。",
+   "pillar": "私について／物語"
+  },
+  "lt": {
+   "href": "/lt/shizhe-e-tevo-dienos-laiskas/",
+   "title": "Shizhé'é: Tėvo dienos laiškas žmogui, kuris mane išsirinko",
+   "dek": "Sūnaus laiškas tėvui, priėmusiam jį kaip savo: miesto vaikinui, kuris sekė meile į aukštų kalnų šalį, išmoko senųjų papročių ir tapo atrama. Pagarba kiekvienam tėčiui, tyliai nešančiam šeimą ant pečių.",
+   "pillar": "Apie / Istorija"
+  }
  }
 }
