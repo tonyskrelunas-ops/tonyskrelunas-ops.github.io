@@ -678,5 +678,25 @@
    "dek": "Sūnaus laiškas tėvui, priėmusiam jį kaip savo: miesto vaikinui, kuris sekė meile į aukštų kalnų šalį, išmoko senųjų papročių ir tapo atrama. Pagarba kiekvienam tėčiui, tyliai nešančiam šeimą ant pečių.",
    "pillar": "Apie / Istorija"
   }
+ },
+ "one-in-a-trillion": {
+  "es": {
+   "href": "/es/una-entre-un-billon/",
+   "title": "Una entre un billón",
+   "dek": "Invitado a la Semana de la Abundancia en Rancho La Puerta para conocer a Tom Blue Wolf y a Pat Mitchell — y la hora bajo el papel picado que resultó de ello.",
+   "pillar": "Acerca de / Reflexiones"
+  },
+  "ja": {
+   "href": "/ja/itcho-bun-no-ichi/",
+   "title": "一兆分の一",
+   "dek": "Rancho La PuertaのAbundance Weekに招かれ、Tom Blue WolfとPat Mitchellに会った――そして、そこから生まれた、パペル・ピカードの下の一時間。",
+   "pillar": "私について / 省察"
+  },
+  "lt": {
+   "href": "/lt/vienas-is-trilijono/",
+   "title": "Vienas iš trilijono",
+   "dek": "Pakviestas į Gausos savaitę Rancho La Puerta susitikti su Tomu Blue Wolfu ir Pat Mitchell – ir valanda po papel picado, kuri iš to išaugo.",
+   "pillar": "Apie / Apmąstymai"
+  }
  }
 }
