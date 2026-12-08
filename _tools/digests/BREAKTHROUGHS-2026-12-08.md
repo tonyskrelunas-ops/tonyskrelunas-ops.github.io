@@ -18,13 +18,13 @@ Amazon y la Fundación Altius presentan el primer almacén de la Red de Almacene
 Lapkričio 24–27 d. Klaipėdoje vyko tarptautinė konferencija „European Meeting on Environmental Chemistry“ (EMEC 2026), subūrusi daugiau kaip 500 mokslininkų iš 32 pasauli  
 <https://gamtostyrimai.lt/gamtos-tyrimu-centro-tyrimai-pristatyti-tarptautineje-emec-2026-konferencijoje/>
 
-**5 simple yoga asanas that can complement your fitness routine and support healthy weight management** — Hindustan Times Health · INDIA  
-Make yoga part of your wellness routine with these 5 asanas for metabolic health and weight management.  
-<https://www.hindustantimes.com/lifestyle/health/5-simple-yoga-asanas-that-can-complement-your-fitness-routine-and-support-healthy-weight-management-101796641596859.html>
+**10 longevity trends that created buzz in 2026, from cellular therapies to AI health tracking** — Hindustan Times Health · INDIA  
+Longevity is about extending healthy, independent living—not simply looking younger.  
+<https://www.hindustantimes.com/lifestyle/health/10-longevity-trends-that-created-buzz-in-2026-from-cellular-therapies-to-ai-health-tracking-101796724183873.html>
 
-**Tibetan Association of Southern California Organises Successful Fundraising Event in Support of Central Tibetan Administration** — Central Tibetan Administration · TIBET  
-Southern California: The Tibetan Association of Southern California, one of the Tibetan community associations in North America, recently organised a successful fundraisi  
-<https://tibet.net/tibetan-association-of-southern-california-organises-successful-fundraising-event-in-support-of-central-tibetan-administration/>
+**Dalai Lama departs for winter sojourn at Tashi Lhunpo Monastery in South India** — Phayul · TIBET  
+Tenzin Nyidon DHARAMSHALA, Dec. 4: Tibetan Buddhist leader His Holiness the 14th Dalai Lama departed Dharamshala on Friday morning for a visit to South India, where he is  
+<https://phayul.com/2026/12/dalai-lama-departs-for-winter-sojourn-at-tashi-lhunpo-monastery-in-south-india/>
 
 **How to Take Care of Goats in Winter: Shelter, Feed and More** — Hobby Farms  
 Your herd needs a little TLC as temperatures drop. Here are tips on shelter, food, water and general health to keep your goats well through the winter. The post How to Ta  
@@ -38,17 +38,17 @@ La actividad reunió a 90 estudiantes y diez docentes pertenecientes a clubes de
 障害のある双子の父親であり、特別支援学校のPTA会長を務める深津康幸さん。自ら制作した防災ハンドブックをはじめ、PTAの仕組みの見直し、地域の交流拠点づくり、子どもの偏食から生まれた商品開発など、活動は多岐にわたります。共通するのは、「仕方がない」とされてきた暮らしの前提を問い直す姿勢。深津さんの実践から、誰もが自分らしく暮らせる選択肢を  
 <https://ideasforgood.jp/2026/12/04/disability-disaster-preparedness-inclusive-design/>
 
-**Kauno radijo gamyklos istorija sugrįžta į Prisikėlimo baziliką** — Kaunas pilnas kultūros · LT  
-Kauno radijo gamyklos ir susivienijimo „Banga“ istorija sugrįžta į Prisikėlimo baziliką: po jos skliautais bus pristatoma knyga apie pramonės milžinę ir jos žmones. Gruod  
-<https://kaunaspilnas.lt/kauno-radijo-gamyklos-istorija-sugrizta-i-prisikelimo-bazilika/>
+**Kauno arkivyskupijos muziejuje – unikali kalėdinė paroda** — Bernardinai · LT  
+Gruodžio 9 d., trečiadienį, 17 val. Kauno arkivyskupijos muziejuje (M. Valančiaus g. 6) atidaroma paroda „Autorinių šventinių sveikinimų tradicija. Ką pasakoja PF?“, kvie  
+<https://www.bernardinai.lt/kauno-arkivyskupijos-muziejuje-unikali-kaledine-paroda/>
 
-**Petukari or Xihu: River Kin of The Mising** — Roundglass Sustain · INDIA  
-To protect the Ganges river dolphin, we must understand and protect the deep cultural, emotional, and practical bonds that connect indigenous riverine communities to the   
-<https://roundglasssustain.com/wild-vault/ganges-river-dolphin-assam>
+**How Much Can You Trust the AQI on Your Phone? A Scientist Explains How Pollution Is Measured** — The Better India · INDIA  
+Step outside on a winter morning in Delhi, and the signs of air pollution are hard to miss. Buildings disappear behind a grey haze, the air feels heavy, and the AQI notif  
+<https://thebetterindia.com/innovation/air-quality-monitors-pm25-pm10-aqi-pollution-control-expert-opnion-12873431>
 
-**Dalai Lama departs for winter sojourn at Tashi Lhunpo Monastery in South India** — Phayul · TIBET  
-Tenzin Nyidon DHARAMSHALA, Dec. 4: Tibetan Buddhist leader His Holiness the 14th Dalai Lama departed Dharamshala on Friday morning for a visit to South India, where he is  
-<https://phayul.com/2026/12/dalai-lama-departs-for-winter-sojourn-at-tashi-lhunpo-monastery-in-south-india/>
+**UNICEF asked to stop toeing China’s ‘Xizang’ line, protect Tibetan child rights** — Tibetan Review · TIBET  
+(TibetanReview.net, Dec05’26) – Washington-based International Campaign for Tibet (ICT) has on Nov 30 urged the United Nations Children’s Fund (UNICEF) to stop referring   
+<https://www.tibetanreview.net/unicef-asked-to-stop-toeing-chinas-xizang-line-protect-tibetan-child-rights/>
 
 
 ---
