@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T13:23:02",
+ "generated": "2026-12-08T23:29:28",
  "lead": null,
  "mine": [
   {
@@ -1050,7 +1050,27 @@
    "pillar": "Reflections",
    "dek": "Invited to Abundance Week at Rancho La Puerta to meet Tom Blue Wolf and Pat Mitchell — and the hour under the papel picado that came of it.",
    "img": "/assets/img/journal/one-in-a-trillion/00.jpg",
-   "art": "/assets/art/baltic-juosta.svg"
+   "art": "/assets/art/baltic-juosta.svg",
+   "tr": {
+    "es": {
+     "href": "/es/una-entre-un-billon/",
+     "title": "Una entre un billón",
+     "dek": "Invitado a la Semana de la Abundancia en Rancho La Puerta para conocer a Tom Blue Wolf y a Pat Mitchell — y la hora bajo el papel picado que resultó de ello.",
+     "pillar": "Acerca de / Reflexiones"
+    },
+    "ja": {
+     "href": "/ja/itcho-bun-no-ichi/",
+     "title": "一兆分の一",
+     "dek": "Rancho La PuertaのAbundance Weekに招かれ、Tom Blue WolfとPat Mitchellに会った――そして、そこから生まれた、パペル・ピカードの下の一時間。",
+     "pillar": "私について / 省察"
+    },
+    "lt": {
+     "href": "/lt/vienas-is-trilijono/",
+     "title": "Vienas iš trilijono",
+     "dek": "Pakviestas į Gausos savaitę Rancho La Puerta susitikti su Tomu Blue Wolfu ir Pat Mitchell – ir valanda po papel picado, kuri iš to išaugo.",
+     "pillar": "Apie / Apmąstymai"
+    }
+   }
   },
   {
    "slug": "the-ancestral-code-for-living-to-100",
@@ -1615,11 +1635,11 @@
  ],
  "found": [
   {
-   "title": "Family Is Thankful Their Baby, Given Weeks to Live on Christmas Eve, Now Brain Cancer-Free",
-   "url": "https://www.goodnewsnetwork.org/girl-given-weeks-to-live-on-christmas-eve-makes-miracle-recovery-after-serendipitous-call-to-st-jude/",
-   "dek": "An infant girl with weeks to live from aggressive brain cancer has made a full recovery after her case arrived at the desk of a hospital which had just finished a rigorous study on her form…",
+   "title": "Nearly 200,000 Acorns Collected to Rebuild Appalachian Forests Devastated by Hurricane Helene",
+   "url": "https://www.goodnewsnetwork.org/nearly-200000-acorns-collected-to-rebuild-appalachian-forests-devastated-by-hurricane-helene/",
+   "dek": "A remarkable 193,664 acorns have been collected across the southern Appalachians to help restore native oak woodlands destroyed during 2024’s Hurricane Helene. The October collection drive…",
    "source": "Good News Network",
-   "date": "2026-11-26",
+   "date": "2026-12-08",
    "lane": "news"
   },
   {
@@ -1655,19 +1675,19 @@
    "lane": "running"
   },
   {
-   "title": "Newfoundland runner smashes Canadian U20 5,000m record",
-   "url": "https://runningmagazine.ca/sections/runs-races/newfoundland-runner-smashes-canadian-u20-5000m-record/",
-   "dek": "Sawyer LeBlanc took more than 19 seconds off a seven-year-old national indoor record in Boston on Saturday The post Newfoundland runner smashes Canadian U20 5,000m record appeared first on…",
+   "title": "Canadian runners podium at Arizona desert trail race",
+   "url": "https://runningmagazine.ca/trail-running/canadian-runners-podium-at-arizona-desert-trail-race/",
+   "dek": "B.C.'s Robyn Mildren and Alberta's Ailsa MacDonald finished first and second, respectively, at McDowell Mountain Frenzy in the Sonoran Desert The post Canadian runners podium at Arizona…",
    "source": "Canadian Running",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "lane": "running"
   },
   {
-   "title": "How to Take Care of Goats in Winter: Shelter, Feed and More",
-   "url": "https://www.hobbyfarms.com/goats-winter-preparation-health/",
-   "dek": "Your herd needs a little TLC as temperatures drop. Here are tips on shelter, food, water and general health to keep your goats well through the winter. The post How to Take Care of Goats in…",
+   "title": "Gifts for Foodies: Locavore-Friendly Holiday Ideas",
+   "url": "https://www.hobbyfarms.com/10-gifts-for-your-favorite-locavore/",
+   "dek": "Treat your foodie friends and family to gifts that support the local food in your area. The post Gifts for Foodies: Locavore-Friendly Holiday Ideas appeared first on Hobby Farms.",
    "source": "Hobby Farms",
-   "date": "2026-12-03",
+   "date": "2026-12-08",
    "lane": "land"
   },
   {
@@ -1687,27 +1707,27 @@
    "lane": "land"
   },
   {
-   "title": "Audubon Great Plains 2026 Annual Report",
-   "url": "https://www.audubon.org/great-plains/news/audubon-great-plains-2026-annual-report",
-   "dek": "Explore Audubon Great Plains’ 2026 Annual Report and see our reach across Nebraska, North Dakota, and South Dakota. From restoring and protecting vital habitats, connecting communities with…",
+   "title": "Feathers, Fledglings and 51,972 Nesting Pairs",
+   "url": "https://www.audubon.org/texas/news/feathers-fledglings-and-51972-nesting-pairs",
+   "dek": "Rush hour on the Texas coast. If you could have hovered over the Texas coast this spring and summer, you would have seen lots of squawking, stick-carrying, and some seriously impressive…",
    "source": "Audubon",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "lane": "animals"
   },
   {
-   "title": "On Indonesia’s Kabaena Island, women bear the cost of the global nickel boom",
-   "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/",
-   "dek": "KABAENA, Indonesia — The lagoons and deep water off the north shore of Kabaena Island have long provided a healthy living here in Baliara village. But expanding global demand for nickel has…",
+   "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
+   "url": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/",
+   "dek": "The global United Nations Water Conference is underway in Abu Dhabi through Dec. 10. While this year’s edition of this gathering won’t produce substantial frameworks, my guest on the…",
    "source": "Mongabay",
    "date": "2026-12-08",
    "lane": "animals"
   },
   {
-   "title": "The Dovecote Inn in Laxton, England",
-   "url": "https://www.atlasobscura.com/places/laxton-pinfold-and-the-dovecote-inn",
-   "dek": "The Dovecote Inn, in Laxton, Nottinghamshire, is the venue for the last legally constituted Manorial Court in England (the Court Leet). It oversees the extensive \"open field\" farming system…",
+   "title": "Domus Municipalis in Bragança, Portugal",
+   "url": "https://www.atlasobscura.com/places/domus-municipalis",
+   "dek": "What looks like a medieval meeting hall hiding behind dozens of tiny windows has a secret beneath its feet. Bragança’s Domus Municipalis is actually two buildings in one: a water cistern…",
    "source": "Atlas Obscura",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "lane": "culture"
   },
   {
@@ -1719,11 +1739,11 @@
    "lane": "culture"
   },
   {
-   "title": "Texans Work for Free on Farms That Aren’t Theirs to Send Others’ Kids to College",
-   "url": "https://www.goodnewsnetwork.org/texans-work-for-free-on-farms-that-arent-theirs-to-send-others-kids-to-college/",
-   "dek": "Texas residents are farming land that isn’t theirs for free in order to raise money to help send kids—who also aren’t theirs—off to college. As true to the spirit of Thanksgiving as…",
+   "title": "Local Farmers Volunteer to Harvest Firefighter’s Barley After He Was Injured Battling Crop Fires",
+   "url": "https://www.goodnewsnetwork.org/local-farmers-volunteer-to-harvest-firefighters-barley-after-he-was-injured-battling-crop-fires/",
+   "dek": "An incredible story of kindness and community comes now from Australia, where dozens of farmers have volunteered to pull in the barley belonging to a firefighter who was injured battling…",
    "source": "Good News Network",
-   "date": "2026-11-26",
+   "date": "2026-12-08",
    "lane": "news"
   },
   {
@@ -1801,9 +1821,9 @@
    "lane": "land"
   },
   {
-   "title": "Las energías renovables crecen a nivel mundial, pese al fracaso de las negociaciones climáticas de la COP31",
-   "url": "https://es.mongabay.com/short-article/2026/12/energias-renovables-crecen-mundial-pese-fracaso-negociaciones-climaticas-cop31/",
-   "dek": "El interés por las energías renovables está en auge, a pesar de que las recientes conversaciones climáticas de la ONU en la COP31 no consiguieron un acuerdo para reducir el uso de…",
+   "title": "Colombia: lo que las aves nos enseñan sobre la recuperación del bosque seco tropical después de un incendio",
+   "url": "https://es.mongabay.com/2026/12/colombia-aves-recuperacion-bosque-seco-tropical-incendio/",
+   "dek": "En el bosque seco tropical de Honda, Tolima, en el centro de Colombia, algunos caminos dejan escuchar el canto de las aves durante casi todo el recorrido, mientras que en otros el silencio…",
    "source": "Mongabay Latam",
    "date": "",
    "lane": "animals"
@@ -1825,9 +1845,9 @@
    "lane": "culture"
   },
   {
-   "title": "Zenda recomienda: La espera amorosa, de Marta Díaz González",
-   "url": "https://www.zendalibros.com/zenda-recomienda-la-espera-amorosa-de-marta-diaz-gonzalez/",
-   "dek": "La propia editorial apunta, a propósito del libro: “Espero, luego amo. Cuando nos enamoramos, nos condenamos a esperar: el regreso de la persona amada después de semanas de distancia, una…",
+   "title": "El mejor libro del año: desde el jergón (os maldigo), de Josele Santiago",
+   "url": "https://www.zendalibros.com/el-mejor-libro-del-ano-desde-el-jergon-os-maldigo-de-josele-santiago/",
+   "dek": "Hay listas sobre casi todo (¿por qué no hacer una con las mejores listas del año? Ahí lo dejo…), pero a los efectos de este artículo, me refiero a las listas culturales (mejores películas…",
    "source": "Zenda Libros",
    "date": "2026-12-08",
    "lane": "culture"
@@ -1883,19 +1903,19 @@
    "lane": "news"
   },
   {
-   "title": "JA全農と協友アグリが共同開発 新規水稲用除草剤「シュタルク®」剤を発売",
-   "url": "https://agri.mynavi.jp/2026_12_04_629976/",
-   "dek": "近年の水稲栽培では、後発ノビエや雑草イネ、クログワイ、オモダカに加え、特定外来生物のナガエツルノゲイトウなど、従来の防除体系だけでは対応が難しい雑草が増加しています。そうした現場課題の解決に向け、JA全農と協友アグリは12月2日、新規有効成分「シュタルク®（一般名：シクロピラニル）」を含んだ水稲用除草剤の販売開始発表会を都内で開催しました。両者が共同開発を進めてきた新成分で、長…",
+   "title": "【取り木 応用編】苗木屋直伝！ 取り木に向いている果樹と実用的な増やし方を写真で解説",
+   "url": "https://agri.mynavi.jp/2026_12_09_628709/",
+   "dek": "果樹を増やす方法には、実生、挿し木、接ぎ木、取り木などがある。その中でも取り木は台木を準備する必要がなく、母樹の枝から直接新しい苗木を作れる便利な繁殖方法である。筆者は沖縄でさまざまな熱帯果樹を栽培し、これまでグァバ、アテモヤ、リュウガン、レイシ、レンブなど、多くの果樹の取り木に挑戦してきた。その経験からわかったのは、「取り木ができる果樹」と「取り木で増やすことが実用的な果樹」…",
    "source": "マイナビ農業",
-   "date": "2026-12-04",
+   "date": "2026-12-08",
    "lane": "land"
   },
   {
-   "title": "東大寺法華堂 金剛力士像：六田知弘の古仏巡礼",
-   "url": "https://www.nippon.com/ja/articles/-/57940",
-   "dek": "甲冑（かっちゅう）で武装する金剛力士像。本尊を守護するため仏敵を威嚇する表情のコントラストにも注目してほしい。",
+   "title": "【進化するアンテナショップ】日本酒ソムリエAIから絶品おにぎりまで、コメを味わう3店：新潟県/富山県/山形県飯豊町",
+   "url": "https://www.nippon.com/ja/articles/-/58054",
+   "dek": "東京のアンテナショップは各地の特色を競い合う地方自治体のパビリオンとして進化を続けている。日本の食の原点であるコメと、そのコメから生まれる日本酒を存分に楽しめる体験型の店も登場。「銀座・新潟情報館 THE NIIGATA」はその筆頭だ。富山県と山形県飯豊町を加えた3店を紹介する。",
    "source": "Nippon.com",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "culture"
   },
   {
@@ -1915,27 +1935,27 @@
    "lane": "news"
   },
   {
-   "title": "青色申告特別控除が最大75万円に！ ソリマチ「農業簿記14」発売 AI機能や電子申告機能を強化",
-   "url": "https://agri.mynavi.jp/2026_12_03_629285/",
-   "dek": "農業者向けの会計ソフトを提供するソリマチ株式会社（以下、ソリマチ）は、2026年11月27日、最新バージョン「農業簿記14」を発売しました。2027年分の確定申告から適用予定の青色申告特別控除や、今後予定されている税制・制度改正にも対応しています。e-Taxによる電子申告やAIによる帳簿作成支援機能を強化し、農業者の記帳・申告業務をサポートします。",
+   "title": "JA全農と協友アグリが共同開発 新規水稲用除草剤「シュタルク®」剤を発売",
+   "url": "https://agri.mynavi.jp/2026_12_04_629976/",
+   "dek": "近年の水稲栽培では、後発ノビエや雑草イネ、クログワイ、オモダカに加え、特定外来生物のナガエツルノゲイトウなど、従来の防除体系だけでは対応が難しい雑草が増加しています。そうした現場課題の解決に向け、JA全農と協友アグリは12月2日、新規有効成分「シュタルク®（一般名：シクロピラニル）」を含んだ水稲用除草剤の販売開始発表会を都内で開催しました。両者が共同開発を進めてきた新成分で、長…",
    "source": "マイナビ農業",
-   "date": "2026-12-03",
+   "date": "2026-12-04",
    "lane": "land"
   },
   {
-   "title": "サケ : 朝ごはんからすしまで、和食の万能選手―「母川回帰」より養殖優勢に",
-   "url": "https://www.nippon.com/ja/articles/-/57872",
-   "dek": "川で生まれ、海で育ち、秋にふるさとの川へ戻ってくるサケ。サケの塩焼きは朝ごはんの定番で、おにぎりの具材としても人気。正月には新巻ザケ、回転ずしのサーモンなど食卓に欠かせない魚の素顔を知れば、いつもの一切れがもっとおいしくなる。",
+   "title": "東大寺法華堂 金剛力士像：六田知弘の古仏巡礼",
+   "url": "https://www.nippon.com/ja/articles/-/57940",
+   "dek": "甲冑（かっちゅう）で武装する金剛力士像。本尊を守護するため仏敵を威嚇する表情のコントラストにも注目してほしい。",
    "source": "Nippon.com",
-   "date": "2026-12-06",
+   "date": "2026-12-08",
    "lane": "culture"
   }
  ],
  "found_lt": [
   {
-   "title": "Kauno arkivyskupijos muziejuje – unikali kalėdinė paroda",
-   "url": "https://www.bernardinai.lt/kauno-arkivyskupijos-muziejuje-unikali-kaledine-paroda/",
-   "dek": "Gruodžio 9 d., trečiadienį, 17 val. Kauno arkivyskupijos muziejuje (M. Valančiaus g. 6) atidaroma paroda „Autorinių šventinių sveikinimų tradicija. Ką pasakoja PF?“, kviečianti žiūrovą į…",
+   "title": "Šv. Jonas Didakas – Gvadelupės Dievo Motinos regėtojas",
+   "url": "https://www.bernardinai.lt/sv-jonas-didakas-gvadelupes-dievo-motinos-regetojas-2/",
+   "dek": "Gruodžio 9 d. Bažnyčia mini šventąjį Joną Didaką, Gvadelupės Dievo Motinos regėtojas. Jonui Didakui Dievo Motina pirmą kartą istorijoje apsireiškė kaip Gvadelupės Dievo Motina. Netoli…",
    "source": "Bernardinai",
    "date": "2026-12-08",
    "lane": "news"
@@ -1973,20 +1993,20 @@
    "lane": "culture"
   },
   {
-   "title": "Kaip šeimos istorija virsta žinia apie visą Europą? Kremliaus propagandos receptas",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/kaip-seimos-istorija-virsta-zinia-apie-visa-europa-kremliaus-propagandos-receptas-57-2820706?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Socialiniuose tinkluose plinta bauginančios istorijos apie tai, kad Europos Sąjungos (ES) šalių socialinės tarnybos esą paima vaikus iš rusakalbių šeimų. Teigiama, kad ypač dažnai taip…",
-   "source": "15min Kultūra",
-   "date": "2026-12-08",
+   "title": "Romoje po restauracijos lankytojams atidaryta gladiatorių mokykla",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3138460/romoje-po-restauracijos-lankytojams-atidaryta-gladiatoriu-mokykla",
+   "dek": "Romoje šalia Koliziejaus esanti gladiatorių mokykla vėl atverta lankytojams po kelerius metus trukusių restauravimo darbų, kainavusių 3,5 mln. eurų. Darbai finansuoti Europos Sąjungos (ES)…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-09",
    "lane": "culture"
   },
   {
-   "title": "Emalio meno bienalė: jautrios temos ir meno dialogas trijuose Baltijos miestuose",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3138284/emalio-meno-bienale-jautrios-temos-ir-meno-dialogas-trijuose-baltijos-miestuose",
-   "dek": "Gruodžio 10 d. 18 val. galerijoje „Meno niša“ atidaroma XI tarptautinės emalio meno bienalės „Vilnius 2026“ baigiamoji paroda. Joje 31 menininkas iš septynių šalių pristatys kūrinius…",
-   "source": "LRT Kultūra",
+   "title": "Atrastas Dionizo Putnos pasaulis: nauja Vaidoto Žuko knyga, paroda Alantoje ir pristatymai penkiuose miestuose",
+   "url": "https://www.bernardinai.lt/atrastas-dionizo-putnos-pasaulis-nauja-vaidoto-zuko-knyga-paroda-alantoje-ir-pristatymai-penkiuose-miestuose/",
+   "dek": "Gruodį spaustuvė „Kopa“ išspausdino naują dailininko Vaidoto Žuko knygą „Alantos fotografas Dionizas Putna (1892–1964)“. 452 puslapių leidinyje sudėta 450 kokybiškų fotokadrų, kuriuos…",
+   "source": "Bernardinai",
    "date": "2026-12-08",
-   "lane": "culture"
+   "lane": "news"
   },
   {
    "title": "VDU absolventė, startuolių ekosistemos koordinatorė S. Vozbutaitė: būti kvailiausiu kambaryje nėra blogai",
@@ -2021,10 +2041,10 @@
    "lane": "culture"
   },
   {
-   "title": "Kur dingo Tadas Burgaila?",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/kur-dingo-tadas-burgaila-56-2823752?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Pirmadienį, po verslo grupės „Kilo“ vadovų Tado Burgailos ir Žygimanto Surinto spaudos konferencijos, abu jie turėjo dalyvauti ir Edmundo Jakilaičio vedamoje laidoje „LRT Forumas“. Vis…",
-   "source": "15min Kultūra",
+   "title": "Florencijoje po daugiau nei 200 metų vėl sujungta legendinė Medičių meno kolekcija",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3138455/florencijoje-po-daugiau-nei-200-metu-vel-sujungta-legendine-mediciu-meno-kolekcija",
+   "dek": "Florencijoje – paroda, skirta žymiausiai Medičių (Medici) dinastijos asmenybei. Joje eksponuojama daugiau nei 100 kūrinių iš viso pasaulio muziejų. Renesanso laikotarpiu Lorenzo de' Medici…",
+   "source": "LRT Kultūra",
    "date": "2026-12-08",
    "lane": "culture"
   }
@@ -2047,9 +2067,9 @@
    "lane": "news"
   },
   {
-   "title": "10 longevity trends that created buzz in 2026, from cellular therapies to AI health tracking",
-   "url": "https://www.hindustantimes.com/lifestyle/health/10-longevity-trends-that-created-buzz-in-2026-from-cellular-therapies-to-ai-health-tracking-101796724183873.html",
-   "dek": "Longevity is about extending healthy, independent living—not simply looking younger.",
+   "title": "Berberine: The little-known plant compound getting attention for metabolic health",
+   "url": "https://www.hindustantimes.com/lifestyle/health/berberine-the-little-known-plant-compound-getting-attention-for-metabolic-health-101796740189050.html",
+   "dek": "How berberine can support metabolic health by improving blood sugar management, cholesterol levels, and gut health, but consult a doctor first.",
    "source": "Hindustan Times Health",
    "date": "2026-12-08",
    "lane": "running"
