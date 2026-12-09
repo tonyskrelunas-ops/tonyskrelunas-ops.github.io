@@ -698,5 +698,25 @@
    "dek": "Pakviestas į Gausos savaitę Rancho La Puerta susitikti su Tomu Blue Wolfu ir Pat Mitchell – ir valanda po papel picado, kuri iš to išaugo.",
    "pillar": "Apie / Apmąstymai"
   }
+ },
+ "the-patterns-i-learned-without-trying": {
+  "es": {
+   "href": "/es/los-patrones-que-aprendi-sin-intentarlo/",
+   "title": "Los patrones que aprendí sin intentarlo",
+   "dek": "Para recordar estas historias hay que estar en cierta calma.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/tsutomezu-ni-mi-ni-tsuketa-moyou/",
+   "title": "努めずに身につけた模様",
+   "dek": "これらの物語を覚えておくには、ある種の落ち着きの中にいなければならない。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/rastai-kuriuos-ismokau-nesistengdamas/",
+   "title": "Raštai, kuriuos išmokau nesistengdamas",
+   "dek": "Kad prisimintum šias istorijas, turi būti tam tikroje ramybėje.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
