@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T23:29:28",
+ "generated": "2026-12-09T13:41:51",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "To remember these stories, you have to be in a certain calmness.",
    "img": "/assets/img/journal-1208/the-patterns-i-learned-without-trying-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/los-patrones-que-aprendi-sin-intentarlo/",
+     "title": "Los patrones que aprendí sin intentarlo",
+     "dek": "Para recordar estas historias hay que estar en cierta calma.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/tsutomezu-ni-mi-ni-tsuketa-moyou/",
+     "title": "努めずに身につけた模様",
+     "dek": "これらの物語を覚えておくには、ある種の落ち着きの中にいなければならない。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/rastai-kuriuos-ismokau-nesistengdamas/",
+     "title": "Raštai, kuriuos išmokau nesistengdamas",
+     "dek": "Kad prisimintum šias istorijas, turi būti tam tikroje ramybėje.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "thinking-past-my-grandchildren",
@@ -1659,11 +1679,11 @@
    "lane": "research"
   },
   {
-   "title": "This Week In Running: December 7, 2026",
-   "url": "https://www.irunfar.com/this-week-in-running-december-7-2026",
-   "dek": "The post This Week In Running: December 7, 2026 appeared first on iRunFar. This Week in Running’s trail and ultra recap for December 7, 2026. This Week In Running: December 7, 2026 by…",
+   "title": "10 Years Daily: A Running Streak Outlives Its Raison d’Etre",
+   "url": "https://www.irunfar.com/bryon-powell-10-year-run-streak-2026",
+   "dek": "The post 10 Years Daily: A Running Streak Outlives Its Raison d’Etre appeared first on iRunFar. Bryon Powell speaks to continuing his daily running streak after its 10-year mark. 10 Years…",
    "source": "iRunFar",
-   "date": "2026-12-07",
+   "date": "2026-12-09",
    "lane": "running"
   },
   {
@@ -1699,11 +1719,11 @@
    "lane": "land"
   },
   {
-   "title": "Op-ed: Like Libraries, Urban Farms and Gardens Are Civic Infrastructure",
-   "url": "https://civileats.com/2026/12/02/op-ed-like-libraries-urban-farms-and-gardens-are-civic-infrastructure/",
-   "dek": "By Kate Lee • December 2, 2026Urban agriculture is popular with elected officials but is rarely built to last. Cities and counties can change that.Read the full article →",
+   "title": "The Organizers Who Helped Detroit Became a Leader in Urban Agriculture",
+   "url": "https://civileats.com/2026/12/09/the-organizers-who-helped-detroit-became-a-leader-in-urban-agriculture/",
+   "dek": "By Ethan Bakuli • December 9, 2026Two decades of work by the Detroit Black Community Food Sovereignty Network has created a resilient community of farmers.Read the full article →",
    "source": "Civil Eats",
-   "date": "2026-12-02",
+   "date": "2026-12-09",
    "lane": "land"
   },
   {
@@ -1715,11 +1735,11 @@
    "lane": "animals"
   },
   {
-   "title": "At UN talks, Indigenous water management offers to bridge gaps in environmental policy",
-   "url": "https://news.mongabay.com/podcast/2026/12/at-un-talks-indigenous-water-management-offers-to-bridge-gaps-in-environmental-policy/",
-   "dek": "The global United Nations Water Conference is underway in Abu Dhabi through Dec. 10. While this year’s edition of this gathering won’t produce substantial frameworks, my guest on the…",
+   "title": "New global analysis maps lands used by uncontacted peoples with the most forest loss",
+   "url": "https://news.mongabay.com/custom-story/2026/12/new-global-analysis-maps-lands-used-by-uncontacted-peoples-with-the-most-forest-loss/",
+   "dek": "In 2025, Mongabay embarked on a project to uncover forest loss across lands used by uncontacted peoples around the world. With the help of national Indigenous organizations and experts, we…",
    "source": "Mongabay",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "animals"
   },
   {
@@ -1763,11 +1783,11 @@
    "lane": "research"
   },
   {
-   "title": "Fall Teachings: An Essay by Ben Dhiman",
-   "url": "https://www.irunfar.com/fall-teachings-an-essay-by-ben-dhiman",
-   "dek": "The post Fall Teachings: An Essay by Ben Dhiman appeared first on iRunFar. Ben Dhiman, iRunFar's newest editorialist, writes about riding the waves of running and life. Fall Teachings: An…",
+   "title": "2026 Sports Medicine Holiday Gift Guide",
+   "url": "https://www.irunfar.com/2026-sports-medicine-holiday-gift-guide",
+   "dek": "The post 2026 Sports Medicine Holiday Gift Guide appeared first on iRunFar. Physiotherapist Joe Uhan offers gift ideas to keep the runner in your life running strong and injury-free. 2026…",
    "source": "iRunFar",
-   "date": "2026-12-04",
+   "date": "2026-12-09",
    "lane": "running"
   },
   {
@@ -1953,35 +1973,75 @@
  ],
  "found_lt": [
   {
-   "title": "Šv. Jonas Didakas – Gvadelupės Dievo Motinos regėtojas",
-   "url": "https://www.bernardinai.lt/sv-jonas-didakas-gvadelupes-dievo-motinos-regetojas-2/",
-   "dek": "Gruodžio 9 d. Bažnyčia mini šventąjį Joną Didaką, Gvadelupės Dievo Motinos regėtojas. Jonui Didakui Dievo Motina pirmą kartą istorijoje apsireiškė kaip Gvadelupės Dievo Motina. Netoli…",
+   "title": "„Infantilumo šventė“ ar pabėgimas nuo tikrovės? Kaip GTA 6 fenomenas veikia visuomenę",
+   "url": "https://www.bernardinai.lt/infantilumo-svente-ar-pabegimas-nuo-tikroves-kaip-gta-6-fenomenas-veikia-visuomene/",
+   "dek": "Laukus 13 metų, prekyboje pasirodęs kompiuterinis žaidimas „Grand Theft Auto VI“ (GTA 6) sukėlė tikrą ažiotažą visame pasaulyje. Lietuvos prekybininkai skaičiuoja išaugusius konsolių…",
    "source": "Bernardinai",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "news"
   },
   {
-   "title": "Įrankis padės aptikti dirbtinio intelekto „haliucinuojamas“ teisines citatas",
-   "url": "https://mokslolietuva.lt/2026/12/irankis-pades-aptikti-dirbtinio-intelekto-haliucinuojamas-teisines-nuorodas/",
-   "dek": "Kadangi vis daugiau teisinių dokumentų rengiama naudojant didelius kalbinius modelius (angl. *large language models* – LLM), suklastotos citatos tampa problema …",
+   "title": "VDU ir mokyklų bendradarbiavimas: galimybė ne tik plėsti žinių akiratį, bet ir augti kaip asmenybei",
+   "url": "https://mokslolietuva.lt/2026/12/vdu-ir-mokyklu-bendradarbiavimas-galimybe-ne-tik-plesti-ziniu-akirati-bet-ir-augti-kaip-asmenybei/",
+   "dek": "Vytauto Didžiojo universitetas (VDU) ne tik ugdo specialistus, bet taip pat nepamiršta ir tų, kurie vis dar ieško savęs, vis …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "research"
   },
   {
-   "title": "Projektas apie inovatyvius sprendimus šaltalankinės musės kontrolei ekologiniuose ūkiuose",
-   "url": "https://gamtostyrimai.lt/projektas-apie-inovatyvius-sprendimus-saltalankines-muses-kontrolei-ekologiniuose-ukiuose/",
-   "dek": "Valstybinis mokslinių tyrimų institutas Gamtos tyrimų centras drauge su partneriais – Lietuvos Respublikos žemės ūkio rūmais ir ūkininkais, šią vasarą pradėjo tyrimus, kuriais siekiama…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-12-04",
-   "lane": "animals"
+   "title": "Tarpukario „dangoraižyje“ atkurtas istorinis interjeras: liudija valstybės ambicijas",
+   "url": "https://kaunaspilnas.lt/tarpukario-dangoraizyje-atkurtas-istorinis-interjeras-liudija-valstybes-ambicijas/",
+   "dek": "Kauno miesto savivaldybės administracijos pastatui, vienam iš paskutiniųjų ir ryškiausių vėlyvojo tarpukario modernizmo objektų, grąžintas okupacijos laikotarpiu prarastas istorinio pastato…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-09",
+   "lane": "culture"
   },
   {
-   "title": "292 grafo Tiškevičiaus atvirlaiškiai – vienas reikšmingiausių XXI a. Lietuvos fotografijos istorijos atradimų",
-   "url": "https://kaunaspilnas.lt/292-grafo-tiskeviciaus-atvirlaiskiai-vienas-reiksmingiausiu-xxi-a-lietuvos-fotografijos-istorijos-atradimu/",
-   "dek": "Daugiau nei šimtmečio senumo fotografijos, ranka rašyti laiškai, kelionių įspūdžiai ir ilgą laiką viešumoje nutylėta tėvystės istorija. Gruodžio 11 d. 18.30 val. Kauno rajono muziejuje…",
+   "title": "Kaip vaikams pasakoti apie Lietuvos išradėjus – LNM išleido knygą „Ateities kūrėjai“",
+   "url": "https://lnm.lt/aktualijos/kaip-vaikams-pasakoti-apie-lietuvos-isradejus-lnm-isleido-knyga-ateities-kurejai/",
+   "dek": "„Labai norėčiau, kad vaikai žinotų ne tik Steve’ą Jobsą, bet ir Laimutį Telksnį“, – paklausta, kodėl jai buvo svarbu sukurti knygą vaikams, pasakojančią apie Lietuvos aukštųjų technologijų…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-09",
+   "lane": "culture"
+  },
+  {
+   "title": "Dar vienas atgimimas Vytauto parke: atvertos istorinio kurhauzo durys",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/dar-vienas-atgimimas-vytauto-parke-atvertos-istorinio-kurhauzo-durys-56-2824918?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Kauno Miko Petrausko scenos menų mokyklą papildė dar vienas padalinys. Perkūno alėjoje po rekonstrukcijos iškilmingai atidarytas antrąjį šimtmetį skaičiuojantis istorinis kurhauzas. Kiek…",
+   "source": "15min Kultūra",
+   "date": "2026-12-09",
+   "lane": "culture"
+  },
+  {
+   "title": "„Vilnius Mama Jazz“ pristato „Snarky Puppy“ klavišų chameleoną Billą Laurence`ą",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3139173/vilnius-mama-jazz-pristato-snarky-puppy-klavisu-chameleona-billa-laurence-a",
+   "dek": "Gruodžio 13 d. Lietuvos nacionaliniame dramos teatre tarptautinio džiazo festivalio „Vilnius Mama Jazz“ kvietimu koncertuos garsus britų klavišininkas, kompozitorius, aranžuotojas ir…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-09",
+   "lane": "culture"
+  },
+  {
+   "title": "Lietuvos delegatai Romoje dalyvauja konferencijoje dėl piktnaudžiavimo prevencijos pašvęstajame gyvenime",
+   "url": "https://www.bernardinai.lt/lietuvos-delegatai-romoje-dalyvauja-konferencijoje-del-piktnaudziavimo-prevencijos-pasvestajame-gyvenime/",
+   "dek": "2026 m. gruodžio 9 d. Romoje prasidėjo tris dienas truksiantis Popiežiškosios nepilnamečių apsaugos komisijos organizuojamas II metinis tarptautinis susitikimas dėl piktnaudžiavimo…",
+   "source": "Bernardinai",
+   "date": "2026-12-09",
+   "lane": "news"
+  },
+  {
+   "title": "Darbo sąnaudos Lietuvoje per dešimtmetį išaugo 2,5 karto: prekybininkai ieško būdų didinti efektyvumą",
+   "url": "https://mokslolietuva.lt/2026/12/darbo-sanaudos-lietuvoje-per-desimtmeti-isaugo-25-karto-prekybininkai-iesko-budu-didinti-efektyvuma/",
+   "dek": "Naujausia apklausa rodo, kad augant darbo sąnaudoms ir darbuotojų trūkumui, prekybininkai automatizaciją mato kaip vieną perspektyviausių būdų didinti parduotuvių efektyvumą. …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-09",
+   "lane": "research"
+  },
+  {
+   "title": "Seniausia Kauno bažnyčia Šv. Kalėdas pasitinka atsinaujinusi",
+   "url": "https://kaunaspilnas.lt/seniausia-kauno-baznycia-sv-kaledas-pasitinka-atsinaujinusi/",
+   "dek": "Švč. Mergelės Marijos Ėmimo į dangų (Vytauto Didžiojo) bažnyčia – artėjančių Šv. Kalėdų laukia šviesesnė ir jaukesnė. Per Kauno Paveldotvarkos programą atliktas šventovės vidaus remontas…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "culture"
   },
   {
@@ -1993,69 +2053,29 @@
    "lane": "culture"
   },
   {
-   "title": "Romoje po restauracijos lankytojams atidaryta gladiatorių mokykla",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3138460/romoje-po-restauracijos-lankytojams-atidaryta-gladiatoriu-mokykla",
-   "dek": "Romoje šalia Koliziejaus esanti gladiatorių mokykla vėl atverta lankytojams po kelerius metus trukusių restauravimo darbų, kainavusių 3,5 mln. eurų. Darbai finansuoti Europos Sąjungos (ES)…",
+   "title": "„Angelų takais“ kūrėjai pristato finalinę trilogijos dalį – „Saulė eina“",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3139109/angelu-takais-kurejai-pristato-finaline-trilogijos-dali-saule-eina",
+   "dek": "Prieš aštuonerius metus virtualios realybės (VR) patirtis „Angelų takais“ pirmą kartą leido žiūrovams įžengti į Mikalojaus Konstantino Čiurlionio paveikslus. Dabar režisieriai Kristina…",
    "source": "LRT Kultūra",
    "date": "2026-12-09",
    "lane": "culture"
   },
   {
-   "title": "Atrastas Dionizo Putnos pasaulis: nauja Vaidoto Žuko knyga, paroda Alantoje ir pristatymai penkiuose miestuose",
-   "url": "https://www.bernardinai.lt/atrastas-dionizo-putnos-pasaulis-nauja-vaidoto-zuko-knyga-paroda-alantoje-ir-pristatymai-penkiuose-miestuose/",
-   "dek": "Gruodį spaustuvė „Kopa“ išspausdino naują dailininko Vaidoto Žuko knygą „Alantos fotografas Dionizas Putna (1892–1964)“. 452 puslapių leidinyje sudėta 450 kokybiškų fotokadrų, kuriuos…",
-   "source": "Bernardinai",
-   "date": "2026-12-08",
-   "lane": "news"
-  },
-  {
-   "title": "VDU absolventė, startuolių ekosistemos koordinatorė S. Vozbutaitė: būti kvailiausiu kambaryje nėra blogai",
-   "url": "https://mokslolietuva.lt/2026/12/vdu-absolvente-startuoliu-ekosistemos-koordinatore-s-vozbutaite-buti-kvailiausiu-kambaryje-nera-blogai/",
-   "dek": "„Kauno startuolių bendruomenė – išskirtinai neformali, labai visus priimanti. Neįtikėtinai smagu matyti, kaip vieni kauniečiai kuria pasaulinio lygio technologijas, leidžiančias …",
+   "title": "Kaip vaikams pasakoti apie Lietuvos išradėjus – LNM išleido knygą „Ateities kūrėjai“",
+   "url": "https://mokslolietuva.lt/2026/12/kaip-vaikams-pasakoti-apie-lietuvos-isradejus-lnm-isleido-knyga-ateities-kurejai/",
+   "dek": "„Labai norėčiau, kad vaikai žinotų ne tik Steve’ą Jobsą, bet ir Laimutį Telksnį“, – paklausta, kodėl jai buvo svarbu sukurti …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "research"
-  },
-  {
-   "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
-   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-tyrimai-pristatyti-tarptautineje-emec-2026-konferencijoje/",
-   "dek": "Lapkričio 24–27 d. Klaipėdoje vyko tarptautinė konferencija „European Meeting on Environmental Chemistry“ (EMEC 2026), subūrusi daugiau kaip 500 mokslininkų iš 32 pasaulio valstybių…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-12-02",
-   "lane": "animals"
-  },
-  {
-   "title": "Pirmą kartą žymaus teatro režisieriaus Thomo Ostermeierio spektaklis gimsta Lietuvoje",
-   "url": "https://kaunaspilnas.lt/pirma-karta-zymaus-teatro-rezisieriaus-thomo-ostermeierio-spektaklis-gimsta-lietuvoje/",
-   "dek": "2027 m. sausį Nacionaliniame Kauno dramos teatre įvyks išskirtinė premjera – vienas ryškiausių šiuolaikinio Europos teatro režisierių Thomas Ostermeieris stato Williamo Shakespeare’o pjesę…",
-   "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-08",
-   "lane": "culture"
-  },
-  {
-   "title": "Atvirukas iš beržo tošies ir aguonpienis ant tremtinių Kūčių stalo – slaptų Kalėdų istorijos",
-   "url": "https://lnm.lt/aktualijos/atvirukas-is-berzo-tosies-ir-aguonpienis-ant-tremtiniu-kuciu-stalo-slaptu-kaledu-istorijos/",
-   "dek": "Per pirmąsias Kalėdas tremtyje ant bendro stalo atsirado aguonpienio. Tauragiškis, kurį vienuolikos metų su šeima ištrėmė į Irkutsko sritį, prisiminė, kad vaišes lietuvių šeimos susinešė…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-12-03",
-   "lane": "culture"
-  },
-  {
-   "title": "Florencijoje po daugiau nei 200 metų vėl sujungta legendinė Medičių meno kolekcija",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3138455/florencijoje-po-daugiau-nei-200-metu-vel-sujungta-legendine-mediciu-meno-kolekcija",
-   "dek": "Florencijoje – paroda, skirta žymiausiai Medičių (Medici) dinastijos asmenybei. Joje eksponuojama daugiau nei 100 kūrinių iš viso pasaulio muziejų. Renesanso laikotarpiu Lorenzo de' Medici…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-08",
-   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "How Much Can You Trust the AQI on Your Phone? A Scientist Explains How Pollution Is Measured",
-   "url": "https://thebetterindia.com/innovation/air-quality-monitors-pm25-pm10-aqi-pollution-control-expert-opnion-12873431",
-   "dek": "Step outside on a winter morning in Delhi, and the signs of air pollution are hard to miss. Buildings disappear behind a grey haze, the air feels heavy, and the AQI notification on your…",
+   "title": "Hyderabad College Researchers Build a Machine That Turns Salty Water Into Freshwater & Cools the Air",
+   "url": "https://thebetterindia.com/innovation/solar-powered-water-desalination-cooling-technology-hyderabad-12879643",
+   "dek": "Imagine a machine that takes in salty water and gives you two things in return: freshwater and cool air. For people living in coastal villages, where water may be available in abundance but…",
    "source": "The Better India",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "news"
   },
   {
@@ -2067,27 +2087,27 @@
    "lane": "news"
   },
   {
-   "title": "Berberine: The little-known plant compound getting attention for metabolic health",
-   "url": "https://www.hindustantimes.com/lifestyle/health/berberine-the-little-known-plant-compound-getting-attention-for-metabolic-health-101796740189050.html",
-   "dek": "How berberine can support metabolic health by improving blood sugar management, cholesterol levels, and gut health, but consult a doctor first.",
+   "title": "Is your back pain a hidden danger? A spine surgeon shares signs that you can't afford to ignore",
+   "url": "https://www.hindustantimes.com/lifestyle/health/when-back-pain-signals-something-serious-understanding-the-red-flags-people-often-ignore-101796818917383.html",
+   "dek": "Back pain can indicate serious conditions. Learn the red flags to identify and when to seek medical help to prevent lasting damage and improve your health.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "running"
   },
   {
-   "title": "Aravallis need landscape-wide protection, says Supreme Court panel",
-   "url": "https://india.mongabay.com/short-article/2026/12/aravallis-need-landscape-wide-protection-says-supreme-court-panel/",
-   "dek": "A Supreme Court-appointed expert panel has recommended against defining the Aravalli hills as landforms with an elevation of 100 metres or above, noting that such a definition does not have…",
+   "title": "The dolphin that sees with sound",
+   "url": "https://india.mongabay.com/short-article/2026/12/the-dolphin-that-sees-with-sound/",
+   "dek": "Ganges river dolphins may synchronise their activity with tides and lunar cycles. A month-long study in West Bengal’s Rupnarayan river recorded Ganges river dolphin underwater. While…",
    "source": "Mongabay India",
-   "date": "2026-12-08",
+   "date": "2026-12-09",
    "lane": "land"
   },
   {
-   "title": "Petukari or Xihu: River Kin of The Mising",
-   "url": "https://roundglasssustain.com/wild-vault/ganges-river-dolphin-assam",
-   "dek": "To protect the Ganges river dolphin, we must understand and protect the deep cultural, emotional, and practical bonds that connect indigenous riverine communities to the species",
+   "title": "Red Panda Conservation in Eastern Nepal",
+   "url": "https://roundglasssustain.com/photo-stories/red-panda-conservation-eastern-nepal",
+   "dek": "In a remote corner of eastern Nepal, a handful of families have shown that protecting forests can also secure their own future, and that of one of the most elusive mammals of the Himalayas",
    "source": "Roundglass Sustain",
-   "date": "2026-12-03",
+   "date": "2026-12-09",
    "lane": "animals"
   },
   {
@@ -2107,11 +2127,11 @@
    "lane": "culture"
   },
   {
-   "title": "How Handmade Wedding Gifts Passed From Mothers to Daughters Have Kept Goa’s Crochet Craft Alive",
-   "url": "https://thebetterindia.com/culture/goan-crochet-craft-wedding-tradition-gi-tag-12874123",
-   "dek": "When a Goan bride prepares to move into her new home, her wedding collection traditionally includes something particularly personal — eight to 20 handmade crochet pieces, from tablecloths…",
+   "title": "How Much Can You Trust the AQI on Your Phone? A Scientist Explains How Pollution Is Measured",
+   "url": "https://thebetterindia.com/innovation/air-quality-monitors-pm25-pm10-aqi-pollution-control-expert-opnion-12873431",
+   "dek": "Step outside on a winter morning in Delhi, and the signs of air pollution are hard to miss. Buildings disappear behind a grey haze, the air feels heavy, and the AQI notification on your…",
    "source": "The Better India",
-   "date": "2026-12-07",
+   "date": "2026-12-08",
    "lane": "news"
   },
   {
@@ -2141,6 +2161,14 @@
    "lane": "news"
   },
   {
+   "title": "Behind China’s spectacular rise, voices who defied it say they are being drowned out",
+   "url": "https://tibet.net/behind-chinas-spectacular-rise-voices-who-defied-it-say-they-are-being-drowned-out/",
+   "dek": "– By Kelly Ng for BBC, 27 November 2026 For Uyghur activist Dolkun Isa, who has lived in exile in Germany for nearly three decades, the thinning of the crowds is the clearest measure of how…",
+   "source": "Central Tibetan Administration",
+   "date": "2026-12-09",
+   "lane": "news"
+  },
+  {
    "title": "Tibetan scholar named 2026 Asia Democracy and Human Rights Award Laureate",
    "url": "https://phayul.com/2026/12/tibetan-scholar-named-2026-asia-democracy-and-human-rights-award-laureate/",
    "dek": "Tenzin Nyidon DHARAMSHALA, Dec. 1: Tibetan educational sociologist and rights advocate Dr. Gyal Lo has been named the 2026 recipient of the Taiwan Foundation for Democracy’s Asia Democracy…",
@@ -2157,11 +2185,11 @@
    "lane": "news"
   },
   {
-   "title": "Taiwanese foundation honours Tibetan child education advocate targeted by China",
-   "url": "https://www.tibetanreview.net/taiwanese-foundation-honours-tibetan-child-education-advocate-targeted-by-china/",
-   "dek": "(TibetanReview.net, Dec02’26) – The Taiwan Foundation for Democracy has announced Dec 1 that it will present its 2026 Asia Democracy and Human Rights Award to Dr Gyal Lo in recognition of…",
-   "source": "Tibetan Review",
-   "date": "2026-12-02",
+   "title": "Tibetan Community of NY & NJ Celebrates 37th Anniversary of His Holiness the Dalai Lama’s Nobel Peace Prize, with Richard Gere as Chief Guest",
+   "url": "https://tibet.net/tibetan-community-of-ny-nj-celebrates-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize-with-richard-gere-as-chief-guest/",
+   "dek": "Washington, DC: On Sunday, 6 December, the Tibetan Community of New York and New Jersey (TCNYNJ) marked the 37th anniversary of the Nobel Peace Prize awarded to His Holiness the 14th Dalai…",
+   "source": "Central Tibetan Administration",
+   "date": "2026-12-09",
    "lane": "news"
   }
  ]
