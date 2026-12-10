@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T02:54:16",
+ "generated": "2026-12-10T13:42:06",
  "lead": null,
  "mine": [
   {
@@ -1630,7 +1630,27 @@
    "pillar": "Health & Longevity",
    "dek": "He built motorcycles that now sell for six figures and raced them up near-vertical hills past the age most men retire. But the real machine, the one that kept him alive, was quieter than any",
    "img": "/assets/img/journal/the-man-who-raced-hills-into-his-70s/0.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/el-hombre-que-corrio-colinas-hasta-los-70/",
+     "title": "El hombre que corrió colinas hasta los 70",
+     "dek": "Construyó motocicletas que hoy se venden por seis cifras y las corrió cuesta arriba por laderas casi verticales más allá de la edad en que la mayoría se retira. Pero la verdadera máquina, la que lo mantuvo vivo, era más silenciosa que cualquier motor: aparecía.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/nanajudai-made-oka-wo-kakeagatta-otoko/",
+     "title": "七十代まで丘を駆け上がった男",
+     "dek": "彼は今では六桁の値がつくオートバイをつくり、たいていの男が引退する年齢を過ぎても、ほとんど垂直の丘をそれで駆け上がった。だが彼を生かし続けた本当の機械は、どんなエンジンよりも静かだった――彼は、来たのだ。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/vyras-kuris-lenktyniavo-i-kalvas/",
+     "title": "Vyras, kuris lenktyniavo į kalvas iki septyniasdešimties",
+     "dek": "Jis statė motociklus, kurie dabar parduodami už šešiaženklius skaičius, ir lenktyniavo jais beveik statmenais šlaitais, kai dauguma vyrų jau seniai išeina į pensiją. Bet tikroji mašina, išlaikiusi jį gyvą, buvo tylesnė už bet kurį variklį: jis ateidavo.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-part-i-forgot-about-the-stone",
@@ -1671,9 +1691,9 @@
    "lane": "news"
   },
   {
-   "title": "How to Cultivate Self-Worth and Secure-ish Attachment",
-   "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
-   "dek": "Why do some people feel unworthy of their successes in life and in love? It may surprise you, but even the most accomplished among us can walk around with low self-esteem, feeling like…",
+   "title": "Awe-Makers: How Small Forests Can Make a Big Difference",
+   "url": "https://greatergood.berkeley.edu/podcasts/item/awe_makers_how_small_forests_can_make_a_big_difference",
+   "dek": "Explore how small urban forests are bringing nature into unexpected city spaces, supporting biodiversity, and helping people reconnect with the natural world.",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -1735,11 +1755,11 @@
    "lane": "animals"
   },
   {
-   "title": "Dugongs could play a surprising role in boosting marine carbon storage",
-   "url": "https://news.mongabay.com/2026/12/dugongs-could-play-a-surprising-role-in-boosting-marine-carbon-storage/",
-   "dek": "Dugongs glide through the warm, shallow waters of the Persian Gulf, steering their rotund bodies with smooth sweeps of their paddle-like flippers. Like their manatee cousins, they are often…",
+   "title": "Costa Rican wildlife corridor provides safe passage for tapirs",
+   "url": "https://news.mongabay.com/2026/12/costa-rican-wildlife-corridor-provides-safe-passage-for-tapirs/",
+   "dek": "The first time Sofía Pastor-Parajeles saw a Baird’s tapir, it was crossing a crop field on a tangerine farm — a surprising sight to the young ecologist. This farm and other human…",
    "source": "Mongabay",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "lane": "animals"
   },
   {
@@ -1775,9 +1795,9 @@
    "lane": "news"
   },
   {
-   "title": "How Street Art Brings Neighborhoods to Life",
-   "url": "https://greatergood.berkeley.edu/podcasts/item/how_street_art_brings_neighborhoods_to_life",
-   "dek": "Public art can do more than beautify our surroundings; it can offer moments of awe, connect us to our communities, and preserve cultural memories.",
+   "title": "How to Cultivate Self-Worth and Secure-ish Attachment",
+   "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
+   "dek": "Why do some people feel unworthy of their successes in life and in love? It may surprise you, but even the most accomplished among us can walk around with low self-esteem, feeling like…",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -1800,6 +1820,14 @@
   }
  ],
  "found_es": [
+  {
+   "title": "Comunidad pesquera registra la primera raya de San Blas en el Caribe guatemalteco",
+   "url": "https://www.agenciaocote.com/blog/2026/12/10/comunidad-pesquera-registra-la-primera-raya-de-san-blas-en-el-caribe-guatemalteco/",
+   "dek": "El hallazgo de una raya de San Blas en el Caribe guatemalteco amplía el conocimiento sobre una especie de aguas profundas poco estudiada. The post Comunidad pesquera registra la primera…",
+   "source": "Agencia Ocote",
+   "date": "2026-12-10",
+   "lane": "news"
+  },
   {
    "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
    "url": "https://climatica.coop/tapa-climatica/",
@@ -1857,6 +1885,14 @@
    "lane": "culture"
   },
   {
+   "title": "5 poemas de Cuadernos de Vorónezh, de Ósip Mandelstam",
+   "url": "https://www.zendalibros.com/5-poemas-de-cuadernos-de-voronezh-de-osip-mandelstam/",
+   "dek": "Difundidos primero a través de ediciones clandestinas y publicados oficialmente solo en 1990, este libro ha tenido una enorme influencia en la poesía rusa contemporánea. Mediante una…",
+   "source": "Zenda Libros",
+   "date": "2026-12-10",
+   "lane": "culture"
+  },
+  {
    "title": "Los apocalipsis también fallan",
    "url": "https://www.revistaanfibia.com/los-apocalipsis-tambien-fallan/",
    "dek": "Frackibacter Vaccamortensis: descargá el libro gratis, acá. –Señora, ¿usted sabe dónde está? Acá el agua se vende. Gabriela Cabezón Cámara está en Añelo, Vaca Muerta, en plan road-book…",
@@ -1879,22 +1915,6 @@
    "source": "Inforegión",
    "date": "2026-12-04",
    "lane": "news"
-  },
-  {
-   "title": "MinAgricultura anunció apoyo al programa de invernaderos de la Gobernación del Cesar",
-   "url": "https://www.agronegocios.co/agricultura/minagricultura-anuncio-apoyo-al-programa-de-invernaderos-de-la-gobernacion-del-cesar-4543261",
-   "dek": "La Gobernación del Cesar invirtió $19.000 millones en un programa que beneficia a 129 familias cultivadoras de tomate en nueve municipios. MinAgricultura se sumó con un nuevo invernadero…",
-   "source": "Agronegocios",
-   "date": "2026-12-09",
-   "lane": "land"
-  },
-  {
-   "title": "Comunidades del golfo de México protegen más de 10 mil nidos de tortugas marinas",
-   "url": "https://es.mongabay.com/2026/12/comunidades-golfo-mexico-protegen-miles-nidos-tortugas-marinas/",
-   "dek": "Más de 10 000 nidos de tortugas marinas de diferentes especies fueron contabilizados en 2026 en la Reserva de la Biósfera Los Tuxtlas, en el estado de Veracruz, al sur de México. La cifra…",
-   "source": "Mongabay Latam",
-   "date": "",
-   "lane": "animals"
   }
  ],
  "found_ja": [
@@ -1973,27 +1993,59 @@
  ],
  "found_lt": [
   {
-   "title": "Kauno Vytauto Didžiojo bažnyčia atnaujinta: šv. Kalėdas pasitiks šviesesnė",
-   "url": "https://www.bernardinai.lt/seniausia-kauno-baznycia-sv-kaledas-pasitinka-atsinaujinusi/",
-   "dek": "Švč. Mergelės Marijos Ėmimo į dangų (Vytauto Didžiojo) bažnyčia artėjančių Šv. Kalėdų laukia šviesesnė ir jaukesnė. Per Kauno paveldotvarkos programą atliktas šventovės vidaus remontas…",
+   "title": "Vyskupai, vienuoliai ir Romos kurija stiprina bendradarbiavimą dėl piktnaudžiavimo prevencijos pašvęstajame gyvenime",
+   "url": "https://www.bernardinai.lt/vyskupai-vienuoliai-ir-romos-kurija-stiprina-bendradarbiavima-del-piktnaudziavimo-prevencijos-pasvestajame-gyvenime/",
+   "dek": "Pirmąją Antrojo metinio susitikimo dieną dėl piktnaudžiavimo prevencijos pašvęstajame gyvenime Popiežiškoji nepilnamečių apsaugos komisija ragino sutelkti dėmesį į nukentėjusiuosius ir…",
    "source": "Bernardinai",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "lane": "news"
   },
   {
-   "title": "VDU ir mokyklų bendradarbiavimas: galimybė ne tik plėsti žinių akiratį, bet ir augti kaip asmenybei",
-   "url": "https://mokslolietuva.lt/2026/12/vdu-ir-mokyklu-bendradarbiavimas-galimybe-ne-tik-plesti-ziniu-akirati-bet-ir-augti-kaip-asmenybei/",
-   "dek": "Vytauto Didžiojo universitetas (VDU) ne tik ugdo specialistus, bet taip pat nepamiršta ir tų, kurie vis dar ieško savęs, vis …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-09",
-   "lane": "research"
+   "title": "VDU Menų fakultete – Kanklių metams skirta paroda",
+   "url": "https://kaunaspilnas.lt/vdu-menu-fakultete-kankliu-metams-skirta-paroda/",
+   "dek": "Gruodžio 15 d. (antradienį), 18 val. (Muitinės g. 7, Kaunas) vyks audiovizualinės parodos „Išgirsti tėkmę“, skirtos Kanklių metams (2026), pristatymas. Kviečiama sulėtinti kasdienį tempą ir…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-10",
+   "lane": "culture"
   },
   {
-   "title": "Tarpukario „dangoraižyje“ atkurtas istorinis interjeras: liudija valstybės ambicijas",
-   "url": "https://kaunaspilnas.lt/tarpukario-dangoraizyje-atkurtas-istorinis-interjeras-liudija-valstybes-ambicijas/",
-   "dek": "Kauno miesto savivaldybės administracijos pastatui, vienam iš paskutiniųjų ir ryškiausių vėlyvojo tarpukario modernizmo objektų, grąžintas okupacijos laikotarpiu prarastas istorinio pastato…",
-   "source": "Kaunas pilnas kultūros",
+   "title": "Kazio Morkūno vitražų projektų atgimimas: restauravimo darbai ir tarptautinis įvertinimas",
+   "url": "https://lnm.lt/aktualijos/kazio-morkuno-vitrazu-projektu-atgimimas-restauravimo-darbai-ir-tarptautinis-ivertinimas/",
+   "dek": "Lietuvos nacionalinis muziejus (LNM), bendradarbiaudamas su LNDM Prano Gudyno restauravimo centru tęsia vieno iškiliausių Lietuvos vitražo meistrų Kazio Morkūno kūrybinio palikimo…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-10",
+   "lane": "culture"
+  },
+  {
+   "title": "Marijampoliečiui už neteisėtą praturtėjimą skirta 25 tūkst. eurų bauda, konfiskuotas turtas",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/marijampolieciui-uz-neteiseta-praturtejima-skirta-25-tukst-euru-bauda-konfiskuotas-turtas-59-2826004?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Marijampolės apylinkės teismas dėl neteisėto praturtėjimo kaltu pripažino 57 metų marijampolietį, jam skyrė 25 tūkst. eurų baudą ir nusprendė konfiskuoti daugiau kaip 430 tūkst. eurų…",
+   "source": "15min Kultūra",
+   "date": "2026-12-10",
+   "lane": "culture"
+  },
+  {
+   "title": "„Vilnius Mama Jazz“ pristato „Snarky Puppy“ klavišų chameleoną Billą Laurence`ą",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3139173/vilnius-mama-jazz-pristato-snarky-puppy-klavisu-chameleona-billa-laurence-a",
+   "dek": "Gruodžio 13 d. Lietuvos nacionaliniame dramos teatre tarptautinio džiazo festivalio „Vilnius Mama Jazz“ kvietimu koncertuos garsus britų klavišininkas, kompozitorius, aranžuotojas ir…",
+   "source": "LRT Kultūra",
    "date": "2026-12-09",
+   "lane": "culture"
+  },
+  {
+   "title": "Lietuvos kinematografininkų sąjunga apdovanojo iškiliausius kūrėjus",
+   "url": "https://www.bernardinai.lt/lietuvos-kinematografininku-sajunga-apdovanojo-iskiliausius-kurejus/",
+   "dek": "2026 m. gruodžio 9 d. įvykę kasmetiniai „LuKaS“ – Lietuvos kinematografininkų sąjungos apdovanojimai jau 27-ąjį kartą subūrė šalies kino kūrėjus, profesionalus ir kino bendruomenę…",
+   "source": "Bernardinai",
+   "date": "2026-12-10",
+   "lane": "news"
+  },
+  {
+   "title": "Prieš šventes – vienas atviriausių P. Almodóvaro filmų",
+   "url": "https://kaunaspilnas.lt/pries-sventes-vienas-atviriausiu-p-almodovaro-filmu/",
+   "dek": "Penktadienį Lietuvos kino teatruose pradedama rodyti vieno ryškiausių Europos kino režisierių Pedro Almodóvaro kalėdinė tragikomedija „Karčios šventės“. Šių metų Kanų kino festivalyje…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-10",
    "lane": "culture"
   },
   {
@@ -2005,77 +2057,45 @@
    "lane": "culture"
   },
   {
-   "title": "Sniegingos dienos Lietuvoje: pietryčiuose gali susidaryti apie 10 cm sniego danga",
-   "url": "https://www.15min.lt/naujiena/aktualu/orai/sniegingos-dienos-lietuvoje-pietryciuose-gali-susidaryti-apie-10-cm-sniego-danga-60-2825296?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Artimiausiomis dienomis Lietuvoje snigs daug kur ir dažnai, o daugiausia sniego turėtų sulaukti pietrytinė šalies dalis. Feisbuko paskyros „Orai ir klimatas Lietuvoje“ pateiktais ECMWF orų…",
+   "title": "Ispanijos policija migrantų antplūdį į Seutą sieja su Maroko vyriausybe",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/ispanijos-policija-migrantu-antpludi-i-seuta-sieja-su-maroko-vyriausybe-57-2825938?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Ispanijos policija ataskaitoje, su kuria ketvirtadienį susipažino naujienų agentūra AFP, nurodė, kad dalis Maroko vyriausybės liepą tyčia kurstė arba pasinaudojo dešimčių tūkstančių…",
    "source": "15min Kultūra",
-   "date": "2026-12-09",
-   "lane": "culture"
-  },
-  {
-   "title": "27-ąjį kartą įteikti Kinematografininkų sąjungos apdovanojimai „LuKaS“",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3139457/27-aji-karta-iteikti-kinematografininku-sajungos-apdovanojimai-lukas",
-   "dek": "Lietuvos kinematografininkų sąjungos apdovanojimai 27-ąjį kartą subūrė šalies kino kūrėjus, profesionalus ir kino bendruomenę.",
-   "source": "LRT Kultūra",
    "date": "2026-12-10",
    "lane": "culture"
   },
   {
-   "title": "Palaimintasis Jurgis Matulaitis: „Dėl Viešpaties Dievo reikia mokėti nuskęsti“",
-   "url": "https://www.bernardinai.lt/palaimintasis-jurgis-matulaitis-del-viespaties-dievo-reikia-moketi-nuskesti/",
-   "dek": "Kartu su naujaisiais liturginiais metais pirmąjį advento sekmadienį Palaimintojo Jurgio Matulaičio metai prasidėjo atidarymo iškilme Kaune. Ten, kur baigėsi tėvo Jurgio kelionė žemėje, kur…",
-   "source": "Bernardinai",
+   "title": "„Angelų takais“ kūrėjai pristato finalinę trilogijos dalį – „Saulė eina“",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3139109/angelu-takais-kurejai-pristato-finaline-trilogijos-dali-saule-eina",
+   "dek": "Prieš aštuonerius metus virtualios realybės (VR) patirtis „Angelų takais“ pirmą kartą leido žiūrovams įžengti į Mikalojaus Konstantino Čiurlionio paveikslus. Dabar režisieriai Kristina…",
+   "source": "LRT Kultūra",
    "date": "2026-12-09",
+   "lane": "culture"
+  },
+  {
+   "title": "Į Romą susirinkę vienuolijų ir vyskupijų atstovai aptaria piktnaudžiavimo pašvęstajame gyvenime prevenciją",
+   "url": "https://www.bernardinai.lt/i-roma-susirinke-vienuoliju-ir-vyskupiju-atstovai-aptaria-piktnaudziavimo-pasvestajame-gyvenime-prevencija/",
+   "dek": "Trečiadienį Romoje prasidėjo Popiežiškosios nepilnamečių apsaugos komisijos organizuojamas II metinis susitikimas dėl piktnaudžiavimo prevencijos pašvęstajame gyvenime. Renginys subūrė apie…",
+   "source": "Bernardinai",
+   "date": "2026-12-10",
    "lane": "news"
   },
   {
-   "title": "Darbo sąnaudos Lietuvoje per dešimtmetį išaugo 2,5 karto: prekybininkai ieško būdų didinti efektyvumą",
-   "url": "https://mokslolietuva.lt/2026/12/darbo-sanaudos-lietuvoje-per-desimtmeti-isaugo-25-karto-prekybininkai-iesko-budu-didinti-efektyvuma/",
-   "dek": "Naujausia apklausa rodo, kad augant darbo sąnaudoms ir darbuotojų trūkumui, prekybininkai automatizaciją mato kaip vieną perspektyviausių būdų didinti parduotuvių efektyvumą. …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-09",
-   "lane": "research"
-  },
-  {
-   "title": "Seniausia Kauno bažnyčia Šv. Kalėdas pasitinka atsinaujinusi",
-   "url": "https://kaunaspilnas.lt/seniausia-kauno-baznycia-sv-kaledas-pasitinka-atsinaujinusi/",
-   "dek": "Švč. Mergelės Marijos Ėmimo į dangų (Vytauto Didžiojo) bažnyčia – artėjančių Šv. Kalėdų laukia šviesesnė ir jaukesnė. Per Kauno Paveldotvarkos programą atliktas šventovės vidaus remontas…",
+   "title": "Tarpukario „dangoraižyje“ atkurtas istorinis interjeras: liudija valstybės ambicijas",
+   "url": "https://kaunaspilnas.lt/tarpukario-dangoraizyje-atkurtas-istorinis-interjeras-liudija-valstybes-ambicijas/",
+   "dek": "Kauno miesto savivaldybės administracijos pastatui, vienam iš paskutiniųjų ir ryškiausių vėlyvojo tarpukario modernizmo objektų, grąžintas okupacijos laikotarpiu prarastas istorinio pastato…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-09",
-   "lane": "culture"
-  },
-  {
-   "title": "Trys Lietuvos nacionaliniai muziejai Japonijoje pristatys lietuvių liaudies meną",
-   "url": "https://lnm.lt/aktualijos/trys-lietuvos-nacionaliniai-muziejai-japonijoje-pristatys-lietuviu-liaudies-mena/",
-   "dek": "2027 m. sausio 16 d. Tokijo metropoliteno Teien meno muziejuje, įsikūrusiame buvusiuose princo Asakos art deco rūmuose, duris atvers paroda „Laikas meilei ir maldoms: lietuvių rankų darbo…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-12-07",
-   "lane": "culture"
-  },
-  {
-   "title": "Rusijos generolas sukėlė tikrą audrą: „Putinui atspausdinti atskiri žemėlapiai“",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusijos-generolas-sukele-tikra-audra-putinui-atspausdinti-atskiri-zemelapiai-57-2824882?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Rusijos generalinio štabo vadas Valerijus Gerasimovas susitikimo su Kremliaus vadovu Vladimiru Putinu metu pareiškė, kad Rusijos armija tariamai jau pasiekė Zaporižios miestą Ukrainoje ir…",
-   "source": "15min Kultūra",
-   "date": "2026-12-09",
-   "lane": "culture"
-  },
-  {
-   "title": "Vievyje antrą kartą Lietuvoje statoma Petrausko opera „Eglė žalčių karalienė“",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3139416/vievyje-antra-karta-lietuvoje-statoma-petrausko-opera-egle-zalciu-karaliene",
-   "dek": "Vievio kultūros centre statoma Miko Petrausko opera „Eglė žalčių karalienė“. Ją vos antrą kartą Lietuvos teatro scenoje kuria profesionalai ir vietos bendruomenė.",
-   "source": "LRT Kultūra",
    "date": "2026-12-09",
    "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "From Teaching in a Cowshed to Winning a $1 Million Prize: 9 Educators We Celebrated in 2026",
-   "url": "https://thebetterindia.com/education/indian-educators-2026-teachers-education-12881170",
-   "dek": "An artist who helped bring over a million children into formal education won a $1 million global teaching prize. A teacher from Kerala travelled nearly 3,000 km to teach in a village near…",
+   "title": "Why Researchers in Assam Are Excited About the First Nests of a Bird That Swims Like a Snake",
+   "url": "https://thebetterindia.com/wildlife/assam-first-oriental-darter-breeding-colony-12892203",
+   "dek": "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species. 52 stories. 52 reasons to protect India’s wildlife. One species at a time, the series explores…",
    "source": "The Better India",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "lane": "news"
   },
   {
@@ -2087,19 +2107,19 @@
    "lane": "news"
   },
   {
-   "title": "Is your back pain a hidden danger? A spine surgeon shares signs that you can't afford to ignore",
-   "url": "https://www.hindustantimes.com/lifestyle/health/when-back-pain-signals-something-serious-understanding-the-red-flags-people-often-ignore-101796818917383.html",
-   "dek": "Back pain can indicate serious conditions. Learn the red flags to identify and when to seek medical help to prevent lasting damage and improve your health.",
+   "title": "Pulmonologist explains why some people struggle to sleep at high altitudes and what travellers can do to avoid it",
+   "url": "https://www.hindustantimes.com/lifestyle/health/pulmonologist-explains-why-some-people-struggle-to-sleep-at-high-altitudes-and-what-travellers-can-do-to-avoid-it-101796897748043.html",
+   "dek": "With lower oxygen levels and shifting surroundings, sleep becomes an issue for some people travelling to the mountains, shares Dr Prashant Chhajed.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "lane": "running"
   },
   {
-   "title": "The dolphin that sees with sound",
-   "url": "https://india.mongabay.com/short-article/2026/12/the-dolphin-that-sees-with-sound/",
-   "dek": "Ganges river dolphins may synchronise their activity with tides and lunar cycles. A month-long study in West Bengal’s Rupnarayan river recorded Ganges river dolphin underwater. While…",
+   "title": "More swamp deer but fewer fawns in Manas’ growing population",
+   "url": "https://india.mongabay.com/2026/12/more-swamp-deer-but-fewer-fawns-in-manas-growing-population/",
+   "dek": "The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park. Its population has grown from 62 in 2017 to 174 in April 2023, according to a study published in…",
    "source": "Mongabay India",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "lane": "land"
   },
   {
@@ -2107,7 +2127,7 @@
    "url": "https://roundglasssustain.com/photo-stories/red-panda-conservation-eastern-nepal",
    "dek": "In a remote corner of eastern Nepal, a handful of families have shown that protecting forests can also secure their own future, and that of one of the most elusive mammals of the Himalayas",
    "source": "Roundglass Sustain",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "lane": "animals"
   },
   {
@@ -2127,9 +2147,9 @@
    "lane": "culture"
   },
   {
-   "title": "Hyderabad College Researchers Build a Machine That Turns Salty Water Into Freshwater & Cools the Air",
-   "url": "https://thebetterindia.com/innovation/solar-powered-water-desalination-cooling-technology-hyderabad-12879643",
-   "dek": "Imagine a machine that takes in salty water and gives you two things in return: freshwater and cool air. For people living in coastal villages, where water may be available in abundance but…",
+   "title": "From Teaching in a Cowshed to Winning a $1 Million Prize: 9 Educators We Celebrated in 2026",
+   "url": "https://thebetterindia.com/education/indian-educators-2026-teachers-education-12881170",
+   "dek": "An artist who helped bring over a million children into formal education won a $1 million global teaching prize. A teacher from Kerala travelled nearly 3,000 km to teach in a village near…",
    "source": "The Better India",
    "date": "2026-12-09",
    "lane": "news"
@@ -2161,11 +2181,11 @@
    "lane": "news"
   },
   {
-   "title": "Behind China’s spectacular rise, voices who defied it say they are being drowned out",
-   "url": "https://tibet.net/behind-chinas-spectacular-rise-voices-who-defied-it-say-they-are-being-drowned-out/",
-   "dek": "– By Kelly Ng for BBC, 27 November 2026 For Uyghur activist Dolkun Isa, who has lived in exile in Germany for nearly three decades, the thinning of the crowds is the clearest measure of how…",
+   "title": "Taiwan democracy an ‘inspiration’: Tibetan human rights award winner",
+   "url": "https://tibet.net/taiwan-democracy-an-inspiration-tibetan-human-rights-award-winner/",
+   "dek": "– By Joseph Yeh for Focus Taiwan, 10 December 2026 Taipei, Dec. 10 (CNA) Tibetan Gyal Lo, winner of the 2026 Asia Democracy and Human Rights Award, said Thursday that he hopes Tibet will…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "lane": "news"
   },
   {
@@ -2177,11 +2197,11 @@
    "lane": "news"
   },
   {
-   "title": "Tibetan Community of NY & NJ Celebrates 37th Anniversary of His Holiness the Dalai Lama’s Nobel Peace Prize, with Richard Gere as Chief Guest",
-   "url": "https://tibet.net/tibetan-community-of-ny-nj-celebrates-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize-with-richard-gere-as-chief-guest/",
-   "dek": "Washington, DC: On Sunday, 6 December, the Tibetan Community of New York and New Jersey (TCNYNJ) marked the 37th anniversary of the Nobel Peace Prize awarded to His Holiness the 14th Dalai…",
+   "title": "Central Tibetan Administration and Tibetans in Dharamshala Commemorates 37th Anniversary of Conferment of Nobel Peace Prize on His Holiness the Dalai ",
+   "url": "https://tibet.net/central-tibetan-administration-and-tibetans-in-dharamshala-commemorates-37th-anniversary-of-conferment-of-nobel-peace-prize-on-his-holiness-the-dalai-lama/",
+   "dek": "Dharamshala: The Central Tibetan Administration (CTA) commemorated the 37th anniversary of the conferment of the Nobel Peace Prize on His Holiness the 14th Dalai Lama on 10 December 2026…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "lane": "news"
   },
   {
@@ -2190,6 +2210,22 @@
    "dek": "(TibetanReview.net, Dec04’26) – The First Plenary Session of the 11th Tibet Autonomous Regional Committee of the Communist Party of China (CPC) was held on Dec 1 and “elected” Hu Changsheng…",
    "source": "Tibetan Review",
    "date": "2026-12-04",
+   "lane": "news"
+  },
+  {
+   "title": "Behind China’s spectacular rise, voices who defied it say they are being drowned out",
+   "url": "https://tibet.net/behind-chinas-spectacular-rise-voices-who-defied-it-say-they-are-being-drowned-out/",
+   "dek": "– By Kelly Ng for BBC, 27 November 2026 For Uyghur activist Dolkun Isa, who has lived in exile in Germany for nearly three decades, the thinning of the crowds is the clearest measure of how…",
+   "source": "Central Tibetan Administration",
+   "date": "2026-12-09",
+   "lane": "news"
+  },
+  {
+   "title": "Tibetan Community of NY & NJ Celebrates 37th Anniversary of His Holiness the Dalai Lama’s Nobel Peace Prize, with Richard Gere as Chief Guest",
+   "url": "https://tibet.net/tibetan-community-of-ny-nj-celebrates-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize-with-richard-gere-as-chief-guest/",
+   "dek": "Washington, DC: On Sunday, 6 December, the Tibetan Community of New York and New Jersey (TCNYNJ) marked the 37th anniversary of the Nobel Peace Prize awarded to His Holiness the 14th Dalai…",
+   "source": "Central Tibetan Administration",
+   "date": "2026-12-09",
    "lane": "news"
   }
  ]
