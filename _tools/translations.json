@@ -718,5 +718,25 @@
    "dek": "Kad prisimintum šias istorijas, turi būti tam tikroje ramybėje.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "the-man-who-raced-hills-into-his-70s": {
+  "es": {
+   "href": "/es/el-hombre-que-corrio-colinas-hasta-los-70/",
+   "title": "El hombre que corrió colinas hasta los 70",
+   "dek": "Construyó motocicletas que hoy se venden por seis cifras y las corrió cuesta arriba por laderas casi verticales más allá de la edad en que la mayoría se retira. Pero la verdadera máquina, la que lo mantuvo vivo, era más silenciosa que cualquier motor: aparecía.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/nanajudai-made-oka-wo-kakeagatta-otoko/",
+   "title": "七十代まで丘を駆け上がった男",
+   "dek": "彼は今では六桁の値がつくオートバイをつくり、たいていの男が引退する年齢を過ぎても、ほとんど垂直の丘をそれで駆け上がった。だが彼を生かし続けた本当の機械は、どんなエンジンよりも静かだった――彼は、来たのだ。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/vyras-kuris-lenktyniavo-i-kalvas/",
+   "title": "Vyras, kuris lenktyniavo į kalvas iki septyniasdešimties",
+   "dek": "Jis statė motociklus, kurie dabar parduodami už šešiaženklius skaičius, ir lenktyniavo jais beveik statmenais šlaitais, kai dauguma vyrų jau seniai išeina į pensiją. Bet tikroji mašina, išlaikiusi jį gyvą, buvo tylesnė už bet kurį variklį: jis ateidavo.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
