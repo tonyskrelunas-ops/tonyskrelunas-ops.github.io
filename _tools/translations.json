@@ -738,5 +738,25 @@
    "dek": "Jis statė motociklus, kurie dabar parduodami už šešiaženklius skaičius, ir lenktyniavo jais beveik statmenais šlaitais, kai dauguma vyrų jau seniai išeina į pensiją. Bet tikroji mašina, išlaikiusi jį gyvą, buvo tylesnė už bet kurį variklį: jis ateidavo.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "thinking-past-my-grandchildren": {
+  "es": {
+   "href": "/es/pensar-mas-alla-de-mis-nietos/",
+   "title": "Pensar más allá de mis nietos",
+   "dek": "Pensamos en generaciones más adelante en el camino: cómo van a sobrevivir y a sanar y a contar historias y a transmitir el conocimiento.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/mago-no-saki-wo-omou/",
+   "title": "孫のその先を思う",
+   "dek": "私たちは何世代も先の道のりを考えている。その人たちがどうやって生き延び、癒え、物語を語り、知恵を受け渡していくのかを。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/galvoti-toliau-uz-anukus/",
+   "title": "Galvoti toliau už anūkus",
+   "dek": "Mes galvojame apie kartas, kurios bus toli kely: kaip jos išgyvens, išgis, pasakos istorijas ir perduos žinias.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
