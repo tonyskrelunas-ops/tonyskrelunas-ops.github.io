@@ -807,3 +807,13 @@ html[lang^="lt"] .sec-dock ol::before{content:"Meniu"}
 @media (max-width:1399px){.ta-bar .acts .btn{display:none}}
 @media (max-width:1240px){.ta-bar .ap-nav{display:none}.ta-bar .ap-burger{display:flex}}
 @media (max-width:1500px) and (min-width:1241px){.ta-bar .ap-nav{position:static;transform:none;margin:0 auto}}
+
+/* 12/11/2026 Tony's iPhone screenshots (opened from Gmail, 8:34 am): the page's words showed through the top bar and the bottom
+   bar. Since 11/26 phones have no frosted-glass blur (it closed Safari), and the two bars were only 90% and 96% solid. On phones
+   and tablets both bars are now fully solid; nothing else changes. */
+@media (max-width:980px){
+  html body .ap-bar.ta-bar,html body .ap-bar.ta-bar.on-light,html body .ap-bar.ta-bar.solid,html body .ap-bar.ta-bar.on-light.solid{background:rgb(22,34,42)}
+  html:root body .thumbbar{background:rgb(15,26,32)}
+}
+html.lite body .ap-bar.ta-bar,html.lite body .ap-bar.ta-bar.on-light,html.lite body .ap-bar.ta-bar.solid,html.lite body .ap-bar.ta-bar.on-light.solid{background:rgb(22,34,42)}
+html.lite:root body .thumbbar{background:rgb(15,26,32)}

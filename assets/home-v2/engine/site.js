@@ -192,7 +192,8 @@ AP.loop = function(el){
   if (poster) { const im = document.createElement('img'); im.className = 'poster'; im.src = poster; im.alt = ''; im.loading = 'lazy'; el.appendChild(im); }
   const v = document.createElement('video');
   v.muted = true; v.loop = true; v.playsInline = true; v.setAttribute('playsinline', ''); v.setAttribute('muted', ''); v.preload = AP.render ? 'auto' : 'none'; v.disableRemotePlayback = true;
-  if (poster) v.poster = poster;
+  /* 12/11/2026 Tony: "These all took too long to load". A video's own poster loads at once, whatever is lazy, so all fourteen
+     stills (about 2.7 MB) came with the first screen. The lazy picture above already shows the still until the film plays. */
   el.appendChild(v);
   const api = { el, video: v, loaded: false,
     load(){ if (api.loaded) return; api.loaded = true; v.src = el.dataset.src; v.load(); },

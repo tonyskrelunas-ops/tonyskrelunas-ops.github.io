@@ -224,7 +224,7 @@
     if (!img) return;
     var base = '/assets/img/v2/' + p.f;
     img.setAttribute('src', base + '.jpg');
-    img.setAttribute('srcset', base + '-900w.jpg 900w, ' + base + '.jpg 1800w');
+    img.setAttribute('srcset', base + '-900w.jpg 900w, ' + base + '-1200w.jpg 1200w, ' + base + '.jpg 1800w');   /* 12/11/2026: a phone-sized middle step (a phone took the 1800, about 700 KB) */
     img.setAttribute('width', p.w); img.setAttribute('height', p.h);
     var c = p.c[LANG] || p.c.en;
     img.setAttribute('alt', c);
