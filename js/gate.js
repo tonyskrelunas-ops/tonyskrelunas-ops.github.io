@@ -13,7 +13,7 @@
   if (get('ta-member') === '1') return;
   function start() {
     if (document.getElementById('gate')) return;          // the home page has its own door
-    var ENDPOINT = 'https://tribeawaken-capture.netlify.app/', JOIN = 'https://ancestralpeaks-members.netlify.app/api/join';
+    var ENDPOINT = 'https://tribeawaken-capture.netlify.app/', JOIN = 'https://members.ancestralpeaks.com/api/join';
     var css = document.createElement('style');
     css.textContent =
       '.ta-gate{position:fixed;inset:0;z-index:9999;display:flex;align-items:center;justify-content:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));background:rgba(12,10,9,.72);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);opacity:0;transition:opacity .5s}' +
