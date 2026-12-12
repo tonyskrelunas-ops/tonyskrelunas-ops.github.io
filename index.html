@@ -406,13 +406,124 @@
 </section>
 
 <!-- ===== RECENT WORK: where the work has been lately ===== -->
-<!-- 12/11/2026, Tony: "It shud be one website on where wokr has been" (Yes! We Rise with Christine): seven cards, the two podcasts side by side on top, then three, then two -->
-<style>@media (min-width:981px){.recent-grid .rw{grid-column:span 2}.recent-grid .rw:nth-child(1),.recent-grid .rw:nth-child(2),.recent-grid .rw:nth-child(6),.recent-grid .rw:nth-child(7){grid-column:span 3}}</style>
+<!-- 12/11/2026, Tony: "It shud be one website on where wokr has been" (Yes! We Rise with Christine): the seven cards stay, each with its own link. -->
+<!-- 12/11/2026, Tony: "the recent presentation at kindness ranch / It also needs to be prominent / It needs more pizzaz": the Kindness Ranch recital leads as one wide card
+     (his own two photographs from the evening, sent 12/11: his profile, "my best profile", is the main picture, the porch photo and three more from the guests in a strip of small pictures under it, the words on a dark warm panel), then the seven in an editorial grid: the two podcasts as a pair,
+     Hopi and Rancho La Puerta as large picture blocks, then three. On phones and tablets the lead card is full width and the seven stay the swipe row from home-v2.css.
+     All of this section's new CSS lives in this one <style> block; the base rules (.recent, .rw, the swipe row) are still in home-v2.css. -->
+<style>
+/* --- heading row --- */
+.recent{background:linear-gradient(180deg,#EEF1EA 0%,#F4EFE2 100%)}
+.recent .label{color:var(--crimson,#9b2c2c);display:flex;align-items:center;gap:.8em}
+.recent .label::before{content:"";width:42px;height:2px;background:currentColor}
+.recent h2{font-size:clamp(2.5rem,1.3rem + 4.6vw,5.4rem);font-weight:800;line-height:.96;letter-spacing:-.035em;max-width:13ch;margin:.5rem 0 0}
+.recent h2 em{font-style:italic;font-weight:500;color:var(--crimson,#9b2c2c)}
+.recent .recent-by{max-width:44ch;text-wrap:pretty;font-size:1rem;margin:1rem 0 0}
+.recent-more{display:flex;align-items:center;gap:1em;margin:clamp(30px,4vw,56px) 0 0;font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue-deep,#124279)}
+.recent-more::after{content:"";flex:1;height:1px;background:rgba(18,66,121,.25)}
+.recent .recent-grid{margin-top:clamp(14px,1.6vw,22px)}
+/* --- the lead card: Kindness Ranch --- */
+.rw-hero{position:relative;display:flex;flex-direction:column;margin-top:clamp(24px,3vw,44px);border-radius:26px;overflow:hidden;background:#21160F;color:#FFFDF6;text-decoration:none;isolation:isolate;box-shadow:0 30px 70px -40px rgba(60,20,30,.7);transition:transform .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.rw-hero:hover{transform:translateY(-5px);box-shadow:0 44px 90px -42px rgba(60,20,30,.85)}
+.rw-hero .sky{display:block;position:relative;width:100%;aspect-ratio:5/4;overflow:hidden}
+.rw-hero .sky .main{display:block;width:100%;height:100%;object-fit:cover;object-position:70% 35%;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.rw-hero:hover .sky .main{transform:scale(1.035)}
+/* four small pictures from the evening under the main photo, and a quiet word of thanks */
+.rw-hero .strip{position:relative;z-index:2;display:flex;flex-direction:column;gap:8px;padding:10px 14px 4px}
+.rw-hero .thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.rw-hero .thumbs img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:10px}
+.rw-hero .thumbs .porch{object-position:30% 30%}
+.rw-hero .thanks{font-size:.78rem;font-style:italic;color:rgba(255,253,246,.7)}
+.rw-hero .sky::after{content:"";position:absolute;inset:auto 0 0 0;height:22%;background:linear-gradient(180deg,rgba(33,22,15,0),#21160F)}
+.rw-hero .chip{position:absolute;top:16px;left:16px;z-index:2;display:inline-flex;align-items:center;gap:.55em;background:#FFFDF6;color:var(--crimson,#9b2c2c);font-weight:800;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;padding:.6em 1em;border-radius:999px}
+.rw-hero .chip i{width:8px;height:8px;border-radius:50%;background:currentColor}
+.rw-hero .words{position:relative;z-index:2;display:flex;flex-direction:column;gap:.7rem;padding:10px 22px 26px}
+.rw-hero small{font-weight:700;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;color:#F9C56B}
+.rw-hero h3{color:#FFFDF6;font-size:clamp(2.1rem,1.2rem + 3.6vw,4.3rem);font-weight:800;line-height:.98;letter-spacing:-.03em;margin:0;max-width:12ch;text-wrap:balance}
+.rw-hero h3 em{font-style:italic;font-weight:500;color:#F9C56B}
+.rw-hero p{margin:0;max-width:46ch;font-size:1.02rem;line-height:1.5;color:rgba(255,253,246,.9)}
+.rw-hero .count{display:flex;align-items:baseline;flex-wrap:wrap;gap:.2em .9em;margin-top:.2rem;font-family:var(--display);color:#FFFDF6}
+.rw-hero .count b{font-weight:300;font-size:clamp(1.7rem,1.3rem + 1.4vw,2.5rem);letter-spacing:.06em;line-height:1}
+.rw-hero .count span{font-family:"Hanken Grotesk",system-ui,sans-serif;font-size:.74rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,253,246,.75)}
+.rw-hero .go{align-self:flex-start;margin-top:.5rem;display:inline-flex;align-items:center;gap:.6em;background:#FFFDF6;color:var(--blue-deep,#124279);font-weight:700;font-size:.95rem;padding:.85em 1.3em;border-radius:999px;transition:background .3s,gap .3s}
+.rw-hero:hover .go{background:#F9C56B;gap:.95em}
+/* --- the seven: chip on the picture, picture breathes on hover --- */
+.recent .rw{position:relative;border-radius:20px}
+.recent .rw img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.recent .rw:hover img{transform:scale(1.045)}
+.recent .rw>div{position:relative;background:#FFFDF6;flex:1}
+.recent .rw small{position:absolute;left:14px;bottom:calc(100% + 12px);background:#FFFDF6;padding:.55em .9em;border-radius:999px;font-size:.66rem;letter-spacing:.12em;white-space:nowrap;max-width:calc(100% - 28px);overflow:hidden;text-overflow:ellipsis}
+.recent .rw h3{font-size:clamp(1.25rem,1.05rem + .7vw,1.7rem);line-height:1.1}
+.recent .rw h3::after{content:"\2192";display:inline-block;margin-left:.35em;font-weight:400;color:var(--crimson,#9b2c2c);opacity:0;transform:translateX(-6px);transition:opacity .3s,transform .3s}
+.recent .rw:hover h3::after{opacity:1;transform:none}
+@media (min-width:981px){
+  .recent-head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,26rem);gap:40px;align-items:end}
+  .recent-head .recent-by{margin:0 0 .7rem;padding-left:1.2rem;border-left:2px solid var(--crimson,#9b2c2c)}
+  /* lead card: the words on the dark warm panel at the left, his profile photograph filling the right (never drawn wider than its own 1200px) */
+  .rw-hero{display:grid;grid-template-columns:minmax(0,42fr) minmax(0,58fr);grid-template-rows:minmax(0,1fr) auto;min-height:clamp(600px,48vw,700px)}
+  .rw-hero .sky{grid-column:2;grid-row:1;aspect-ratio:auto;height:100%;min-height:0}
+  .rw-hero .sky .main{position:absolute;inset:0}
+  .rw-hero .strip{grid-column:2;grid-row:2;padding:12px 16px 14px 12px;gap:10px}
+  .rw-hero .thumbs{gap:10px}
+  .rw-hero .thanks{text-align:right}
+  .rw-hero .sky::after{inset:0 auto 0 0;height:auto;width:16%;background:linear-gradient(90deg,#21160F,rgba(33,22,15,0))}
+  .rw-hero h3{font-size:clamp(2.4rem,4vw,3.6rem);max-width:none;text-wrap:normal}
+  .rw-hero h3 em{display:block}
+  .rw-hero .chip{top:30px;left:clamp(30px,4vw,56px);font-size:.78rem}
+  .rw-hero .words{grid-column:1;grid-row:1/3;justify-content:flex-end;padding:96px clamp(20px,2vw,32px) clamp(34px,3.6vw,52px) clamp(30px,4vw,56px)}
+  /* the grid: 12 columns; podcasts pair, two large picture blocks, then three */
+  .recent .recent-grid{grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(16px,1.8vw,26px)}
+  .recent-grid .rw{grid-column:span 4}
+  .recent-grid .rw:nth-child(1),.recent-grid .rw:nth-child(2){grid-column:span 6}
+  .recent-grid .rw:nth-child(1) img,.recent-grid .rw:nth-child(2) img{aspect-ratio:16/9}
+  .recent-grid .rw:nth-child(3){grid-column:span 7}
+  .recent-grid .rw:nth-child(4){grid-column:span 5}
+  /* Hopi and Rancho La Puerta: the photograph is the card, the words ride on it */
+  .recent-grid .rw:nth-child(3),.recent-grid .rw:nth-child(4){min-height:clamp(400px,34vw,480px);justify-content:flex-end;background:#1E2419;border:0}
+  .recent-grid .rw:nth-child(3) img,.recent-grid .rw:nth-child(4) img{position:absolute;inset:0;height:100%;aspect-ratio:auto}
+  .recent-grid .rw:nth-child(3)>div,.recent-grid .rw:nth-child(4)>div{flex:0 0 auto;background:linear-gradient(180deg,rgba(20,24,17,0) 0%,rgba(20,24,17,.78) 42%,rgba(20,24,17,.92) 100%);padding:clamp(70px,7vw,110px) clamp(20px,2.2vw,32px) clamp(20px,2.2vw,30px)}
+  .recent-grid .rw:nth-child(3) small,.recent-grid .rw:nth-child(4) small{position:static;align-self:flex-start;max-width:100%;margin-bottom:.3rem}
+  .recent-grid .rw:nth-child(3) h3,.recent-grid .rw:nth-child(4) h3{color:#FFFDF6;font-size:clamp(1.6rem,1.1rem + 1.5vw,2.5rem);max-width:18ch}
+  .recent-grid .rw:nth-child(3) h3::after,.recent-grid .rw:nth-child(4) h3::after{color:#F9C56B}
+  .recent-grid .rw:nth-child(3) p,.recent-grid .rw:nth-child(4) p{color:rgba(255,253,246,.9);max-width:52ch}
+}
+</style>
 <section class="recent" id="recent" data-bar="light" data-wx="warm mist" data-mist=".5">
   <div class="recent-in">
-    <p class="label reveal">Recent work</p>
-    <h2 class="reveal">Where the work has been lately.</h2>
-    <p class="recent-by reveal">Invited by the Hopi Department of Health and Human Services, 1440 Multiversity, Rancho La Puerta and Prescott College.</p>
+    <div class="recent-head">
+      <div>
+        <p class="label reveal">Recent work</p>
+        <h2 class="reveal">Where the work has been <em>lately.</em></h2>
+      </div>
+      <p class="recent-by reveal">Invited by the Hopi Department of Health and Human Services, 1440 Multiversity, Rancho La Puerta, Prescott College and Kindness Ranch.</p>
+    </div>
+    <a class="rw-hero reveal" href="/contact/#write">
+      <span class="chip"><i></i>New &middot; December 5, 2026</span>
+      <span class="sky">
+        <img class="main" src="/assets/home-v2/img/recent-kindness-ranch-profile-1200.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-profile-700.jpg 700w, /assets/home-v2/img/recent-kindness-ranch-profile-1200.jpg 1200w" sizes="(max-width:980px) 135vw, 1140px" width="1200" height="674" alt="Tony Skrelūnas in profile, speaking into a microphone on the porch at Kindness Ranch, with listeners and the desert hills behind" loading="lazy">
+      </span>
+      <span class="strip">
+        <span class="thumbs">
+          <img class="porch" src="/assets/home-v2/img/recent-kindness-ranch-600.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-600.jpg 600w, /assets/home-v2/img/recent-kindness-ranch-900.jpg 900w" sizes="(max-width:980px) 25vw, 170px" width="900" height="1040" alt="Tony Skrelūnas speaking under the porch lights at Kindness Ranch at dusk, with listeners around a long table and the desert ridges behind" loading="lazy">
+          <img src="/assets/home-v2/img/recent-kindness-ranch-gathering-wide-600.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-gathering-wide-600.jpg 600w, /assets/home-v2/img/recent-kindness-ranch-gathering-wide-900.jpg 900w" sizes="(max-width:980px) 25vw, 170px" width="900" height="505" alt="A wide view of the gathering at Kindness Ranch: guests around the long wooden table and along the porch, Tony Skrelūnas speaking at the right" loading="lazy">
+          <img src="/assets/home-v2/img/recent-kindness-ranch-gathering-sunset-600.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-gathering-sunset-600.jpg 600w, /assets/home-v2/img/recent-kindness-ranch-gathering-sunset-900.jpg 900w" sizes="(max-width:980px) 25vw, 170px" width="900" height="675" alt="The whole gathering under the porch lights at Kindness Ranch at sunset" loading="lazy">
+          <img src="/assets/home-v2/img/recent-kindness-ranch-valley-dusk-600.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-valley-dusk-600.jpg 600w, /assets/home-v2/img/recent-kindness-ranch-valley-dusk-900.jpg 900w" sizes="(max-width:980px) 25vw, 170px" width="900" height="1490" alt="The valley below Kindness Ranch at dusk" loading="lazy">
+          <img src="/assets/home-v2/img/recent-kindness-ranch-gate-sign-600.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-gate-sign-600.jpg 600w, /assets/home-v2/img/recent-kindness-ranch-gate-sign-900.jpg 900w" sizes="(max-width:980px) 25vw, 170px" alt="The Kindness Ranch sign at the gate" loading="lazy">
+          <img src="/assets/home-v2/img/recent-kindness-ranch-sculpture-600.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-sculpture-600.jpg 600w, /assets/home-v2/img/recent-kindness-ranch-sculpture-900.jpg 900w" sizes="(max-width:980px) 25vw, 170px" alt="A metal sculpture standing over the valley at Kindness Ranch" loading="lazy">
+          <img src="/assets/home-v2/img/recent-kindness-ranch-river-wide-600.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-river-wide-600.jpg 600w, /assets/home-v2/img/recent-kindness-ranch-river-wide-900.jpg 900w" sizes="(max-width:980px) 25vw, 170px" alt="The river running through the canyon near Black Canyon City, saguaros on the hills and mesas behind" loading="lazy">
+          <img src="/assets/home-v2/img/recent-kindness-ranch-river-close-600.jpg" srcset="/assets/home-v2/img/recent-kindness-ranch-river-close-600.jpg 600w, /assets/home-v2/img/recent-kindness-ranch-river-close-900.jpg 900w" sizes="(max-width:980px) 25vw, 170px" alt="The river running fast over the stones near Black Canyon City" loading="lazy">
+        </span>
+        <span class="thanks">With thanks to the guests who shared these pictures.</span>
+      </span>
+      <span class="words">
+        <small>Kindness Ranch &middot; Black Canyon City, Arizona</small>
+        <h3>A sunset recital <em>of gratitude.</em></h3>
+        <p>At the Impact Delivered Holiday Potluck we shared dinner before and after. In between, by a fire on a cool evening, I took us back to the early far messengers who travelled through this country: its springs, its hunting grounds, its roads of trade. Then we turned west and watched the sun go down with open eyes, when Mother Earth and Father Sky meet to end the day. Each person picked up a stone and walked its journey, and we breathed the stone breath and gave our thanks.</p>
+        <span class="count"><b>4 &middot; 4 &middot; 6 &middot; 4</b><span>The stone breath &middot; three rounds</span></span>
+        <span class="go">Bring the recital to your gathering <span class="arrow">→</span></span>
+      </span>
+    </a>
+    <p class="recent-more reveal">More of the work</p>
     <div class="recent-grid">
       <a class="rw reveal" href="/podcasts/"><img src="https://i.ytimg.com/vi/zFrgW6tR-kg/maxresdefault.jpg" alt="Tony Skrelūnas in a wide-brimmed hat beside the words Settle Yourself First and a copy of Stone Breath" loading="lazy"><div><small>Podcast &middot; Care More Be Better</small><h3>Settle yourself first, then pass it on</h3><p>Episode 313 with Corinna Bellizzi: it begins with a breath, and his great-grandmother&rsquo;s teaching: speak only what you want built.</p></div></a>
       <a class="rw reveal d1" href="/podcasts/"><img src="https://i.ytimg.com/vi/o6mP75RVUh0/maxresdefault.jpg" alt="The Yes! We Rise episode with Tony Skrelūnas on Stone Breath" loading="lazy"><div><small>Podcast &middot; Yes! We Rise</small><h3>Stone Breath: calm, courage and healing</h3><p>Episode 62 with Christine Gyovai: the stone breath, step by step, and the ancestral practices behind the book.</p></div></a>
