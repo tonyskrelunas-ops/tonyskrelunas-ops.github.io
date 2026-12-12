@@ -14,13 +14,13 @@ Distintas iniciativas españolas están trabajando para restaurar ecosistemas ma
 循環経済で小売はどう変わるのか。地域とともに衣・食・森の循環に取り組むエイチ・ツー・オー リテイリングの西田哲也氏を迎え、小売と生活者の新しい関係性と、循環型商業の未来を探ります。12/17（木）オンライン開催。 The post 【12/17オンライン開催】Refuturing: サーキュラーエコノミーは「小売」をどう変える？エイチ・ツ  
 <https://ideasforgood.jp/2026/12/11/refuturing-11/>
 
-**Druskininkuose atidaromi nauji Kultūros ir kongresų rūmai** — 15min Kultūra · LT  
+**Druskininkuose atidaromi nauji Kultūros ir kongresų rūmai** — LRT Kultūra · LT  
 Druskininkuose šeštadienį rengiamas iškilmingas Kultūros ir kongresų rūmų atidarymas.  
-<https://www.15min.lt/naujiena/aktualu/lietuva/druskininkuose-atidaromi-nauji-kulturos-ir-kongresu-rumai-56-2827238?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed>
+<https://www.lrt.lt/naujienos/kultura/12/3142014/druskininkuose-atidaromi-nauji-kulturos-ir-kongresu-rumai>
 
-**Gastroenterologist shares how daily habits can affect gut health, from skipping breakfast to drinking less water** — Hindustan Times Health · INDIA  
-Everyday habits like eating breakfast consistently and drinking enough water through the day helps maintain a healthy gut and support bowel movement.  
-<https://www.hindustantimes.com/lifestyle/health/gastroenterologist-shares-how-daily-habits-can-affect-gut-healthrom-skipping-breakfast-to-drinking-less-water-101796996683739.html>
+**Trekking with awe and respect** — Village Square · INDIA  
+Imagine walking through one of the most beautiful valleys in the Himalayas. Snow-covered peaks rise in the distance, mountain streams wind through forests and open meadow  
+<https://villagesquare.in/trekking-with-awe-and-respect-har-ki-dun-trek-bio-toilets/>
 
 **Taiwan democracy an ‘inspiration’: Tibetan human rights award winner** — Central Tibetan Administration · TIBET  
 – By Joseph Yeh for Focus Taiwan, 10 December 2026 Taipei, Dec. 10 (CNA) Tibetan Gyal Lo, winner of the 2026 Asia Democracy and Human Rights Award, said Thursday that he   
@@ -42,9 +42,9 @@ Desde ‘Los Peces en el Río’ hasta ‘El Ausente’, artistas como Andrés C
 Nauja aparatinė platforma – fononinė metastruktūra – mechaniškai saugo atmintį ir nuskaito ją pasitelkdama elastines bangas (virpesines bangas, sklindančias per …  
 <https://mokslolietuva.lt/2026/12/mechaninio-intelekto-kurimas-pasitelkiant-fononiniu-bangu-dinamika/>
 
-**Trekking with awe and respect** — Village Square · INDIA  
-Imagine walking through one of the most beautiful valleys in the Himalayas. Snow-covered peaks rise in the distance, mountain streams wind through forests and open meadow  
-<https://villagesquare.in/trekking-with-awe-and-respect-har-ki-dun-trek-bio-toilets/>
+**More swamp deer but fewer fawns in Manas’ growing population** — Mongabay India · INDIA  
+The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park. Its population has grown from 62 in 2017 to 174 in April 2023, according to a study   
+<https://india.mongabay.com/2026/12/more-swamp-deer-but-fewer-fawns-in-manas-growing-population/>
 
 **Tibetans celebrate 37th Dalai Lama Nobel Peace Prize anniversary** — Tibetan Review · TIBET  
 (TibetanReview.net, Dec10’26) – Exile Tibetans celebrated the 37th anniversary of the conferment of the Nobel Peace Prize on His Holiness the Dalai Lama on Dec 10 with th  
@@ -59,7 +59,9 @@ These sources gave nothing this morning. A feed that stays on this
 list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
+- **en** · running · Canadian Running — empty
 - **en** · land · Western Horseman — unreachable
+- **es** · news · Climática — unreachable
 - **lt** · news · Kauno diena — unreachable
 - **tibet** · research · — — nothing cleared the gates
 - **tibet** · culture · — — nothing cleared the gates

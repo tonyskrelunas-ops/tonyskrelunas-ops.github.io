@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T05:46:29",
+ "generated": "2026-12-12T13:41:43",
  "lead": null,
  "mine": [
   {
@@ -20,7 +20,27 @@
    "pillar": "Human Resilience",
    "dek": "Things like that are going to come at you.",
    "img": "/assets/img/journal-1211/the-play-where-fear-showed-up-1600.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/la-obra-en-la-que-aparecio-el-miedo/",
+     "title": "La obra en la que apareció el miedo",
+     "dek": "Cosas así van a venir hacia usted.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/osore-ga-sugata-wo-arawashita-shibai/",
+     "title": "恐れが姿を現した芝居",
+     "dek": "そういうものは、あなたにも向かってくる。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/pjese-kurioje-pasirode-baime/",
+     "title": "Pjesė, kurioje pasirodė baimė",
+     "dek": "Tokie dalykai ateis ir pas tave.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-patterns-i-learned-without-trying",
@@ -1755,14 +1775,6 @@
    "lane": "running"
   },
   {
-   "title": "Natasha Wodak headlines Canadian stars at The Marathon Project",
-   "url": "https://runningmagazine.ca/sections/runs-races/natasha-wodak-headlines-canadian-stars-at-the-marathon-project/",
-   "dek": "Justin Kent and Makenna Fitzgerald are joining the legend as they search for personal bests and an Olympic berth The post Natasha Wodak headlines Canadian stars at The Marathon Project…",
-   "source": "Canadian Running",
-   "date": "2026-12-11",
-   "lane": "running"
-  },
-  {
    "title": "Christmas Brunch Recipes: Three Festive Egg Dishes",
    "url": "https://www.hobbyfarms.com/three-eggciting-christmas-brunch-egg-recipes/",
    "dek": "Because No Holiday Season is Complete Without a Traditional Christmas Brunch The post Christmas Brunch Recipes: Three Festive Egg Dishes appeared first on Hobby Farms.",
@@ -1857,15 +1869,23 @@
    "source": "Trail Runner",
    "date": "2026-12-09",
    "lane": "running"
+  },
+  {
+   "title": "Homemade Eggnog: A Classic Recipe for the Holidays",
+   "url": "https://www.hobbyfarms.com/recipe-eggnog/",
+   "dek": "Learn How to Make this Classic Holiday Treat The post Homemade Eggnog: A Classic Recipe for the Holidays appeared first on Hobby Farms.",
+   "source": "Hobby Farms",
+   "date": "2026-12-10",
+   "lane": "land"
   }
  ],
  "found_es": [
   {
-   "title": "Comunidad pesquera registra la primera raya de San Blas en el Caribe guatemalteco",
-   "url": "https://www.agenciaocote.com/blog/2026/12/10/comunidad-pesquera-registra-la-primera-raya-de-san-blas-en-el-caribe-guatemalteco/",
-   "dek": "El hallazgo de una raya de San Blas en el Caribe guatemalteco amplía el conocimiento sobre una especie de aguas profundas poco estudiada. The post Comunidad pesquera registra la primera…",
+   "title": "Mi 2026 en música chilera",
+   "url": "https://www.agenciaocote.com/blog/2026/12/12/mi-2026-en-musica-chilera/",
+   "dek": "¿Qué música te acompaña durante el 2026? Edgar Zamora nos comparte su unwrapped y nos invita a inspirarnos para el 2027 The post Mi 2026 en música chilera appeared first on Agencia Ocote.",
    "source": "Agencia Ocote",
-   "date": "2026-12-10",
+   "date": "2026-12-12",
    "lane": "news"
   },
   {
@@ -1874,14 +1894,6 @@
    "dek": "Distintas iniciativas españolas están trabajando para restaurar ecosistemas marinos degradados. Sus avances muestran las posibilidades de la conservación ambiental y la necesidad de…",
    "source": "Ethic",
    "date": "2026-12-11",
-   "lane": "news"
-  },
-  {
-   "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
-   "url": "https://climatica.coop/tapa-climatica/",
-   "dek": "Esfera Climática organiza, junto al Col·legi de Periodistes de Catalunya, Climática y Covering Climate Now, una nueva edición de La Tapa Climàtica, un evento para periodistas en el que tres…",
-   "source": "Climática",
-   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1917,14 +1929,6 @@
    "lane": "culture"
   },
   {
-   "title": "Inteligencia fantasma",
-   "url": "https://www.jotdown.es/2026/12/inteligencia-fantasma/",
-   "dek": "Recientemente me he topado con el nuevo concepto de literatura orgánica, abanderado por un sello literario del Reino Unido, cuyo objetivo es garantizar la autoría exclusivamente humana de…",
-   "source": "Jot Down",
-   "date": "2026-12-08",
-   "lane": "culture"
-  },
-  {
    "title": "Álvaro de Bazán: una cita con la historia",
    "url": "https://www.zendalibros.com/alvaro-de-bazan-una-cita-con-la-historia/",
    "dek": "Lo mejor en estos casos es contar con un guía local. El nuestro fue mi tocayo Javier Santamarta, un madrileño bautizado en los Carabancheles y un sherpa de la historia española. Pero como…",
@@ -1941,6 +1945,14 @@
    "lane": "culture"
   },
   {
+   "title": "Comunidad pesquera registra la primera raya de San Blas en el Caribe guatemalteco",
+   "url": "https://www.agenciaocote.com/blog/2026/12/10/comunidad-pesquera-registra-la-primera-raya-de-san-blas-en-el-caribe-guatemalteco/",
+   "dek": "El hallazgo de una raya de San Blas en el Caribe guatemalteco amplía el conocimiento sobre una especie de aguas profundas poco estudiada. The post Comunidad pesquera registra la primera…",
+   "source": "Agencia Ocote",
+   "date": "2026-12-10",
+   "lane": "news"
+  },
+  {
    "title": "Un compromiso natural con las aguas minerales",
    "url": "https://ethic.es/naturalmente-comprometidos-con-aguas-minerales",
    "dek": "Lo que ocurre en un manantial depende en parte del paisaje que lo rodea. La nueva memoria de sostenibilidad de la Asociación de Aguas Minerales de España (ANEABE) parte de ese vínculo y…",
@@ -1949,12 +1961,20 @@
    "lane": "news"
   },
   {
-   "title": "Pablo Izquierdo, coordinador de Ecoinsomnes: «No podemos rendirnos al desánimo, no es momento de bajar los brazos»",
-   "url": "https://climatica.coop/entrevista-pablo-izquierdo-ecoinsomnes/",
-   "dek": "El neurocientífico y especialista en comunicación de salud y medioambiente presenta su primer libro, 'Rebrotar', un ensayo en el que dibuja –de la mano de la regeneración de la naturaleza–…",
-   "source": "Climática",
-   "date": "2026-12-04",
+   "title": "Tingo María: Monitorean el caudal del río Huallaga ante posibles crecidas asociadas al Fenómeno El Niño",
+   "url": "https://inforegion.pe/tingo-maria-monitorean-el-caudal-del-rio-huallaga-ante-posibles-crecidas-asociadas-al-fenomeno-el-nino/",
+   "dek": "Especialistas de la Dirección Zonal 10 del Servicio Nacional de Meteorología e H... La entrada Tingo María: Monitorean el caudal del río Huallaga ante posibles crecidas asociadas al…",
+   "source": "Inforegión",
+   "date": "2026-12-10",
    "lane": "news"
+  },
+  {
+   "title": "Augusto Beltrán será el nuevo presidente ejecutivo de Fedegan tras la salida de Lafaurie",
+   "url": "https://www.agronegocios.co/agricultura/augusto-beltran-sera-el-nuevo-presidente-ejecutivo-de-fedegan-tras-la-salida-de-lafaurie-4545119",
+   "dek": "El hasta ahora secretario técnico del Fondo de Estabilización de Precios, FEP, reemplazará a José Félix Lafaurie tras 22 años al frente del gremio ganadero",
+   "source": "Agronegocios",
+   "date": "2026-12-11",
+   "lane": "land"
   }
  ],
  "found_ja": [
@@ -2033,11 +2053,11 @@
  ],
  "found_lt": [
   {
-   "title": "Mt 17, 10–13: „Elijas jau buvo atėjęs, bet jie jo nepažino“",
-   "url": "https://www.bernardinai.lt/mt-17-10-13-elijas-jau-buvo-atejes-bet-jie-jo-nepazino-7/",
-   "dek": "Besileidžiant nuo kalno, Jėzaus mokiniai paklausė: „Kodėl Rašto aiškintojai sako, jog pirmiau turįs ateiti Elijas?“ Jis atsakė: „Tiesa, Elijas turi ateiti ir viską atitaisyti. Bet aš jums…",
+   "title": "„Pranašas, įkvėpęs ukrainiečių tautą svajoti apie nepriklausomybę“: Vilniuje pristatyta T. Ševčenkos kūrybos paroda",
+   "url": "https://www.bernardinai.lt/pranasas-ikvepes-ukrainieciu-tauta-svajoti-apie-nepriklausomybe-vilniuje-pristatyta-t-sevcenkos-kurybos-paroda/",
+   "dek": "Gruodžio 8 dieną Vilniaus paveikslų galerijoje duris atvėrė paroda „Laisvės šešėliai: Taraso Ševčenkos kūryba“, kviečianti iš arčiau pažinti vieną iškiliausių Ukrainos kultūros asmenybių –…",
    "source": "Bernardinai",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "lane": "news"
   },
   {
@@ -2073,28 +2093,20 @@
    "lane": "culture"
   },
   {
-   "title": "Druskininkuose atidaromi nauji Kultūros ir kongresų rūmai",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/druskininkuose-atidaromi-nauji-kulturos-ir-kongresu-rumai-56-2827238?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Druskininkuose šeštadienį rengiamas iškilmingas Kultūros ir kongresų rūmų atidarymas.",
+   "title": "Vievyje – neįprastas įvykis: gyventojas rado į jo tvorą įvažiavusį automobilį – vairuotojas buvo dingęs",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/vievyje-neiprastas-ivykis-gyventojas-rado-i-jo-tvora-ivaziavusi-automobili-vairuotojas-buvo-dinges-59-2827430?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Šeštadienį ryte Vievio gyventojas pamatė netikėtą vaizdą – į jo namo tvorą įvažiavusį sportinį „Audi RS7“ automobilį, kuriame nebuvo nei vairuotojo, nei keleivių.",
    "source": "15min Kultūra",
    "date": "2026-12-12",
    "lane": "culture"
   },
   {
-   "title": "Druskininkuose – nauji kultūros ir kongresų rūmai: kainavo per 40 mln. eurų",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3141454/druskininkuose-nauji-kulturos-ir-kongresu-rumai-kainavo-per-40-mln-euru",
-   "dek": "Druskininkuose – nauji kultūros ir kongresų rūmai, pradėti statyti prieš 7-erius metus.",
+   "title": "Druskininkuose atidaromi nauji Kultūros ir kongresų rūmai",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3142014/druskininkuose-atidaromi-nauji-kulturos-ir-kongresu-rumai",
+   "dek": "Druskininkuose šeštadienį rengiamas iškilmingas Kultūros ir kongresų rūmų atidarymas.",
    "source": "LRT Kultūra",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "lane": "culture"
-  },
-  {
-   "title": "„Kas myli – budi“. Leonas XIV apie išnaudojimo prevenciją pašvęstajame gyvenime",
-   "url": "https://www.bernardinai.lt/kas-myli-budi-leonas-xiv-apie-isnaudojimo-prevencija-pasvestajame-gyvenime/",
-   "dek": "Dalyvavo daugiau kaip 350 asmenų, atstovaujančių vienuolijoms, vyskupų ir ekspertų.",
-   "source": "Bernardinai",
-   "date": "2026-12-11",
-   "lane": "news"
   },
   {
    "title": "Mechaninio intelekto kūrimas pasitelkiant fononinių bangų dinamiką",
@@ -2127,6 +2139,14 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-12-10",
    "lane": "culture"
+  },
+  {
+   "title": "Latvijoje demaskuota sukčių pinigus gabenusi grupė: tarp sulaikytųjų – motina su 16-mete dukra",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/latvijoje-demaskuota-sukciu-pinigus-gabenusi-grupe-tarp-sulaikytuju-motina-su-16-mete-dukra-59-2827146?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Latvijos policija atskleidė dvi telefoninių sukčių schemas, per kurias iš gyventojų išviliotos dešimtys tūkstančių eurų. Per pastarąsias savaites Rygoje sulaikyti septyni įtariami sukčių…",
+   "source": "15min Kultūra",
+   "date": "2026-12-12",
+   "lane": "culture"
   }
  ],
  "found_india": [
@@ -2147,11 +2167,11 @@
    "lane": "news"
   },
   {
-   "title": "Gastroenterologist shares how daily habits can affect gut health, from skipping breakfast to drinking less water",
-   "url": "https://www.hindustantimes.com/lifestyle/health/gastroenterologist-shares-how-daily-habits-can-affect-gut-healthrom-skipping-breakfast-to-drinking-less-water-101796996683739.html",
-   "dek": "Everyday habits like eating breakfast consistently and drinking enough water through the day helps maintain a healthy gut and support bowel movement.",
+   "title": "Cardiologist shares New Year fitness plan that actually lasts: It starts with just 10-15 minutes",
+   "url": "https://www.hindustantimes.com/lifestyle/health/cardiologist-shares-new-year-fitness-plan-that-actually-lasts-it-starts-with-just-10-15-minutes-101797069411409.html",
+   "dek": "Your New Year workout will probably be too intense. A cardiologist says start with just 10-15 minutes a day — walk, cycle, swim — and build up slowly.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "lane": "running"
   },
   {
