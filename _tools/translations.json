@@ -758,5 +758,25 @@
    "dek": "Mes galvojame apie kartas, kurios bus toli kely: kaip jos išgyvens, išgis, pasakos istorijas ir perduos žinias.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "the-play-where-fear-showed-up": {
+  "es": {
+   "href": "/es/la-obra-en-la-que-aparecio-el-miedo/",
+   "title": "La obra en la que apareció el miedo",
+   "dek": "Cosas así van a venir hacia usted.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/osore-ga-sugata-wo-arawashita-shibai/",
+   "title": "恐れが姿を現した芝居",
+   "dek": "そういうものは、あなたにも向かってくる。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/pjese-kurioje-pasirode-baime/",
+   "title": "Pjesė, kurioje pasirodė baimė",
+   "dek": "Tokie dalykai ateis ir pas tave.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
