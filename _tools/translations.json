@@ -778,5 +778,25 @@
    "dek": "Tokie dalykai ateis ir pas tave.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "a-prayer-at-every-river": {
+  "es": {
+   "href": "/es/una-oracion-en-cada-rio/",
+   "title": "Una oración en cada río",
+   "dek": "Cada vez que cruzamos el río, hay una oración.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/subete-no-kawa-ni-inori/",
+   "title": "すべての川に祈りがある",
+   "dek": "川を渡るたびに、そこには祈りがある。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/malda-prie-kiekvienos-upes/",
+   "title": "Malda prie kiekvienos upės",
+   "dek": "Kaskart kirsdami upę, sukalbame maldą.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
