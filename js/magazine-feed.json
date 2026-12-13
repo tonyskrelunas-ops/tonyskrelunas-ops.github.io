@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T04:18:54",
+ "generated": "2026-12-13T13:42:23",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "Every time we cross the river, there's a prayer.",
    "img": "/assets/img/journal-1211/a-prayer-at-every-river-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/una-oracion-en-cada-rio/",
+     "title": "Una oración en cada río",
+     "dek": "Cada vez que cruzamos el río, hay una oración.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/subete-no-kawa-ni-inori/",
+     "title": "すべての川に祈りがある",
+     "dek": "川を渡るたびに、そこには祈りがある。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/malda-prie-kiekvienos-upes/",
+     "title": "Malda prie kiekvienos upės",
+     "dek": "Kaskart kirsdami upę, sukalbame maldą.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-play-where-fear-showed-up",
@@ -1775,14 +1795,6 @@
    "lane": "running"
   },
   {
-   "title": "Natasha Wodak headlines Canadian stars at The Marathon Project",
-   "url": "https://runningmagazine.ca/sections/runs-races/natasha-wodak-headlines-canadian-stars-at-the-marathon-project/",
-   "dek": "Justin Kent and Makenna Fitzgerald are joining the legend as they search for personal bests and an Olympic berth The post Natasha Wodak headlines Canadian stars at The Marathon Project…",
-   "source": "Canadian Running",
-   "date": "2026-12-11",
-   "lane": "running"
-  },
-  {
    "title": "Christmas Brunch Recipes: Three Festive Egg Dishes",
    "url": "https://www.hobbyfarms.com/three-eggciting-christmas-brunch-egg-recipes/",
    "dek": "Because No Holiday Season is Complete Without a Traditional Christmas Brunch The post Christmas Brunch Recipes: Three Festive Egg Dishes appeared first on Hobby Farms.",
@@ -1877,6 +1889,14 @@
    "source": "Trail Runner",
    "date": "2026-12-09",
    "lane": "running"
+  },
+  {
+   "title": "Homemade Eggnog: A Classic Recipe for the Holidays",
+   "url": "https://www.hobbyfarms.com/recipe-eggnog/",
+   "dek": "Learn How to Make this Classic Holiday Treat The post Homemade Eggnog: A Classic Recipe for the Holidays appeared first on Hobby Farms.",
+   "source": "Hobby Farms",
+   "date": "2026-12-10",
+   "lane": "land"
   }
  ],
  "found_es": [
@@ -1894,14 +1914,6 @@
    "dek": "Distintas iniciativas españolas están trabajando para restaurar ecosistemas marinos degradados. Sus avances muestran las posibilidades de la conservación ambiental y la necesidad de…",
    "source": "Ethic",
    "date": "2026-12-11",
-   "lane": "news"
-  },
-  {
-   "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
-   "url": "https://climatica.coop/tapa-climatica/",
-   "dek": "Esfera Climática organiza, junto al Col·legi de Periodistes de Catalunya, Climática y Covering Climate Now, una nueva edición de La Tapa Climàtica, un evento para periodistas en el que tres…",
-   "source": "Climática",
-   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -1969,12 +1981,20 @@
    "lane": "news"
   },
   {
-   "title": "Pablo Izquierdo, coordinador de Ecoinsomnes: «No podemos rendirnos al desánimo, no es momento de bajar los brazos»",
-   "url": "https://climatica.coop/entrevista-pablo-izquierdo-ecoinsomnes/",
-   "dek": "El neurocientífico y especialista en comunicación de salud y medioambiente presenta su primer libro, 'Rebrotar', un ensayo en el que dibuja –de la mano de la regeneración de la naturaleza–…",
-   "source": "Climática",
-   "date": "2026-12-04",
+   "title": "Tingo María: Monitorean el caudal del río Huallaga ante posibles crecidas asociadas al Fenómeno El Niño",
+   "url": "https://inforegion.pe/tingo-maria-monitorean-el-caudal-del-rio-huallaga-ante-posibles-crecidas-asociadas-al-fenomeno-el-nino/",
+   "dek": "Especialistas de la Dirección Zonal 10 del Servicio Nacional de Meteorología e H... La entrada Tingo María: Monitorean el caudal del río Huallaga ante posibles crecidas asociadas al…",
+   "source": "Inforegión",
+   "date": "2026-12-10",
    "lane": "news"
+  },
+  {
+   "title": "Augusto Beltrán será el nuevo presidente ejecutivo de Fedegan tras la salida de Lafaurie",
+   "url": "https://www.agronegocios.co/agricultura/augusto-beltran-sera-el-nuevo-presidente-ejecutivo-de-fedegan-tras-la-salida-de-lafaurie-4545119",
+   "dek": "El hasta ahora secretario técnico del Fondo de Estabilización de Precios, FEP, reemplazará a José Félix Lafaurie tras 22 años al frente del gremio ganadero",
+   "source": "Agronegocios",
+   "date": "2026-12-11",
+   "lane": "land"
   }
  ],
  "found_ja": [
@@ -1995,14 +2015,6 @@
    "lane": "news"
   },
   {
-   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
-   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
-   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
-   "source": "ソトコト",
-   "date": "2026-12-08",
-   "lane": "news"
-  },
-  {
    "title": "「農業は稼げるに違いない」と、中古耕運機１台で脱サラ就農。収入2.5倍の転機と、観光農園として目指す先",
    "url": "https://agri.mynavi.jp/2026_12_13_629300/",
    "dek": "大阪府岸和田市にある人気の道の駅「愛彩（あいさい）ランド」。このすぐ近くに、昨年オープンした「岸和田ブルーベリーパーク」はある。2018年の台風被害を受け、雑木林のようになっていたみかん農園が、2年がかりでブルーベリー農園へと生まれ変わった場所だ。…",
@@ -2016,6 +2028,14 @@
    "dek": "東京のアンテナショップは各地の特色を競い合う地方自治体のパビリオンとして進化を続けている。日本の食の原点であるコメと、そのコメから生まれる日本酒を存分に楽しめる体験型の店も登場。「銀座・新潟情報館 THE NIIGATA」はその筆頭だ。富山県と山形県飯豊町を加えた3店を紹介する。",
    "source": "Nippon.com",
    "date": "2026-12-09",
+   "lane": "culture"
+  },
+  {
+   "title": "再生樹脂99%で蘇る、1970年に発表されたイームズの名作チェア。",
+   "url": "https://casabrutus.com/categories/design/497789",
+   "dek": "1970年に発表されたチャールズ＆レイ・イームズの《EC-127》が復刻。",
+   "source": "Casa Brutus",
+   "date": "2026-12-13",
    "lane": "culture"
   },
   {
@@ -2053,11 +2073,11 @@
  ],
  "found_lt": [
   {
-   "title": "Drąsa džiaugtis",
-   "url": "https://www.bernardinai.lt/drasa-dziaugtis/",
-   "dek": "Priešpaskutinis advento sekmadienis Romos rito tradicijoje vadinamas džiaugsminguoju (lot. Gaudete), sekant Mišių įžangos antifona „Visuomet džiaukitės Viešpatyje! Ir vėl kartoju…",
+   "title": "„Viešpaties angelas“. Esame sukurti gyvenimui ir gėriui",
+   "url": "https://www.bernardinai.lt/viespaties-angelas-esame-sukurti-gyvenimui-ir-geriui/",
+   "dek": "„Šiandien, trečiąjį Advento sekmadienį, vadinamą ‚Gaudete‘ (‚Džiaukitės!‘) (žr.",
    "source": "Bernardinai",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "lane": "news"
   },
   {
@@ -2077,11 +2097,11 @@
    "lane": "animals"
   },
   {
-   "title": "Dar vienas atgimimas Vytauto parke: atvertos istorinio kurhauzo durys",
-   "url": "https://kaunaspilnas.lt/dar-vienas-atgimimas-vytauto-parke-atvertos-istorinio-kurhauzo-durys/",
-   "dek": "Kauno Miko Petrausko scenos menų mokyklą papildė dar vienas padalinys. Perkūno alėjoje po rekonstrukcijos iškilmingai atidarytas antrąjį šimtmetį skaičiuojantis istorinis kurhauzas. Kiek…",
+   "title": "Savaitė Kaune: modernizmas, Fluxus ir radijo bangos (renginiai gruodžio 14–17 d.)",
+   "url": "https://kaunaspilnas.lt/savaite-kaune-modernizmas-fluxus-ir-radijo-bangos-renginiai-gruodzio-14-17-d/",
+   "dek": "PIRMADIENIS, 12 14 📚 Knygų paroda iš Vytauto Skuodžio kolekcijos, 10:00Kauno apskrities viešoji Ąžuolyno biblioteka, K. Donelaičio g. 8 Parodoje – knygos iš Vytauto Skuodžio (1929–2016)…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-11",
+   "date": "2026-12-13",
    "lane": "culture"
   },
   {
@@ -2093,17 +2113,9 @@
    "lane": "culture"
   },
   {
-   "title": "Pasižvalgykite: į Klaipėdą sugrįžo jau tradicinis „Žibinto turgus“",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/pasizvalgykite-i-klaipeda-sugrizo-jau-tradicinis-zibinto-turgus-56-2827558?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Jei dar nespėjote pasirūpinti kalėdinėmis dovanomis – ne bėda, nes į Klaipėdą sugrįžo jau tradicija tapęs Žibinto turgus. Po HOFO angaro stogu susivienija kūrėjai, menininkai, smulkių…",
-   "source": "15min Kultūra",
-   "date": "2026-12-12",
-   "lane": "culture"
-  },
-  {
-   "title": "Patricija Tilvikaitė. Knygų dovanų gidas mažai skaitantiems: 6 rekomendacijos",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3141262/patricija-tilvikaite-knygu-dovanu-gidas-mazai-skaitantiems-6-rekomendacijos",
-   "dek": "Esu įsitikinusi: knygą padovanoti galima kiekvienam. Net tiems, kurie paskutinį kartą skaitė verčiami lietuvių kalbos mokytojos ar mamos. Ir ne tik nuoširdžiai tuo tikiu, bet ir nuolat…",
+   "title": "Druskininkuose atidaromi nauji Kultūros ir kongresų rūmai",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3142014/druskininkuose-atidaromi-nauji-kulturos-ir-kongresu-rumai",
+   "dek": "Druskininkuose šeštadienį rengiamas iškilmingas Kultūros ir kongresų rūmų atidarymas.",
    "source": "LRT Kultūra",
    "date": "2026-12-12",
    "lane": "culture"
@@ -2125,11 +2137,11 @@
    "lane": "animals"
   },
   {
-   "title": "Sekmadienį Kauno rotušė virs klausymosi sale: laukia trijų valandų performansas ir nemokamas parodos lankymas",
-   "url": "https://kaunaspilnas.lt/sekmadieni-kauno-rotuse-virs-klausymosi-sale-laukia-triju-valandu-performansas-ir-nemokamas-parodos-lankymas/",
-   "dek": "Šį sekmadienį, gruodžio 13 d., Kauno rotušėje visą dieną bus galima lankytis nemokamai ir apžiūrėti ką tik atidarytą Kauno miesto muziejaus (KMM) parodą „Radijo kalnas“, skirtą Lietuvos…",
+   "title": "Nauja tinklalaidė – apie vaizdų perteklių, išnykstančius fotoalbumus ir „ateivio“ žvilgsnį į Kauną",
+   "url": "https://kaunaspilnas.lt/nauja-tinklalaide-apie-vaizdu-pertekliu-isnykstancius-fotoalbumus-ir-ateivio-zvilgsni-i-kauna/",
+   "dek": "Pokalbių klubas „Kaunas pilnas“ švenčia pusmetį. Naujausiame, jau 12-ame epizode žurnalistė Monika Balčiauskaitė kalbasi su dviem kūrėjomis, žurnalo bendradarbėmis, kurių kasdienybė sukasi…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-11",
+   "date": "2026-12-13",
    "lane": "culture"
   },
   {
@@ -2141,19 +2153,27 @@
    "lane": "culture"
   },
   {
-   "title": "Japonijoje apraudota interneto numylėtinės beždžionėlės Punch mirtis",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/japonijoje-apraudota-interneto-numyletines-bezdzioneles-punch-mirtis-57-2827530?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Šimtai gerbėjų šeštadienį susirinko viename Japonijos zoologijos sode, kad ašaromis apverktų netikėtą beždžionėlės Punch (Pančo) mirtį – šis jauniklis, ieškojęs draugystės ir glaudęs prie…",
-   "source": "15min Kultūra",
-   "date": "2026-12-12",
+   "title": "Druskininkuose – nauji kultūros ir kongresų rūmai: kainavo per 40 mln. eurų",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3141454/druskininkuose-nauji-kulturos-ir-kongresu-rumai-kainavo-per-40-mln-euru",
+   "dek": "Druskininkuose – nauji kultūros ir kongresų rūmai, pradėti statyti prieš 7-erius metus.",
+   "source": "LRT Kultūra",
+   "date": "2026-12-11",
    "lane": "culture"
+  },
+  {
+   "title": "„Nobelio premijos laureatai – monetose ir banknotuose“: FTMC atidaryta išskirtinė prof. E. Norkaus kolekcijos paroda",
+   "url": "https://mokslolietuva.lt/2026/12/nobelio-premijos-laureatai-monetose-ir-banknotuose-ftmc-atidaryta-isskirtine-prof-e-norkaus-kolekcijos-paroda/",
+   "dek": "Gruodžio 10-ąją, dieną, kai pasaulyje tradiciškai teikiamos Nobelio premijos, Fizinių ir technologijos mokslų centre (FTMC) atidaryta paroda „Nobelio premijos laureatai …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-11",
+   "lane": "research"
   }
  ],
  "found_india": [
   {
-   "title": "You Don’t Need a Garden to Grow Strawberries: Uttarakhand Gardener Shares Her Simple Grow Bag Method",
-   "url": "https://thebetterindia.com/gardening/how-to-grow-strawberries-at-home-in-grow-bags-12899039",
-   "dek": "When Shalini Kapruwan first started growing strawberries at home in Uttarakhand, she planted them directly in the ground. Throughout the growing season, she harvested basketfuls of the…",
+   "title": "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall",
+   "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
+   "dek": "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species. 52 stories. 52 reasons to protect India’s wildlife. One species at a time, the series explores…",
    "source": "The Better India",
    "date": "2026-12-13",
    "lane": "news"
@@ -2199,19 +2219,11 @@
    "lane": "culture"
   },
   {
-   "title": "Farming Is Where The Fortunes Of Civilisations Lie",
-   "url": "https://madrascourier.com/environment/farming-is-where-the-fortunes-of-civilisations-lie/?utm_source=rss&utm_medium=rss&utm_campaign=farming-is-where-the-fortunes-of-civilisations-lie",
-   "dek": "Agriculture's greatest promise resides in its capacity to reconcile the pursuit of wealth with the preservation of life. The post Farming Is Where The Fortunes Of Civilisations Lie first…",
-   "source": "Madras Courier",
-   "date": "2026-12-08",
-   "lane": "culture"
-  },
-  {
-   "title": "From Crossing the Himalayas to Finding Food: How Migratory Birds Spend Their Winters in India",
-   "url": "https://thebetterindia.com/web-stories/wildlife/why-migratory-birds-come-to-india-in-winter-wetlands-12900131",
-   "dek": "",
+   "title": "You Don’t Need a Garden to Grow Strawberries: Uttarakhand Gardener Shares Her Simple Grow Bag Method",
+   "url": "https://thebetterindia.com/gardening/how-to-grow-strawberries-at-home-in-grow-bags-12899039",
+   "dek": "When Shalini Kapruwan first started growing strawberries at home in Uttarakhand, she planted them directly in the ground. Throughout the growing season, she harvested basketfuls of the…",
    "source": "The Better India",
-   "date": "2026-12-12",
+   "date": "2026-12-13",
    "lane": "news"
   },
   {
@@ -2221,6 +2233,14 @@
    "source": "Village Square",
    "date": "2026-12-07",
    "lane": "news"
+  },
+  {
+   "title": "Cardiologist shares New Year fitness plan that actually lasts: It starts with just 10-15 minutes",
+   "url": "https://www.hindustantimes.com/lifestyle/health/cardiologist-shares-new-year-fitness-plan-that-actually-lasts-it-starts-with-just-10-15-minutes-101797069411409.html",
+   "dek": "Your New Year workout will probably be too intense. A cardiologist says start with just 10-15 minutes a day — walk, cycle, swim — and build up slowly.",
+   "source": "Hindustan Times Health",
+   "date": "2026-12-12",
+   "lane": "running"
   }
  ],
  "found_tibet": [
