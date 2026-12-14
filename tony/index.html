@@ -8,7 +8,8 @@
 <meta name="theme-color" content="#FAF6EC">
 <meta property="og:title" content="Tony Skrelūnas">
 <meta property="og:description" content="Save my contact, and breathe the Stone Breath with me.">
-<meta property="og:image" content="https://tribeawaken.com/tony/media/og-1200x630.jpg">
+<meta property="og:image" content="https://tribeawaken.com/tony/media/og-1200x630.jpg?v=1213">
+<meta property="og:image:alt" content="Tony Skrelūnas in Central Park, New York">
 <meta property="og:url" content="https://tribeawaken.com/tony/">
 <link rel="icon" href="/favicon.svg">
 <style>
@@ -18,7 +19,7 @@ html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--cream);color:var(--ink);font-family:Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;font-size:18px;line-height:1.55}
 a{color:inherit}
 .wrap{max-width:540px;margin:0 auto}
-.hero{position:relative;margin:0;aspect-ratio:4/5;overflow:hidden;background:#2b2a26}
+.hero{position:relative;margin:0;aspect-ratio:4/3;overflow:hidden;background:#2b2a26}
 .hero img{width:100%;height:100%;object-fit:cover;display:block}
 .who{padding:26px 22px 6px}
 h1{font-weight:400;font-size:38px;line-height:1.05;letter-spacing:-.01em;margin:0}
@@ -55,12 +56,19 @@ h1{font-weight:400;font-size:38px;line-height:1.05;letter-spacing:-.01em;margin:
 .links .k{display:block;font-size:20px}
 .links .d{display:block;font-size:15px;color:var(--soft);margin-top:2px}
 .foot{padding:22px 22px 44px;color:var(--soft);font-size:14px}
+.filmbtn{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:18px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
+.filmbtn i{flex:0 0 auto;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--ink)}
+.filmbtn i svg{width:18px;height:18px;fill:var(--ink);margin-left:3px}
+.film{padding:0 0 20px}
+.film video{display:block;width:100%;max-width:300px;height:auto;aspect-ratio:9/16;margin:0 auto;border-radius:6px;background:#111}
 @media (min-width:700px){.wrap{padding-top:28px}.hero{border-radius:6px}}
 </style>
 </head>
 <body>
 <main class="wrap">
-  <figure class="hero"><img src="media/tony-at-the-water-640x800.jpg" srcset="media/tony-at-the-water-640x800.jpg 640w, media/tony-at-the-water-1200x1500.jpg 1200w" sizes="(min-width:540px) 540px, 100vw" width="640" height="800" alt="Tony at the water's edge, holding river stones in his open hands"></figure>
+  <!-- 12/13/2026 evening, Tony: "Change the photo", "This replaces at the same location the old one", and his rule: "I never want to be the one
+       that just takes over the photo". The whole Central Park photo, uncropped, where the photo at the water was. -->
+  <figure class="hero"><img src="media/tony-central-park-640x480.jpg" srcset="media/tony-central-park-640x480.jpg 640w, media/tony-central-park-1200x900.jpg 1200w" sizes="(min-width:540px) 540px, 100vw" width="640" height="480" alt="Tony in Central Park, New York: the city skyline over the lake and the reeds"></figure>
   <section class="who">
     <h1>Tony Skrelūnas</h1>
     <p class="title">MBA, PhD Candidate</p>
@@ -94,7 +102,8 @@ h1{font-weight:400;font-size:38px;line-height:1.05;letter-spacing:-.01em;margin:
     <p class="close" id="close">Settle yourself first, then do the work.</p>
   </section>
   <ul class="links">
-    <li><a href="https://ancestralpeaks.com/stone/"><span class="k">The thirty-second film</span><span class="d">The stone and the breath, in my own words</span></a></li>
+    <li class="filmli"><button class="filmbtn" id="filmBtn" type="button" aria-controls="film" aria-expanded="false"><span><span class="k">The thirty-second film</span><span class="d">The stone and the breath, in my own words</span></span><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></i></button>
+      <div class="film" id="film" hidden><video id="filmV" controls playsinline preload="none" poster="media/stone-film-poster-540x960.jpg" width="540" height="960"></video></div></li>
     <li><a href="https://ancestralwatch.com"><span class="k">The books</span><span class="d">The Ancestral Watch, at ancestralwatch.com</span></a></li>
     <li><a href="https://ancestralpeaks.com"><span class="k">The practice</span><span class="d">Ancestral Peaks. Two sessions free with your name and email</span></a></li>
     <li><a href="https://tribeawaken.com"><span class="k">TribeAwaken</span><span class="d">Talks, retreats and the Abundance Mindset Magazine</span></a></li>
@@ -102,6 +111,18 @@ h1{font-weight:400;font-size:38px;line-height:1.05;letter-spacing:-.01em;margin:
   <p class="foot">Flagstaff, Arizona</p>
 </main>
 <script>
+/* the thirty-second film: tap the line, it opens here and plays (Safari streams it itself; other browsers load the stream player first) */
+(function(){
+  var b=document.getElementById('filmBtn'),box=document.getElementById('film'),v=document.getElementById('filmV'),ready=false;
+  var SRC='https://members.ancestralpeaks.com/p/films/the-new-form-of-the-stone-33s/master.m3u8';
+  function load(cb){if(ready)return cb();ready=true;
+    if(v.canPlayType('application/vnd.apple.mpegurl')){v.src=SRC;return cb();}
+    var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/hls.js/1.5.13/hls.min.js';
+    s.onload=function(){if(window.Hls&&Hls.isSupported()){var h=new Hls();h.loadSource(SRC);h.attachMedia(v);}else v.src=SRC;cb();};
+    s.onerror=function(){v.src=SRC;cb();};document.head.appendChild(s);}
+  b.addEventListener('click',function(){var open=box.hidden;box.hidden=!open;b.setAttribute('aria-expanded',String(open));
+    if(open)load(function(){var p=v.play();if(p&&p.catch)p.catch(function(){});});else v.pause();});
+})();
 (function(){
   var C=100,R=70,dot=document.getElementById('dot'),rb=document.getElementById('rb'),
       st=document.getElementById('step'),ct=document.getElementById('count'),go=document.getElementById('go'),
