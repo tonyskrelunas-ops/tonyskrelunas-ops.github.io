@@ -798,5 +798,25 @@
    "dek": "Kaskart kirsdami upę, sukalbame maldą.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "where-hope-was-built-this-week": {
+  "es": {
+   "href": "/es/donde-se-construyo-esperanza-esta-semana/",
+   "title": "Dónde se construyó esperanza esta semana",
+   "dek": "Las noticias llevan la alarma. Los mensajeros lejanos llevan lo que necesitamos. Nueve lugares donde la gente protegió esta semana un manantial, una semilla, un bosque o una lengua.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/konshu-kibou-ga-kizukareta-basho/",
+   "title": "今週、希望が築かれた場所",
+   "dek": "ニュースは警鐘を運ぶ。遠い使者は、私たちに必要なものを運ぶ。今週、人びとが泉、種、森、言語を守った九つの場所。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/kur-si-savaite-buvo-statoma-viltis/",
+   "title": "Kur šią savaitę buvo statoma viltis",
+   "dek": "Naujienos neša aliarmą. Tolimieji pasiuntiniai neša tai, ko mums reikia. Devynios vietos, kur žmonės šią savaitę saugojo šaltinį, sėklą, mišką ar kalbą.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
