@@ -56,6 +56,14 @@ h1{font-weight:400;font-size:38px;line-height:1.05;letter-spacing:-.01em;margin:
 .links .k{display:block;font-size:20px}
 .links .d{display:block;font-size:15px;color:var(--soft);margin-top:2px}
 .foot{padding:22px 22px 44px;color:var(--soft);font-size:14px}
+.welcome{display:block;margin:20px 22px 0;text-decoration:none;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--paper)}
+.wpic{position:relative;display:block}
+.wpic img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.wpic i{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:grid;place-items:center;width:58px;height:58px;border-radius:50%;background:rgba(250,246,236,.92);box-shadow:0 4px 18px rgba(0,0,0,.25)}
+.wpic i svg{width:22px;height:22px;fill:var(--ink);margin-left:4px}
+.wtxt{display:block;padding:14px 16px 16px}
+.wk{display:block;font-size:20px}
+.wd{display:block;font-size:15px;color:var(--soft);margin-top:3px}
 .filmbtn{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:18px 0;border:0;background:none;color:inherit;font:inherit;text-align:left;cursor:pointer}
 .filmbtn i{flex:0 0 auto;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid var(--ink)}
 .filmbtn i svg{width:18px;height:18px;fill:var(--ink);margin-left:3px}
@@ -78,6 +86,11 @@ h1{font-weight:400;font-size:38px;line-height:1.05;letter-spacing:-.01em;margin:
     <a class="btn" href="tel:+19288530048">Call</a>
     <a class="btn" href="mailto:tony.tribeawaken@gmail.com">Email</a>
   </nav>
+  <!-- 12/13/2026, Tony: "Also add link to welcome page earlier on" -->
+  <a class="welcome" href="https://ancestralpeaks.com/welcome/">
+    <span class="wpic"><img src="media/welcome-poster-640x360.jpg" width="640" height="360" alt="A small boat crossing open water"><i aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></svg></i></span>
+    <span class="wtxt"><span class="wk">The welcome film</span><span class="wd">Five minutes: who the far messengers were, what we can learn from them today, and the rooms inside Ancestral Peaks</span></span>
+  </a>
   <section class="photos" aria-label="Photographs">
     <h2>Photographs</h2>
     <p>Tap any photo for the full size, for programs and introductions.</p>
