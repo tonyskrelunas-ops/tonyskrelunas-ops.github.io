@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T03:43:57",
+ "generated": "2026-12-14T13:42:24",
  "lead": null,
  "mine": [
   {
@@ -770,7 +770,27 @@
    "pillar": "Human Resilience",
    "dek": "The news carries the alarm. The far messengers carry what we need. Nine places where people protected a spring, a seed, a forest or a language this week.",
    "img": "/assets/img/where-hope-was-built-this-week.jpg",
-   "art": "/assets/art/dine-hogan.svg"
+   "art": "/assets/art/dine-hogan.svg",
+   "tr": {
+    "es": {
+     "href": "/es/donde-se-construyo-esperanza-esta-semana/",
+     "title": "Dónde se construyó esperanza esta semana",
+     "dek": "Las noticias llevan la alarma. Los mensajeros lejanos llevan lo que necesitamos. Nueve lugares donde la gente protegió esta semana un manantial, una semilla, un bosque o una lengua.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/konshu-kibou-ga-kizukareta-basho/",
+     "title": "今週、希望が築かれた場所",
+     "dek": "ニュースは警鐘を運ぶ。遠い使者は、私たちに必要なものを運ぶ。今週、人びとが泉、種、森、言語を守った九つの場所。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/kur-si-savaite-buvo-statoma-viltis/",
+     "title": "Kur šią savaitę buvo statoma viltis",
+     "dek": "Naujienos neša aliarmą. Tolimieji pasiuntiniai neša tai, ko mums reikia. Devynios vietos, kur žmonės šią savaitę saugojo šaltinį, sėklą, mišką ar kalbą.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "why-i-call-the-sheep-camp-a-retreat",
@@ -1763,11 +1783,11 @@
    "lane": "news"
   },
   {
-   "title": "How Seahorses Came Home to the Gulf of Naples",
-   "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
-   "dek": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something…",
+   "title": "Why Teachers Are Bringing Food Into Classrooms",
+   "url": "https://reasonstobecheerful.world/why-teachers-are-bringing-food-into-classrooms/",
+   "dek": "Last year, when Samuel Hill was a junior in high school, he tried Quorn, a meat substitute made from fungus, for the first time. Ordinarily, the Chicago teenager says, he’s not a mushroom…",
    "source": "Reasons to be Cheerful",
-   "date": "2026-12-03",
+   "date": "2026-12-14",
    "lane": "news"
   },
   {
@@ -1779,11 +1799,11 @@
    "lane": "research"
   },
   {
-   "title": "‘I Heart Monica:’ A Film About Friendship, Resilience, and Running",
-   "url": "https://www.irunfar.com/i-heart-monica-film-review",
-   "dek": "The post ‘I Heart Monica:’ A Film About Friendship, Resilience, and Running appeared first on iRunFar. \"I Heart Monica\" serves as an ode to the friendships we build in trail running. ‘I…",
+   "title": "This Week In Running: December 14, 2026",
+   "url": "https://www.irunfar.com/this-week-in-running-december-14-2026",
+   "dek": "The post This Week In Running: December 14, 2026 appeared first on iRunFar. This Week in Running’s trail and ultra recap for December 14, 2026. This Week In Running: December 14, 2026 by…",
    "source": "iRunFar",
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "lane": "running"
   },
   {
@@ -1819,11 +1839,11 @@
    "lane": "land"
   },
   {
-   "title": "Our 2026 Food and Farming Holiday Book Gift Guide",
-   "url": "https://civileats.com/2026/12/11/our-2026-food-and-farming-holiday-book-gift-guide/",
-   "dek": "By The Civil Eats Editors • December 11, 2026We’ve curated a list of our favorite new food-system titles, perfect for gifting to others and reading yourself.Read the full article →",
+   "title": "‘Food Should Not Be a Luxury Item’",
+   "url": "https://civileats.com/2026/12/14/food-should-not-be-a-luxury-item/",
+   "dek": "By Valerie Padilla • December 14, 2026Hed: Food Within Everyone’s Reach By: Valerie Padilla, as told to NaBeela Washington My maternal grandmother is the reason I’m a farmer. She was born…",
    "source": "Civil Eats",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "lane": "land"
   },
   {
@@ -1835,11 +1855,11 @@
    "lane": "animals"
   },
   {
-   "title": "Finding sharks unknown to science but familiar to fishers",
-   "url": "https://news.mongabay.com/short-article/2026/12/finding-sharks-unknown-to-science-but-familiar-to-fishers-3/",
-   "dek": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. A fisherman in Sri Lanka once promised David Ebert that…",
+   "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
+   "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+   "dek": "In January 2026, a camera trained on the floor of a patch of mangroves on South Africa’s Indian Ocean coastline filmed a tiny crab sidling across the swampy sediment. Cranuca inversa, a…",
    "source": "Mongabay",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "lane": "animals"
   },
   {
@@ -1867,11 +1887,11 @@
    "lane": "news"
   },
   {
-   "title": "Making Peace With a Himalayan ‘Ghost’",
-   "url": "https://reasonstobecheerful.world/snow-leopard-conservation-himalayas/",
-   "dek": "Last winter, Deachen Chuskit took her cows to graze in the upper Himalayan desert of Ladakh. The snow had covered the pasturelands nearby, forcing her and other villagers to take their…",
+   "title": "How Seahorses Came Home to the Gulf of Naples",
+   "url": "https://reasonstobecheerful.world/how-seahorses-came-home-to-the-gulf-of-naples/",
+   "dek": "Last July, a small team of researchers was out on a routine monitoring dive in the Gaiola Underwater Park Marine Protected Area (MPA) in the Gulf of Naples, Italy, when they saw something…",
    "source": "Reasons to be Cheerful",
-   "date": "2026-11-27",
+   "date": "2026-12-03",
    "lane": "news"
   },
   {
@@ -1883,11 +1903,11 @@
    "lane": "research"
   },
   {
-   "title": "Best Marathon Shoes of 2026",
-   "url": "https://www.irunfar.com/best-marathon-shoes",
-   "dek": "The post Best Marathon Shoes of 2026 appeared first on iRunFar. We round up the best shoes for your next marathon, whether you're running your first marathon or aiming for a new personal…",
+   "title": "‘I Heart Monica:’ A Film About Friendship, Resilience, and Running",
+   "url": "https://www.irunfar.com/i-heart-monica-film-review",
+   "dek": "The post ‘I Heart Monica:’ A Film About Friendship, Resilience, and Running appeared first on iRunFar. \"I Heart Monica\" serves as an ode to the friendships we build in trail running. ‘I…",
    "source": "iRunFar",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "lane": "running"
   },
   {
@@ -1901,19 +1921,19 @@
  ],
  "found_es": [
   {
-   "title": "Mi 2026 en música chilera",
-   "url": "https://www.agenciaocote.com/blog/2026/12/12/mi-2026-en-musica-chilera/",
-   "dek": "¿Qué música te acompaña durante el 2026? Edgar Zamora nos comparte su unwrapped y nos invita a inspirarnos para el 2027 The post Mi 2026 en música chilera appeared first on Agencia Ocote.",
+   "title": "XXX aniversario de la firma de la paz",
+   "url": "https://www.agenciaocote.com/blog/2026/12/14/acuerdos-de-paz-2/",
+   "dek": "Este año se cumplen tres décadas de aquel histórico momento en que se firmó el acuerdo definitivo que permitió la construcción de una paz duradera. The post XXX aniversario de la firma de…",
    "source": "Agencia Ocote",
-   "date": "2026-12-12",
+   "date": "2026-12-14",
    "lane": "news"
   },
   {
-   "title": "Cinco proyectos de recuperación marina",
-   "url": "https://ethic.es/proyectos-recuperacion-marina",
-   "dek": "Distintas iniciativas españolas están trabajando para restaurar ecosistemas marinos degradados. Sus avances muestran las posibilidades de la conservación ambiental y la necesidad de…",
+   "title": "«Se tiende a hablar del éxito de forma individualizada»",
+   "url": "https://ethic.es/entrevista-juanpe-sanchez",
+   "dek": "Cuando queremos contar nuestras vidas, al menos la mayoría, lo hacemos a través de nuestros éxitos. Sin embargo, el escritor e investigador universitario Juanpe Sánchez López (Alicante…",
    "source": "Ethic",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "lane": "news"
   },
   {
@@ -1957,14 +1977,6 @@
    "lane": "culture"
   },
   {
-   "title": "Zenda recomienda: El viaje, de Eloy Moreno",
-   "url": "https://www.zendalibros.com/zenda-recomienda-el-viaje-de-eloy-moreno/",
-   "dek": "La editorial comparte, además, este intrigante texto como acompañamiento al libro: “Tanto el autor de la novela como la propia editorial han decidido, en este caso, no poner ninguna…",
-   "source": "Zenda Libros",
-   "date": "2026-12-13",
-   "lane": "culture"
-  },
-  {
    "title": "Los apocalipsis también fallan",
    "url": "https://www.revistaanfibia.com/los-apocalipsis-tambien-fallan/",
    "dek": "Frackibacter Vaccamortensis: descargá el libro gratis, acá. –Señora, ¿usted sabe dónde está? Acá el agua se vende. Gabriela Cabezón Cámara está en Añelo, Vaca Muerta, en plan road-book…",
@@ -1973,17 +1985,17 @@
    "lane": "culture"
   },
   {
-   "title": "Comunidad pesquera registra la primera raya de San Blas en el Caribe guatemalteco",
-   "url": "https://www.agenciaocote.com/blog/2026/12/10/comunidad-pesquera-registra-la-primera-raya-de-san-blas-en-el-caribe-guatemalteco/",
-   "dek": "El hallazgo de una raya de San Blas en el Caribe guatemalteco amplía el conocimiento sobre una especie de aguas profundas poco estudiada. The post Comunidad pesquera registra la primera…",
+   "title": "En las playas guatemaltecas, una cuota de conservación busca darle futuro a las tortugas marinas",
+   "url": "https://www.agenciaocote.com/blog/2026/12/14/en-las-playas-guatemaltecas-una-cuota-de-conservacion-busca-darle-futuro-a-las-tortugas-marinas/",
+   "dek": "Son las once de la mañana del primer jueves de diciembre de 2026. El calor persiste con una sensación de 34 grados centígrados en la aldea costera Hawaii, municipio de... The post En las…",
    "source": "Agencia Ocote",
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "lane": "news"
   },
   {
-   "title": "Un compromiso natural con las aguas minerales",
-   "url": "https://ethic.es/naturalmente-comprometidos-con-aguas-minerales",
-   "dek": "Lo que ocurre en un manantial depende en parte del paisaje que lo rodea. La nueva memoria de sostenibilidad de la Asociación de Aguas Minerales de España (ANEABE) parte de ese vínculo y…",
+   "title": "Cinco proyectos de recuperación marina",
+   "url": "https://ethic.es/proyectos-recuperacion-marina",
+   "dek": "Distintas iniciativas españolas están trabajando para restaurar ecosistemas marinos degradados. Sus avances muestran las posibilidades de la conservación ambiental y la necesidad de…",
    "source": "Ethic",
    "date": "2026-12-11",
    "lane": "news"
@@ -1994,6 +2006,14 @@
    "dek": "El neurocientífico y especialista en comunicación de salud y medioambiente presenta su primer libro, 'Rebrotar', un ensayo en el que dibuja –de la mano de la regeneración de la naturaleza–…",
    "source": "Climática",
    "date": "2026-12-04",
+   "lane": "news"
+  },
+  {
+   "title": "Serfor y Anecap firman convenio para impulsar el manejo forestal comunitario y la gestión del fuego en reservas comunales",
+   "url": "https://inforegion.pe/serfor-y-anecap-firman-convenio-para-impulsar-el-manejo-forestal-comunitario-y-la-gestion-del-fuego-en-reservas-comunales/",
+   "dek": "Con el objetivo de unir esfuerzos en favor de la conservación de los bosques y e... La entrada Serfor y Anecap firman convenio para impulsar el manejo forestal comunitario y la gestión del…",
+   "source": "Inforegión",
+   "date": "2026-12-11",
    "lane": "news"
   }
  ],
@@ -2073,27 +2093,27 @@
  ],
  "found_lt": [
   {
-   "title": "Suremontuotas seniausios Kaune Vytauto bažnyčios interjeras",
-   "url": "https://www.bernardinai.lt/suremontuotas-seniausios-kaune-vytauto-baznycios-interjeras/",
-   "dek": "Kaune suremontuotas seniausia mieste laikomos Švč. Mergelės Marijos Ėmimo į dangų (Vytauto Didžiojo) bažnyčios interjeras, šią savaitę pranešė savivaldybė. Pasak miesto, atnaujintos ir…",
+   "title": "ESO: elektros buvo netekę 160 tūkst. klientų, tiekimas turėtų būti atkurtas ik trečiadienio",
+   "url": "https://www.bernardinai.lt/eso-elektros-buvo-neteke-160-tukst-klientu-tiekimas-turetu-buti-atkurtas-ik-treciadienio/",
+   "dek": "Lietuvoje dėl savaitgalį iškritusio gausaus sniego tūkstančiams vartotojų netekus elektros, „Energijos skirstymo operatoriaus“ (ESO) laikinasis vadovas sako, kad elektros tiekimas visiems…",
    "source": "Bernardinai",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "lane": "news"
   },
   {
-   "title": "Kai muziejus tampa kūrybos laboratorija: kuo 2026-aisiais gyveno „Kūrybatorija“?",
-   "url": "https://mokslolietuva.lt/2026/12/kai-muziejus-tampa-kurybos-laboratorija-kuo-2026-aisiais-gyveno-kurybatorija/",
-   "dek": "Ką muziejus gali pasiūlyti ne tik savo lankytojams, bet ir tiems, kurie kuria jo turinį? Kaip profesionalų kūrybos procesas gali …",
+   "title": "Ne viskas, kas atrodo sveika, yra geresnis pasirinkimas: ekspertės atskleidžia, ką iš tiesų slepia maisto produktų etiketės",
+   "url": "https://mokslolietuva.lt/2026/12/ne-viskas-kas-atrodo-sveika-yra-geresnis-pasirinkimas-ekspertes-atskleidzia-ka-is-tiesu-slepia-maisto-produktu-etiketes/",
+   "dek": "Išsirinkti sveikatai palankų maisto produktą parduotuvėje kartais gali būti tikras iššūkis – net ir iš pirmo žvilgsnio panašūs produktai savo …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "lane": "research"
   },
   {
-   "title": "Projektas apie inovatyvius sprendimus šaltalankinės musės kontrolei ekologiniuose ūkiuose",
-   "url": "https://gamtostyrimai.lt/projektas-apie-inovatyvius-sprendimus-saltalankines-muses-kontrolei-ekologiniuose-ukiuose/",
-   "dek": "Valstybinis mokslinių tyrimų institutas Gamtos tyrimų centras drauge su partneriais – Lietuvos Respublikos žemės ūkio rūmais ir ūkininkais, šią vasarą pradėjo tyrimus, kuriais siekiama…",
+   "title": "Gyvūnai Lietuvos keliuose – auganti problema? Ekspertai įvardija priežastis ir galimus sprendimus (dr. Linas Balčiauskas)",
+   "url": "https://gamtostyrimai.lt/gyvunai-lietuvos-keliuose-auganti-problema-ekspertai-ivardija-priezastis-ir-galimus-sprendimus-dr-linas-balciauskas/",
+   "dek": "The post Gyvūnai Lietuvos keliuose – auganti problema? Ekspertai įvardija priežastis ir galimus sprendimus (dr. Linas Balčiauskas) appeared first on Gamtos tyrimų centras.",
    "source": "Gamtos tyrimai",
-   "date": "2026-12-04",
+   "date": "2026-12-14",
    "lane": "animals"
   },
   {
@@ -2113,11 +2133,11 @@
    "lane": "culture"
   },
   {
-   "title": "Specialiosios klasės vaikui paieškos šeimą varo į neviltį: nežino, ką teks daryti rugsėjį",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/specialiosios-klases-vaikui-paieskos-seima-varo-i-nevilti-nezino-ka-teks-daryti-rugseji-56-2825190?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Vaiką su specialiaisiais ugdymo poreikiais auginanti šeima sako, kad iki naujųjų mokslo metų dar toloka, tačiau jau dabar mokyklos paieškos – tikras galvos skausmas. Vaiko mama sako, kad…",
+   "title": "Girti arba su narkotikais: Klaipėdos meras pakvietė pasiaiškinti vežėjų vadovus",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/girti-arba-su-narkotikais-klaipedos-meras-pakviete-pasiaiskinti-vezeju-vadovus-56-2828560?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Klaipėdos miesto vadovai susitiko su bendrovės „Kautra“ atstovais. Ši įmonė aptarnauja trylika maršrutų mieste. Klaipėdos meras Arvydas Vaitkus teigia, kad susitikimą paskatino su šios…",
    "source": "15min Kultūra",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "lane": "culture"
   },
   {
@@ -2129,19 +2149,27 @@
    "lane": "culture"
   },
   {
-   "title": "Užgimstanti Šviesa mūsų džiaugsmui",
-   "url": "https://www.bernardinai.lt/uzgimstanti-sviesa-musu-dziaugsmui/",
-   "dek": "Pirmumas Šviesai – per adventą kartu su šv. Jonu Krikštytoju ir Švč. Mergele Marija keliaujame pasaulio Gelbėtojo užgimimo Betliejuje šventės link. Kristaus pirmtako pašaukimas buvo liudyti…",
+   "title": "LTOU paliko už saugumą atsakingo departamento vadovas V. Kšanas",
+   "url": "https://www.bernardinai.lt/ltou-paliko-uz-sauguma-atsakingo-departamento-vadovas-v-ksanas/",
+   "dek": "Lietuvos oro uostų (LTOU) Saugos, saugumo ir atsparumo departamento direktorius Vidas Kšanas paliko bendrovę, skelbia naujienų portalas lrt.lt. Apie V. Kšano pasitraukimą portalui…",
    "source": "Bernardinai",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "lane": "news"
   },
   {
-   "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
-   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-tyrimai-pristatyti-tarptautineje-emec-2026-konferencijoje/",
-   "dek": "Lapkričio 24–27 d. Klaipėdoje vyko tarptautinė konferencija „European Meeting on Environmental Chemistry“ (EMEC 2026), subūrusi daugiau kaip 500 mokslininkų iš 32 pasaulio valstybių…",
+   "title": "VILNIUS TECH mokslininko V. Novickij tyrimai atveria naujas vėžio gydymo galimybes",
+   "url": "https://mokslolietuva.lt/2026/12/vilnius-tech-mokslininko-v-novickij-tyrimai-atveria-naujas-vezio-gydymo-galimybes/",
+   "dek": "Kaip elektros impulsai gali padėti efektyviau gydyti vėžį ir širdies ligas? Kokias galimybes jie atveria maisto pramonei? Atsakymų į šiuos …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-14",
+   "lane": "research"
+  },
+  {
+   "title": "Projektas apie inovatyvius sprendimus šaltalankinės musės kontrolei ekologiniuose ūkiuose",
+   "url": "https://gamtostyrimai.lt/projektas-apie-inovatyvius-sprendimus-saltalankines-muses-kontrolei-ekologiniuose-ukiuose/",
+   "dek": "Valstybinis mokslinių tyrimų institutas Gamtos tyrimų centras drauge su partneriais – Lietuvos Respublikos žemės ūkio rūmais ir ūkininkais, šią vasarą pradėjo tyrimus, kuriais siekiama…",
    "source": "Gamtos tyrimai",
-   "date": "2026-12-02",
+   "date": "2026-12-04",
    "lane": "animals"
   },
   {
@@ -2159,23 +2187,15 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-12-10",
    "lane": "culture"
-  },
-  {
-   "title": "97-erių Guinnesso rekordininkė nelaidoja vilties dar pamatyti savo tėvo miestą Vilnių",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3141225/97-eriu-guinnesso-rekordininke-nelaidoja-vilties-dar-pamatyti-savo-tevo-miesta-vilniu",
-   "dek": "„Guinness World Records“ Liją Koenig pripažino vyriausia vis dar vaidinančia aktore pasaulyje. Lapkričio 30 dieną „Izraelio teatro pirmajai damai“ suėjo 97 metai. „Netikėta, netikėta…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-12",
-   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "After 7 Nights of Searching in Assam’s Hills, Researchers Discover a New Gecko Species on a Roadside Wall",
-   "url": "https://thebetterindia.com/wildlife/new-gecko-species-discovery-assam-dima-hasao-umrangso-12900092",
-   "dek": "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species. 52 stories. 52 reasons to protect India’s wildlife. One species at a time, the series explores…",
+   "title": "Hyderabad Teen Builds Device To Help 10 Himalayan Villages Get Weather Updates Without Internet",
+   "url": "https://thebetterindia.com/innovation/aagam-jain-summitsathi-satellite-weather-receiver-12907538",
+   "dek": "Before stepping out of the house, many of us check the weather on our phones. It helps us decide whether to carry an umbrella, postpone a journey or make outdoor plans for the weekend. Now…",
    "source": "The Better India",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "lane": "news"
   },
   {
@@ -2187,19 +2207,19 @@
    "lane": "news"
   },
   {
-   "title": "From heart health to altitude risks: What to consider before planning a mountain trek with a medical condition",
-   "url": "https://www.hindustantimes.com/lifestyle/health/from-heart-health-to-altitude-risks-what-to-consider-before-planning-a-mountain-trek-with-a-medical-condition-101797075397236.html",
-   "dek": "A general physician explains why people with pre-existing medical conditions need special precautions before mountain treks.",
+   "title": "Intolerance of uncertainty: Psychologist explains how difficulty dealing with unknown can contribute to anxiety and depression",
+   "url": "https://www.hindustantimes.com/lifestyle/health/intolerance-of-uncertainty-psychologist-explains-how-difficulty-dealing-with-unknown-can-contribute-to-anxiety-and-depression-101797239170155.html",
+   "dek": "Worried about the unknown or constantly seeking reassurance? Intolerance of uncertainty may affect your mental health. A psychologist explains how to cope.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "lane": "running"
   },
   {
-   "title": "More swamp deer but fewer fawns in Manas’ growing population",
-   "url": "https://india.mongabay.com/2026/12/more-swamp-deer-but-fewer-fawns-in-manas-growing-population/",
-   "dek": "The eastern swamp deer has made a remarkable comeback in Assam’s Manas National Park. Its population has grown from 62 in 2017 to 174 in April 2023, according to a study published in…",
+   "title": "Coastal aquifers face seawater intrusion risk",
+   "url": "https://india.mongabay.com/2026/12/coastal-aquifers-face-seawater-intrusion-risk/",
+   "dek": "Despite the municipal water supply and four yielding borewells in the society, the Challengers Cooperative Housing Society spends hundreds of thousands of rupees on water tankers to meet…",
    "source": "Mongabay India",
-   "date": "2026-12-10",
+   "date": "2026-12-14",
    "lane": "land"
   },
   {
@@ -2227,11 +2247,11 @@
    "lane": "culture"
   },
   {
-   "title": "You Don’t Need a Garden to Grow Strawberries: Uttarakhand Gardener Shares Her Simple Grow Bag Method",
-   "url": "https://thebetterindia.com/gardening/how-to-grow-strawberries-at-home-in-grow-bags-12899039",
-   "dek": "When Shalini Kapruwan first started growing strawberries at home in Uttarakhand, she planted them directly in the ground. Throughout the growing season, she harvested basketfuls of the…",
+   "title": "Bihar’s Valmiki Tiger Reserve Earns National Recognition as Tiger Numbers Rise From 10 to 54",
+   "url": "https://thebetterindia.com/wildlife/valmiki-tiger-reserve-national-recognition-wildlife-conservation-12906880",
+   "dek": "In the forests of West Champaran, Bihar, a tiger’s journey does not necessarily end at the edge of a protected forest. Beyond the trees and grasslands of Valmiki Tiger Reserve lies a larger…",
    "source": "The Better India",
-   "date": "2026-12-13",
+   "date": "2026-12-14",
    "lane": "news"
   },
   {
@@ -2261,12 +2281,20 @@
    "lane": "news"
   },
   {
-   "title": "Tibetan Activist Dr Gyal Lo Receives 2026 Asia Democracy and Human Rights Award",
-   "url": "https://tibet.net/tibetan-activist-dr-gyal-lo-receives-2026-asia-democracy-and-human-rights-award/",
-   "dek": "Taipei: Representative Kalsang Gyaltsen Bawa and Secretary Mingyur Youdon from the Office of Tibet in Taiwan attended the grand ceremony of the 2026 Asia Democracy and Human Rights Awards…",
+   "title": "Office of Tibet in Taiwan Organises Commemorative Banquet on the 37th Anniversary of His Holiness the Dalai Lama’s Nobel Peace Prize",
+   "url": "https://tibet.net/office-of-tibet-in-taiwan-organises-commemorative-banquet-on-the-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize/",
+   "dek": "Taipei: On the evening of 10 December 2026, from 6:00 PM to 9:00 PM, under the organisation of the Office of Tibet in Taiwan, a grand dinner was held at the Great Skyview Hotel in Wanhua…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "lane": "news"
+  },
+  {
+   "title": "The Tibet Museum Inaugurates “The Courage of the Snow Lion: Human Rights in Tibet” Temporary Exhibition on International Human Rights Day",
+   "url": "https://tibetmuseum.org/the-tibet-museum-inaugurates-the-courage-of-the-snow-lion-human-rights-in-tibet-temporary-exhibition-on-international-human-rights-day/",
+   "dek": "Dharamshala, December 10, 2026 — The Tibet Museum, under the Department of Information and International Relations (DIIR) of … The post The Tibet Museum Inaugurates “The Courage of the Snow…",
+   "source": "Tibet Museum",
+   "date": "2026-12-10",
+   "lane": "culture"
   },
   {
    "title": "Dalai Lama departs for winter sojourn at Tashi Lhunpo Monastery in South India",
@@ -2285,12 +2313,20 @@
    "lane": "news"
   },
   {
-   "title": "Tibetan Settlements Across India Commemorates the 37th Anniversary of Conferment of Nobel Peace Prize on His Holiness the Dalai Lama",
-   "url": "https://tibet.net/tibetan-settlements-across-india-commemorates-the-37th-anniversary-of-conferment-of-nobel-peace-prize-on-his-holiness-the-dalai-lama/",
-   "dek": "Dharamshala: Tibetan settlements across India commemorated the 37th anniversary of His Holiness the Dalai Lama being awarded the Nobel Peace Prize on 10 December 2026 with ceremonies…",
+   "title": "Capital Area Tibetan Association Commemorates the 37th Anniversary of Conferment of Nobel Peace Prize Upon His Holiness the 14th Dalai Lama",
+   "url": "https://tibet.net/capital-area-tibetan-association-commemorates-the-37th-anniversary-of-conferment-of-nobel-peace-prize-upon-his-holiness-the-14th-dalai-lama/",
+   "dek": "Washington, D.C.: The Capital Area Tibetan Association (CATA) joyfully celebrated the 37th anniversary of the conferment of the Nobel Peace Prize upon His Holiness the 14th Dalai Lama…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-11",
+   "date": "2026-12-14",
    "lane": "news"
+  },
+  {
+   "title": "A Talk by Dr. Jordan Quill",
+   "url": "https://tibetmuseum.org/exploring-tibetan-history-through-material-culture-a-talk-by-dr-jordan-quill/",
+   "dek": "The Tibet Museum organised an insightful talk by Dr. Jordan Quill titled “Tibet, Younghusband, and the British Museum … The post A Talk by Dr. Jordan Quill appeared first on Tibet Museum.",
+   "source": "Tibet Museum",
+   "date": "2026-11-27",
+   "lane": "culture"
   },
   {
    "title": "Military campaign garners loyalty to Xi Jinping following large-scale toppling of top officers",
@@ -2298,22 +2334,6 @@
    "dek": "(TibetanReview.net, Dec09’26) – Military officers across China have renewed their commitment to eradicate the “lingering pernicious influence” of disgraced officials following the confirmed…",
    "source": "Tibetan Review",
    "date": "2026-12-09",
-   "lane": "news"
-  },
-  {
-   "title": "Taiwan democracy an ‘inspiration’: Tibetan human rights award winner",
-   "url": "https://tibet.net/taiwan-democracy-an-inspiration-tibetan-human-rights-award-winner/",
-   "dek": "– By Joseph Yeh for Focus Taiwan, 10 December 2026 Taipei, Dec. 10 (CNA) Tibetan Gyal Lo, winner of the 2026 Asia Democracy and Human Rights Award, said Thursday that he hopes Tibet will…",
-   "source": "Central Tibetan Administration",
-   "date": "2026-12-10",
-   "lane": "news"
-  },
-  {
-   "title": "Central Tibetan Administration and Tibetans in Dharamshala Commemorate 37th Anniversary of Conferment of Nobel Peace Prize on His Holiness the Dalai L",
-   "url": "https://tibet.net/central-tibetan-administration-and-tibetans-in-dharamshala-commemorate-37th-anniversary-of-conferment-of-nobel-peace-prize-on-his-holiness-the-dalai-lama/",
-   "dek": "Dharamshala: The Central Tibetan Administration (CTA) commemorated the 37th anniversary of the conferment of the Nobel Peace Prize on His Holiness the 14th Dalai Lama on 10 December 2026…",
-   "source": "Central Tibetan Administration",
-   "date": "2026-12-10",
    "lane": "news"
   }
  ]
