@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T13:42:23",
+ "generated": "2026-12-14T03:43:57",
  "lead": null,
  "mine": [
   {
@@ -1771,9 +1771,9 @@
    "lane": "news"
   },
   {
-   "title": "Awe-Makers: How Small Forests Can Make a Big Difference",
-   "url": "https://greatergood.berkeley.edu/podcasts/item/awe_makers_how_small_forests_can_make_a_big_difference",
-   "dek": "Explore how pocket forests are bringing nature into unexpected city spaces, supporting biodiversity, and helping people reconnect with the natural world.",
+   "title": "What Does Flourishing Mean to Educators?",
+   "url": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
+   "dek": "What does flourishing mean in the context of education, and how do we create school climates that promote flourishing for adults and students alike? According to scientists, flourishing is…",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -1792,6 +1792,14 @@
    "dek": "Cat’s out of the bag: I am your prototypical 30-something-year-old runner. I log way too many miles in Zone 3, I have nagging injuries that are more clingy than any ex, and I neglect…",
    "source": "Trail Runner",
    "date": "2026-12-10",
+   "lane": "running"
+  },
+  {
+   "title": "French ultrarunner breaks record in bizarre 271-lap stair race",
+   "url": "https://runningmagazine.ca/sections/runs-races/french-ultrarunner-breaks-record-in-bizarre-271-lap-stair-race/",
+   "dek": "Twenty women took on an 80K ultra with more than 11,000 metres of climbing this weekend, all on a single staircase in Paris's Montmartre neighbourhood The post French ultrarunner breaks…",
+   "source": "Canadian Running",
+   "date": "2026-12-13",
    "lane": "running"
   },
   {
@@ -1867,9 +1875,9 @@
    "lane": "news"
   },
   {
-   "title": "How to Cultivate Self-Worth and Secure-ish Attachment",
-   "url": "https://greatergood.berkeley.edu/article/item/how_to_cultivate_self_work_and_secureish_attachment",
-   "dek": "Why do some people feel unworthy of their successes in life and in love? It may surprise you, but even the most accomplished among us can walk around with low self-esteem, feeling like…",
+   "title": "Awe-Makers: How Small Forests Can Make a Big Difference",
+   "url": "https://greatergood.berkeley.edu/podcasts/item/awe_makers_how_small_forests_can_make_a_big_difference",
+   "dek": "Explore how pocket forests are bringing nature into unexpected city spaces, supporting biodiversity, and helping people reconnect with the natural world.",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -1889,14 +1897,6 @@
    "source": "Trail Runner",
    "date": "2026-12-09",
    "lane": "running"
-  },
-  {
-   "title": "Homemade Eggnog: A Classic Recipe for the Holidays",
-   "url": "https://www.hobbyfarms.com/recipe-eggnog/",
-   "dek": "Learn How to Make this Classic Holiday Treat The post Homemade Eggnog: A Classic Recipe for the Holidays appeared first on Hobby Farms.",
-   "source": "Hobby Farms",
-   "date": "2026-12-10",
-   "lane": "land"
   }
  ],
  "found_es": [
@@ -1917,11 +1917,19 @@
    "lane": "news"
   },
   {
-   "title": "Serfor y Anecap firman convenio para impulsar el manejo forestal comunitario y la gestión del fuego en reservas comunales",
-   "url": "https://inforegion.pe/serfor-y-anecap-firman-convenio-para-impulsar-el-manejo-forestal-comunitario-y-la-gestion-del-fuego-en-reservas-comunales/",
-   "dek": "Con el objetivo de unir esfuerzos en favor de la conservación de los bosques y e... La entrada Serfor y Anecap firman convenio para impulsar el manejo forestal comunitario y la gestión del…",
+   "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
+   "url": "https://climatica.coop/tapa-climatica/",
+   "dek": "Esfera Climática organiza, junto al Col·legi de Periodistes de Catalunya, Climática y Covering Climate Now, una nueva edición de La Tapa Climàtica, un evento para periodistas en el que tres…",
+   "source": "Climática",
+   "date": "2026-12-04",
+   "lane": "news"
+  },
+  {
+   "title": "León XIV llama a proteger a las abejas y define a los apicultores como «guardianes silenciosos de un equilibrio vital»",
+   "url": "https://inforegion.pe/leon-xiv-llama-a-proteger-a-las-abejas-y-define-a-los-apicultores-como-guardianes-silenciosos-de-un-equilibrio-vital/",
+   "dek": "El papa León XIV destacó el papel indispensable de las abejas para la reproducci... La entrada León XIV llama a proteger a las abejas y define a los apicultores como «guardianes silenciosos…",
    "source": "Inforegión",
-   "date": "2026-12-11",
+   "date": "2026-12-13",
    "lane": "news"
   },
   {
@@ -1981,20 +1989,12 @@
    "lane": "news"
   },
   {
-   "title": "Tingo María: Monitorean el caudal del río Huallaga ante posibles crecidas asociadas al Fenómeno El Niño",
-   "url": "https://inforegion.pe/tingo-maria-monitorean-el-caudal-del-rio-huallaga-ante-posibles-crecidas-asociadas-al-fenomeno-el-nino/",
-   "dek": "Especialistas de la Dirección Zonal 10 del Servicio Nacional de Meteorología e H... La entrada Tingo María: Monitorean el caudal del río Huallaga ante posibles crecidas asociadas al…",
-   "source": "Inforegión",
-   "date": "2026-12-10",
+   "title": "Pablo Izquierdo, coordinador de Ecoinsomnes: «No podemos rendirnos al desánimo, no es momento de bajar los brazos»",
+   "url": "https://climatica.coop/entrevista-pablo-izquierdo-ecoinsomnes/",
+   "dek": "El neurocientífico y especialista en comunicación de salud y medioambiente presenta su primer libro, 'Rebrotar', un ensayo en el que dibuja –de la mano de la regeneración de la naturaleza–…",
+   "source": "Climática",
+   "date": "2026-12-04",
    "lane": "news"
-  },
-  {
-   "title": "Augusto Beltrán será el nuevo presidente ejecutivo de Fedegan tras la salida de Lafaurie",
-   "url": "https://www.agronegocios.co/agricultura/augusto-beltran-sera-el-nuevo-presidente-ejecutivo-de-fedegan-tras-la-salida-de-lafaurie-4545119",
-   "dek": "El hasta ahora secretario técnico del Fondo de Estabilización de Precios, FEP, reemplazará a José Félix Lafaurie tras 22 años al frente del gremio ganadero",
-   "source": "Agronegocios",
-   "date": "2026-12-11",
-   "lane": "land"
   }
  ],
  "found_ja": [
@@ -2012,6 +2012,14 @@
    "dek": "本記事はふくしま12市町村移住ポータルサイト『未来ワークふくしま』に2026年12月に掲載された記事の転載です。 福島県富岡町の夜の森（よのもり）地区に、工房を兼ねたガラスと陶器の装飾雑貨店『夜の森硝子（YONOMORI GLASS）』がオープンしました。…",
    "source": "greenz.jp",
    "date": "2026-12-10",
+   "lane": "news"
+  },
+  {
+   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
+   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
+   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
+   "source": "ソトコト",
+   "date": "2026-12-08",
    "lane": "news"
   },
   {
@@ -2061,21 +2069,13 @@
    "source": "マイナビ農業",
    "date": "2026-12-11",
    "lane": "land"
-  },
-  {
-   "title": "東大寺法華堂 金剛力士像：六田知弘の古仏巡礼",
-   "url": "https://www.nippon.com/ja/articles/-/57940",
-   "dek": "甲冑（かっちゅう）で武装する金剛力士像。本尊を守護するため仏敵を威嚇する表情のコントラストにも注目してほしい。",
-   "source": "Nippon.com",
-   "date": "2026-12-08",
-   "lane": "culture"
   }
  ],
  "found_lt": [
   {
-   "title": "„Viešpaties angelas“. Esame sukurti gyvenimui ir gėriui",
-   "url": "https://www.bernardinai.lt/viespaties-angelas-esame-sukurti-gyvenimui-ir-geriui/",
-   "dek": "„Šiandien, trečiąjį Advento sekmadienį, vadinamą ‚Gaudete‘ (‚Džiaukitės!‘) (žr.",
+   "title": "Suremontuotas seniausios Kaune Vytauto bažnyčios interjeras",
+   "url": "https://www.bernardinai.lt/suremontuotas-seniausios-kaune-vytauto-baznycios-interjeras/",
+   "dek": "Kaune suremontuotas seniausia mieste laikomos Švč. Mergelės Marijos Ėmimo į dangų (Vytauto Didžiojo) bažnyčios interjeras, šią savaitę pranešė savivaldybė. Pasak miesto, atnaujintos ir…",
    "source": "Bernardinai",
    "date": "2026-12-13",
    "lane": "news"
@@ -2113,20 +2113,28 @@
    "lane": "culture"
   },
   {
-   "title": "Druskininkuose atidaromi nauji Kultūros ir kongresų rūmai",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3142014/druskininkuose-atidaromi-nauji-kulturos-ir-kongresu-rumai",
-   "dek": "Druskininkuose šeštadienį rengiamas iškilmingas Kultūros ir kongresų rūmų atidarymas.",
+   "title": "Specialiosios klasės vaikui paieškos šeimą varo į neviltį: nežino, ką teks daryti rugsėjį",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/specialiosios-klases-vaikui-paieskos-seima-varo-i-nevilti-nezino-ka-teks-daryti-rugseji-56-2825190?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Vaiką su specialiaisiais ugdymo poreikiais auginanti šeima sako, kad iki naujųjų mokslo metų dar toloka, tačiau jau dabar mokyklos paieškos – tikras galvos skausmas. Vaiko mama sako, kad…",
+   "source": "15min Kultūra",
+   "date": "2026-12-13",
+   "lane": "culture"
+  },
+  {
+   "title": "Patricija Tilvikaitė. Knygų dovanų gidas mažai skaitantiems: 6 rekomendacijos",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3141262/patricija-tilvikaite-knygu-dovanu-gidas-mazai-skaitantiems-6-rekomendacijos",
+   "dek": "Esu įsitikinusi: knygą padovanoti galima kiekvienam. Net tiems, kurie paskutinį kartą skaitė verčiami lietuvių kalbos mokytojos ar mamos. Ir ne tik nuoširdžiai tuo tikiu, bet ir nuolat…",
    "source": "LRT Kultūra",
    "date": "2026-12-12",
    "lane": "culture"
   },
   {
-   "title": "Mechaninio intelekto kūrimas pasitelkiant fononinių bangų dinamiką",
-   "url": "https://mokslolietuva.lt/2026/12/mechaninio-intelekto-kurimas-pasitelkiant-fononiniu-bangu-dinamika/",
-   "dek": "Nauja aparatinė platforma – fononinė metastruktūra – mechaniškai saugo atmintį ir nuskaito ją pasitelkdama elastines bangas (virpesines bangas, sklindančias per …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-11",
-   "lane": "research"
+   "title": "Užgimstanti Šviesa mūsų džiaugsmui",
+   "url": "https://www.bernardinai.lt/uzgimstanti-sviesa-musu-dziaugsmui/",
+   "dek": "Pirmumas Šviesai – per adventą kartu su šv. Jonu Krikštytoju ir Švč. Mergele Marija keliaujame pasaulio Gelbėtojo užgimimo Betliejuje šventės link. Kristaus pirmtako pašaukimas buvo liudyti…",
+   "source": "Bernardinai",
+   "date": "2026-12-13",
+   "lane": "news"
   },
   {
    "title": "Gamtos tyrimų centro tyrimai pristatyti tarptautinėje EMEC 2026 konferencijoje",
@@ -2137,7 +2145,7 @@
    "lane": "animals"
   },
   {
-   "title": "Nauja tinklalaidė – apie vaizdų perteklių, išnykstančius fotoalbumus ir „ateivio“ žvilgsnį į Kauną",
+   "title": "Nauja tinklalaidė – apie vaizdų perteklių, nykstančius fotoalbumus ir ateivio žvilgsnį į Kauną",
    "url": "https://kaunaspilnas.lt/nauja-tinklalaide-apie-vaizdu-pertekliu-isnykstancius-fotoalbumus-ir-ateivio-zvilgsni-i-kauna/",
    "dek": "Pokalbių klubas „Kaunas pilnas“ švenčia pusmetį. Naujausiame, jau 12-ame epizode žurnalistė Monika Balčiauskaitė kalbasi su dviem kūrėjomis, žurnalo bendradarbėmis, kurių kasdienybė sukasi…",
    "source": "Kaunas pilnas kultūros",
@@ -2153,20 +2161,12 @@
    "lane": "culture"
   },
   {
-   "title": "Druskininkuose – nauji kultūros ir kongresų rūmai: kainavo per 40 mln. eurų",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3141454/druskininkuose-nauji-kulturos-ir-kongresu-rumai-kainavo-per-40-mln-euru",
-   "dek": "Druskininkuose – nauji kultūros ir kongresų rūmai, pradėti statyti prieš 7-erius metus.",
+   "title": "97-erių Guinnesso rekordininkė nelaidoja vilties dar pamatyti savo tėvo miestą Vilnių",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3141225/97-eriu-guinnesso-rekordininke-nelaidoja-vilties-dar-pamatyti-savo-tevo-miesta-vilniu",
+   "dek": "„Guinness World Records“ Liją Koenig pripažino vyriausia vis dar vaidinančia aktore pasaulyje. Lapkričio 30 dieną „Izraelio teatro pirmajai damai“ suėjo 97 metai. „Netikėta, netikėta…",
    "source": "LRT Kultūra",
-   "date": "2026-12-11",
+   "date": "2026-12-12",
    "lane": "culture"
-  },
-  {
-   "title": "„Nobelio premijos laureatai – monetose ir banknotuose“: FTMC atidaryta išskirtinė prof. E. Norkaus kolekcijos paroda",
-   "url": "https://mokslolietuva.lt/2026/12/nobelio-premijos-laureatai-monetose-ir-banknotuose-ftmc-atidaryta-isskirtine-prof-e-norkaus-kolekcijos-paroda/",
-   "dek": "Gruodžio 10-ąją, dieną, kai pasaulyje tradiciškai teikiamos Nobelio premijos, Fizinių ir technologijos mokslų centre (FTMC) atidaryta paroda „Nobelio premijos laureatai …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-11",
-   "lane": "research"
   }
  ],
  "found_india": [
@@ -2219,6 +2219,14 @@
    "lane": "culture"
   },
   {
+   "title": "Farming Is Where The Fortunes Of Civilisations Lie",
+   "url": "https://madrascourier.com/environment/farming-is-where-the-fortunes-of-civilisations-lie/?utm_source=rss&utm_medium=rss&utm_campaign=farming-is-where-the-fortunes-of-civilisations-lie",
+   "dek": "Agriculture's greatest promise resides in its capacity to reconcile the pursuit of wealth with the preservation of life. The post Farming Is Where The Fortunes Of Civilisations Lie first…",
+   "source": "Madras Courier",
+   "date": "2026-12-08",
+   "lane": "culture"
+  },
+  {
    "title": "You Don’t Need a Garden to Grow Strawberries: Uttarakhand Gardener Shares Her Simple Grow Bag Method",
    "url": "https://thebetterindia.com/gardening/how-to-grow-strawberries-at-home-in-grow-bags-12899039",
    "dek": "When Shalini Kapruwan first started growing strawberries at home in Uttarakhand, she planted them directly in the ground. Throughout the growing season, she harvested basketfuls of the…",
@@ -2233,14 +2241,6 @@
    "source": "Village Square",
    "date": "2026-12-07",
    "lane": "news"
-  },
-  {
-   "title": "Cardiologist shares New Year fitness plan that actually lasts: It starts with just 10-15 minutes",
-   "url": "https://www.hindustantimes.com/lifestyle/health/cardiologist-shares-new-year-fitness-plan-that-actually-lasts-it-starts-with-just-10-15-minutes-101797069411409.html",
-   "dek": "Your New Year workout will probably be too intense. A cardiologist says start with just 10-15 minutes a day — walk, cycle, swim — and build up slowly.",
-   "source": "Hindustan Times Health",
-   "date": "2026-12-12",
-   "lane": "running"
   }
  ],
  "found_tibet": [
