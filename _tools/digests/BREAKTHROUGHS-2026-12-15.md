@@ -42,9 +42,9 @@ Un equipo de científicos describió una nueva especie de cecilia, un anfibio ex
 Lietuvos mokslų akademijoje pristatytas albumas „Lietuvos grafikos koncertas“, atskleidžiantis mažiau pažįstamą Gamtos tyrimų centro vyriausiojo mokslo darbuotojo, akadem  
 <https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininko-akademiko-prof-habil-dr-vinco-budos-grafikos-kolekcija-pristatyta-isskirtiniame-albume-lietuvos-grafikos-koncertas/>
 
-**From intimate hygiene to infection treatment: Understanding role of warm water in vaginal health** — Hindustan Times Health · INDIA  
-A gynaecologist shares what every woman should know about vaginal infections, hygiene and medical treatment.  
-<https://www.hindustantimes.com/lifestyle/health/from-intimate-hygiene-to-infection-treatment-understanding-role-of-warm-water-in-vaginal-health-101797322376896.html>
+**‘Sulaimani’: Filmmaker Vinnie Ann Bose on her Oscar-qualified stop-motion short film about migration** — The Hindu Society · INDIA  
+Sulaimani, a French-Malayalam film, follows two Keralam-born women, Alia and Neena, as they navigate life in France during Christmas, using a Malayali restaurant setting   
+<https://www.thehindu.com/entertainment/movies/sulaimani-filmmaker-vinnie-ann-bose-on-her-oscar-qualified-stop-motion-short-film-about-migration/article71802738.ece>
 
 **Capital Area Tibetan Association Commemorates the 37th Anniversary of Conferment of Nobel Peace Prize Upon His Holiness the 14th Dalai Lama** — Central Tibetan Administration · TIBET  
 Washington, D.C.: The Capital Area Tibetan Association (CATA) joyfully celebrated the 37th anniversary of the conferment of the Nobel Peace Prize upon His Holiness the 14  

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:25:43",
+ "generated": "2026-12-15T14:38:30",
  "lead": null,
  "mine": [
   {
@@ -1060,7 +1060,27 @@
    "pillar": "The Books · The Doctorate",
    "dek": "For most of human history, every people on earth kept a special kind of person. The one who went out. Who crossed what could not be crossed, received another people’s world, and carried it h",
    "img": "/assets/img/far-messengers-cover.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/que-es-un-mensajero-lejano/",
+     "title": "Qué es un mensajero lejano",
+     "dek": "Lo enseño entre las secuoyas este fin de semana. Es el libro cuatro. Es el doctorado. Y es aquello alrededor de lo cual he dado vueltas toda mi vida sin saber cómo llamarlo.",
+     "pillar": "Los libros · El doctorado"
+    },
+    "ja": {
+     "href": "/ja/tooki-shisha-to-wa-nani-ka/",
+     "title": "遠き使者とは何か",
+     "dek": "今週末、レッドウッドの森でこれを教える。第四巻であり、博士課程であり、そして、名づけ方も知らぬまま私が一生めぐり続けてきたものだ。",
+     "pillar": "書物 · 博士課程"
+    },
+    "lt": {
+     "href": "/lt/kas-yra-tolimasis-pasiuntinys/",
+     "title": "Kas yra tolimasis pasiuntinys",
+     "dek": "Šį savaitgalį to mokau tarp sekvojų. Tai ketvirtoji knyga. Tai daktaro disertacija. Ir tai tai, aplink ką sukausi visą gyvenimą, nežinodamas, kaip tai pavadinti.",
+     "pillar": "Knygos · Daktaro studijos"
+    }
+   }
   },
   {
    "slug": "the-ground-is-the-argument",
@@ -1811,9 +1831,9 @@
    "lane": "news"
   },
   {
-   "title": "What Does Flourishing Mean to Educators?",
-   "url": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
-   "dek": "What does flourishing mean in the context of education, and how do we create school climates that promote flourishing for adults and students alike? According to scientists, flourishing is…",
+   "title": "Our Favorite Parenting Books of 2026",
+   "url": "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026",
+   "dek": "In 2026, families and people who support families are grappling with important questions, including how we can support child, teen, and parent mental health, and how we can navigate…",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -1891,11 +1911,11 @@
    "lane": "culture"
   },
   {
-   "title": "Did Astronomers Find the First Known Moons Beyond Our Solar System? New Detections Point to the 'Best Exomoon Candidates to Date'",
-   "url": "https://www.smithsonianmag.com/smart-news/did-astronomers-find-the-first-known-moons-beyondo-our-solar-system-new-detections-point-to-the-best-exomoon-candidates-to-date-180990023/",
-   "dek": "A team of researchers used an exoplanet-hunting technique to search for distant moons orbiting young “rogue” planets, which don’t have host stars. They found three strong candidates",
+   "title": "Anthropic's A.I. Helped an Astrophysicist Identify a New Dwarf Planet Candidate in Our Solar System by Scouring Public Data",
+   "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-helped-an-astrophysycist-identify-a-new-dwarf-planet-candidate-in-our-solar-system-by-scouring-public-data-180990051/",
+   "dek": "Artificial intelligence seems to be dominating the field of theoretical mathematics. Now, it's entering new areas of science, making discoveries easier and more accessible, but also…",
    "source": "Smithsonian",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "lane": "culture"
   },
   {
@@ -1915,9 +1935,9 @@
    "lane": "news"
   },
   {
-   "title": "Awe-Makers: How Small Forests Can Make a Big Difference",
-   "url": "https://greatergood.berkeley.edu/podcasts/item/awe_makers_how_small_forests_can_make_a_big_difference",
-   "dek": "Explore how pocket forests are bringing nature into unexpected city spaces, supporting biodiversity, and helping people reconnect with the natural world.",
+   "title": "What Does Flourishing Mean to Educators?",
+   "url": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
+   "dek": "What does flourishing mean in the context of education, and how do we create school climates that promote flourishing for adults and students alike? According to scientists, flourishing is…",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -1973,11 +1993,11 @@
    "lane": "news"
   },
   {
-   "title": "ICA realizó piloto de trazabilidad ganadera en Córdoba para avanzar en exportaciones de carne a Estados Unidos",
-   "url": "https://www.agronegocios.co/finca/en-monteria-se-pone-a-prueba-el-seguimiento-del-ganado-que-pide-estados-unidos-4546295",
-   "dek": "El ejercicio se llevó a cabo en Montería y permitió evaluar los procesos de identificación, movilización y seguimiento del ganado desde el predio de origen hasta la planta de beneficio",
+   "title": "Los pediluvios: así funciona la herramienta que ayuda a proteger las pezuñas de las vacas",
+   "url": "https://www.agronegocios.co/finca/los-pediluvios-asi-funciona-la-herramienta-que-ayuda-a-proteger-las-pezunas-de-las-vacas-4546376",
+   "dek": "La herramienta funciona mediante el paso de los animales por una pequeña piscina o canal que contiene agua con una solución desinfectante",
    "source": "Agronegocios",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "lane": "land"
   },
   {
@@ -2153,28 +2173,20 @@
    "lane": "culture"
   },
   {
-   "title": "TBT ragina ES nedelsiant veikti dėl JAV sankcijų",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/tbt-ragina-es-nedelsiant-veikti-del-jav-sankciju-57-2829484?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Tarptautinis Baudžiamasis Teismas (TBT), atsiimdamas svarbiausią bloko žmogaus teisių apdovanojimą, antradienį paragino Europos Sąjungą (ES) nedelsiant veikti, kad padėtų jam toliau dirbti…",
+   "title": "Jaunuolių kompanija internete surengė transliaciją, kaip bute vartojami narkotikai",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/jaunuoliu-kompanija-internete-surenge-transliacija-kaip-bute-vartojami-narkotikai-59-2829552?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Nežinia kokiu tikslu, norėdama pasigirti ar pademonstruoti menamą drąsa, jaunuolių kompanija socialiniame tinkle paviešino įrašą, kaip vartoja narkotines medžiagas. Teisėsaugos atsako ilgai…",
    "source": "15min Kultūra",
    "date": "2026-12-15",
    "lane": "culture"
   },
   {
-   "title": "Sąmyšis literatūros pasaulyje: „Poezijos pavasaris“ ir „Pirmoji knyga“ liko be finansavimo",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3145126/samysis-literaturos-pasaulyje-poezijos-pavasaris-ir-pirmoji-knyga-liko-be-finansavimo",
-   "dek": "Lietuvos kultūros tarybai (LKT) paskelbus meno sričių projektų finansavimo rezultatus, paaiškėjo, kad finansavimas neskirtas tarptautiniam festivaliui „Poezijos pavasaris“ ir „Pirmosios…",
+   "title": "„Vilnius Mama Jazz“ jubiliejinius metus užbaigė Europos džiazo grandų pasirodymais",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3145174/vilnius-mama-jazz-jubiliejinius-metus-uzbaige-europos-dziazo-grandu-pasirodymais",
+   "dek": "Gruodžio 13 d. Lietuvos nacionalinio dramos teatro Naujojoje salėje nuskambėjo baigiamieji 25-ojo tarptautinio džiazo festivalio „Vilnius Mama Jazz“ akordai. Tęsdamas praėjusiais metais…",
    "source": "LRT Kultūra",
    "date": "2026-12-15",
    "lane": "culture"
-  },
-  {
-   "title": "„Sukūrė golemą, tačiau nežino, kaip jį suvaldyti“: ekspertai – apie slaptą DI agentų kalbą ir kodėl brangs analoginis gyvenimas",
-   "url": "https://www.bernardinai.lt/sukure-golema-taciau-nezino-kaip-ji-suvaldyti-ekspertai-apie-slapta-di-agentu-kalba-ir-kodel-brangs-analoginis-gyvenimas/",
-   "dek": "Dirbtinis intelektas šiuolaikiniame gyvenime vis labiau peržengia techninio įrankio ribas – jis keičia saugumo sampratą, geopolitikos pusiausvyrą, žmogaus mąstymo įpročius ir kūrybos…",
-   "source": "Bernardinai",
-   "date": "2026-12-15",
-   "lane": "news"
   },
   {
    "title": "Verslas po penkiasdešimties: sukauptą profesinę patirtį pasitelkia spręsdamos visuomenės problemas",
@@ -2207,6 +2219,14 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-12-10",
    "lane": "culture"
+  },
+  {
+   "title": "TBT ragina ES nedelsiant veikti dėl JAV sankcijų",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/tbt-ragina-es-nedelsiant-veikti-del-jav-sankciju-57-2829484?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Tarptautinis Baudžiamasis Teismas (TBT), atsiimdamas svarbiausią bloko žmogaus teisių apdovanojimą, antradienį paragino Europos Sąjungą (ES) nedelsiant veikti, kad padėtų jam toliau dirbti…",
+   "source": "15min Kultūra",
+   "date": "2026-12-15",
+   "lane": "culture"
   }
  ],
  "found_india": [
@@ -2227,9 +2247,9 @@
    "lane": "news"
   },
   {
-   "title": "From intimate hygiene to infection treatment: Understanding role of warm water in vaginal health",
-   "url": "https://www.hindustantimes.com/lifestyle/health/from-intimate-hygiene-to-infection-treatment-understanding-role-of-warm-water-in-vaginal-health-101797322376896.html",
-   "dek": "A gynaecologist shares what every woman should know about vaginal infections, hygiene and medical treatment.",
+   "title": "From ovulation to sperm health: Understanding what at-home fertility tests can actually measure",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-ovulation-to-sperm-health-understanding-what-at-home-fertility-tests-can-actually-measure-101797330150021.html",
+   "dek": "An expert explains what at-home fertility tests measure, how reliable the results are, and why they cannot replace a comprehensive fertility assessment.",
    "source": "Hindustan Times Health",
    "date": "2026-12-15",
    "lane": "running"
