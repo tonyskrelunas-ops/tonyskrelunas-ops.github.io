@@ -838,5 +838,25 @@
    "dek": "Šį savaitgalį to mokau tarp sekvojų. Tai ketvirtoji knyga. Tai daktaro disertacija. Ir tai tai, aplink ką sukausi visą gyvenimą, nežinodamas, kaip tai pavadinti.",
    "pillar": "Knygos · Daktaro studijos"
   }
+ },
+ "the-yelling-before-the-feast": {
+  "es": {
+   "href": "/es/los-gritos-antes-del-banquete/",
+   "title": "Los gritos antes del banquete",
+   "dek": "Tratan de superarse unos a otros, tratan de ser perfectos.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/utage-no-mae-no-donarigoe/",
+   "title": "宴の前の怒鳴り声",
+   "dek": "互いに張り合い、完璧であろうとしている。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/saukimas-pries-puota/",
+   "title": "Šaukimas prieš puotą",
+   "dek": "Jie stengiasi vienas kitą pralenkti, stengiasi būti tobuli.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
