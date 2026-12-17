@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T21:00:31",
+ "generated": "2026-12-17T13:42:09",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "They're trying to outdo each other, they're trying to be perfect.",
    "img": "/assets/img/journal-1215/the-yelling-before-the-feast-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/los-gritos-antes-del-banquete/",
+     "title": "Los gritos antes del banquete",
+     "dek": "Tratan de superarse unos a otros, tratan de ser perfectos.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/utage-no-mae-no-donarigoe/",
+     "title": "宴の前の怒鳴り声",
+     "dek": "互いに張り合い、完璧であろうとしている。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/saukimas-pries-puota/",
+     "title": "Šaukimas prieš puotą",
+     "dek": "Jie stengiasi vienas kitą pralenkti, stengiasi būti tobuli.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "what-my-family-told-at-night",
@@ -1815,11 +1835,11 @@
  ],
  "found": [
   {
-   "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
-   "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
-   "dek": "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada. 9 people were ultimately treated for minor injuries, having just…",
+   "title": "‘Sistine Chapel of the Andes’ and its Sumptuous Murals Reopen Following Years of Restoration",
+   "url": "https://www.goodnewsnetwork.org/sistine-chapel-of-the-andes-and-its-sumptuous-murals-reopen-following-years-of-restoration/",
+   "dek": "A 17th century church adorned with spectacular murals of biblical scenes infused with indigenous Andean imagery has reopened in Bolivia following an extensive restoration. Known as the…",
    "source": "Good News Network",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "lane": "news"
   },
   {
@@ -1839,11 +1859,11 @@
    "lane": "research"
   },
   {
-   "title": "A Case for Distance Running Ecumenism",
-   "url": "https://www.irunfar.com/a-case-for-distance-running-ecumenism",
-   "dek": "The post A Case for Distance Running Ecumenism appeared first on iRunFar. Sabrina Little writes about how even as runners in different disciplines, we're more alike than we are different. A…",
+   "title": "Welcome to iRunFar 3.0!",
+   "url": "https://www.irunfar.com/irunfar-version-3-launch",
+   "dek": "The post Welcome to iRunFar 3.0! appeared first on iRunFar. iRunFar 3.0 is the next generation of the trail and ultra institution. Welcome to iRunFar 3.0! by Meghan Hicks.",
    "source": "iRunFar",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "lane": "running"
   },
   {
@@ -1855,9 +1875,9 @@
    "lane": "running"
   },
   {
-   "title": "Inside Europe’s intentionally slow marathon",
-   "url": "https://runningmagazine.ca/the-scene/inside-europes-intentionally-slow-marathon/",
-   "dek": "A race where athletes are meant to enjoy the scenery The post Inside Europe’s intentionally slow marathon appeared first on Canadian Running Magazine.",
+   "title": "AIU suspends recreational runner for doping",
+   "url": "https://runningmagazine.ca/the-scene/aiu-suspends-recreational-runner-for-doping/",
+   "dek": "Brazil's Lais Mascarenhas Gomes Araújo, a 2:57 marathoner, tested positive for a banned substance at a local race The post AIU suspends recreational runner for doping appeared first on…",
    "source": "Canadian Running",
    "date": "2026-12-16",
    "lane": "running"
@@ -1871,9 +1891,9 @@
    "lane": "land"
   },
   {
-   "title": "How to Store Your Root Crops in Winter",
-   "url": "https://modernfarmer.com/2026/12/winter-root-crop-storage/",
-   "dek": "Just because it's cold in your basement, or storage area, it may still be too warm to keep carrots until spring. Find out how to store root vegetables, depending on the type. The post How…",
+   "title": "7 Animals That Help Protect Your Homestead From Predators",
+   "url": "https://modernfarmer.com/2026/12/homestead-guardian-animals/",
+   "dek": "Adding a homestead guardian to your pack of animals is almost always a smart choice. But the question is, what animal should you pick? Depending on what you are protecting from, there are a…",
    "source": "Modern Farmer",
    "date": "2026-12-16",
    "lane": "land"
@@ -1887,19 +1907,19 @@
    "lane": "land"
   },
   {
-   "title": "These Migrant Birds Adopt Alter Egos When They Head South for Winter",
-   "url": "https://www.audubon.org/magazine/these-migrant-birds-adopt-alter-egos-when-they-head-south-winter",
-   "dek": "Avid birders know that some species change their looks with the seasons. Male Indigo Buntings molt from blue to brown in fall, black-hooded adult Laughing Gulls become mostly white-headed…",
+   "title": "For Some Foragers, Invasive Plants Are a Delicious Problem to Solve",
+   "url": "https://www.audubon.org/magazine/foraging-invasive-plants",
+   "dek": "From dense forests to city parks, invasive plants are on the rise. By crowding out native vegetation, these invasives can devastate ecosystems and dramatically reduce food and shelter for…",
    "source": "Audubon",
    "date": "2026-12-16",
    "lane": "animals"
   },
   {
-   "title": "In the words of Chief Raoni, defender of the Amazon, who has died",
-   "url": "https://news.mongabay.com/2026/12/in-the-words-of-chief-raoni-who-passed-away-in-2026/",
-   "dek": "Chief Raoni Metuktire, a prominent figure who pushed for the protection of the Amazon rainforest, died on Dec. 14, 2026. Since making contact with non-Indigenous Brazilians in the Xingu…",
+   "title": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
+   "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
+   "dek": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to…",
    "source": "Mongabay",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "lane": "animals"
   },
   {
@@ -1919,9 +1939,9 @@
    "lane": "culture"
   },
   {
-   "title": "Food Banks Nationwide See Millions of Dollars After Mackenzie Scott’s Record $1 Billion Donation",
-   "url": "https://www.goodnewsnetwork.org/mackenzie-scott-feeding-america-food-banks/",
-   "dek": "Food banks across the country are learning how much of MacKenzie Scott’s record $1 billion gift to Feeding America is coming their way, and many are already planning more food, deliveries…",
+   "title": "First Responders Execute Daring Road Tunnel Rescue Moments Before Massive Fireball",
+   "url": "https://www.goodnewsnetwork.org/first-responders-execute-daring-road-tunnel-rescue-moments-before-massive-fireball/",
+   "dek": "First responders executed a daring and successful rescue of trapped drivers from a 15-car pile-up inside a tunnel in Nevada. 9 people were ultimately treated for minor injuries, having just…",
    "source": "Good News Network",
    "date": "2026-12-16",
    "lane": "news"
@@ -1943,11 +1963,11 @@
    "lane": "research"
   },
   {
-   "title": "Too Young to Run Long?",
-   "url": "https://www.irunfar.com/too-young-to-run-long",
-   "dek": "The post Too Young to Run Long? appeared first on iRunFar. A reflection on why adolescent participation in endurance sports should be welcomed, not discouraged. Too Young to Run Long? by…",
+   "title": "A Case for Distance Running Ecumenism",
+   "url": "https://www.irunfar.com/a-case-for-distance-running-ecumenism",
+   "dek": "The post A Case for Distance Running Ecumenism appeared first on iRunFar. Sabrina Little writes about how even as runners in different disciplines, we're more alike than we are different. A…",
    "source": "iRunFar",
-   "date": "2026-12-15",
+   "date": "2026-12-16",
    "lane": "running"
   },
   {
@@ -2009,9 +2029,9 @@
    "lane": "land"
   },
   {
-   "title": "Las descargas eléctricas tienen en jaque al perezoso de crin en Brasil, la ciencia ciudadana busca salvarlo",
-   "url": "https://es.mongabay.com/short-article/2026/12/ciencia-ciudadana-salvar-perezoso-crin-deforestacion-descargas-electricas-brasil/",
-   "dek": "El futuro del perezoso de crin en la costa norte de Bahía, en Brasil, pende de un hilo. Clasificada como en peligro de extinción en la Lista Roja de la UICN y como vulnerable por el…",
+   "title": "Un nuevo murciélago con cara de perro revela la extraordinaria biodiversidad del bosque de la Mata Atlántica",
+   "url": "https://es.mongabay.com/short-article/2026/12/nuevo-murcielago-cara-perro-revela-extraordinaria-biodiversidad-bosque-mata-atlantica/",
+   "dek": "Un equipo de científicos describió una nueva especie de murciélago insectívoro del género conocido como cara de perro, por la forma de la cabeza y el hocico. Se trata del murciélago cara de…",
    "source": "Mongabay Latam",
    "date": "",
    "lane": "animals"
@@ -2025,17 +2045,17 @@
    "lane": "culture"
   },
   {
-   "title": "Clara Peñalver: «Crear es la única forma de vida que soy capaz de imaginar»",
-   "url": "https://www.jotdown.es/2026/12/clara-penalver-entrevista/",
-   "dek": "Clara Peñalver (Sevilla, 1983) nació el Día del Libro, estudió Biología en la Universidad de Granada, vendió paquetes de Vodafone y tarjetas de crédito a puerta fría, visitó médicos para la…",
+   "title": "La hipótesis más peligrosa en el II Premio de Amiguetes Maurici Lucena",
+   "url": "https://www.jotdown.es/2026/12/la-hipotesis-mas-peligrosa-en-el-ii-premio-de-amiguetes-maurici-lucena/",
+   "dek": "El 15 de julio de este año me concedí el Premio Jot Down de Periodismo Insobornable. Al día siguiente, 16 de julio, Aena prorrogó por novecientos nueve mil euros el contrato de organización…",
    "source": "Jot Down",
    "date": "2026-12-16",
    "lane": "culture"
   },
   {
-   "title": "Zenda recomienda: Vivac, de Gabrielle Filteau-Chiba",
-   "url": "https://www.zendalibros.com/zenda-recomienda-vivac-de-gabrielle-filteau-chiba/",
-   "dek": "La propia editorial apunta, acerca de la obra: “Tras el invierno que comenzaba al final de Salvajinas, Raphaëlle y Anouk se incorporan a la comunidad de la Granja Orléane, dedicada a la…",
+   "title": "La novela histórica “El Profeta”, de José María Zavala, será llevada al cine en Hollywood",
+   "url": "https://www.zendalibros.com/la-novela-historica-el-profeta-de-jose-maria-zavala-sera-llevada-al-cine-en-hollywood/",
+   "dek": "Zavala, también académico del cine español, ha realizado estas afirmaciones en Logroño antes de presentar el libro La Madre, que es la segunda parte de El Profeta, dentro del XVI Foro…",
    "source": "Zenda Libros",
    "date": "2026-12-16",
    "lane": "culture"
@@ -2083,14 +2103,6 @@
    "lane": "news"
   },
   {
-   "title": "修理に50万円、中古の価格も1.5倍！ 農機具高騰に直面する農業経営の厳しい現実【転生レベル44】",
-   "url": "https://agri.mynavi.jp/2026_12_16_629783/",
-   "dek": "異世界のルールを理解し、コツコツと努力を重ねた結果、ついに地域の農家が集まる部会のトップに上り詰めた僕・平松ケン。 肥料や農薬、農業資材など、さまざまなものの値上がりに頭を悩ませていた僕だったが、ある日、長年愛用してきたトラクターが故障してしまった。地元の農機具店に修理を依頼したものの、交換部品が手に入らず、提示された見積金額は当初の想定を大幅に上回るものだった。…",
-   "source": "マイナビ農業",
-   "date": "2026-12-15",
-   "lane": "land"
-  },
-  {
    "title": "【進化するアンテナショップ】日本酒ソムリエAIから絶品おにぎりまで、コメを味わう3店：新潟県/富山県/山形県飯豊町",
    "url": "https://www.nippon.com/ja/articles/-/58054",
    "dek": "東京のアンテナショップは各地の特色を競い合う地方自治体のパビリオンとして進化を続けている。日本の食の原点であるコメと、そのコメから生まれる日本酒を存分に楽しめる体験型の店も登場。「銀座・新潟情報館 THE NIIGATA」はその筆頭だ。富山県と山形県飯豊町を加えた3店を紹介する。",
@@ -2123,35 +2135,91 @@
    "lane": "news"
   },
   {
-   "title": "「農業は稼げるに違いない」と、中古耕運機１台で脱サラ就農。収入2.5倍の転機と、観光農園として目指す先",
-   "url": "https://agri.mynavi.jp/2026_12_13_629300/",
-   "dek": "大阪府岸和田市にある人気の道の駅「愛彩（あいさい）ランド」。このすぐ近くに、昨年オープンした「岸和田ブルーベリーパーク」はある。2018年の台風被害を受け、雑木林のようになっていたみかん農園が、2年がかりでブルーベリー農園へと生まれ変わった場所だ。…",
-   "source": "マイナビ農業",
-   "date": "2026-12-12",
-   "lane": "land"
+   "title": "東大寺法華堂 金剛力士像：六田知弘の古仏巡礼",
+   "url": "https://www.nippon.com/ja/articles/-/57940",
+   "dek": "甲冑（かっちゅう）で武装する金剛力士像。本尊を守護するため仏敵を威嚇する表情のコントラストにも注目してほしい。",
+   "source": "Nippon.com",
+   "date": "2026-12-08",
+   "lane": "culture"
+  },
+  {
+   "title": "住民のやりたいことが、2年で123件の活動に。石川県能美市のコミュニティナースが取り組む、「楽縁」を広げる地域づくり【イベントレポート】",
+   "url": "https://ideasforgood.jp/2026/12/11/hitokara-chiikizukuri-report/",
+   "dek": "石川県能美市で、公民館でのスマホの相談などを通じて住民のやりたいことを集めてきたコミュニティナースの橋本健太郎氏の講演と参加者の議論から、官民が一緒に地域をつくるとき、住民や行政、企業がそれぞれの役割を広げながらどう関わり合えるのかを探りました。「人から始まる地域づくり」マルチセクター座談会第1回の様子をレポートします。 The post…",
+   "source": "IDEAS FOR GOOD",
+   "date": "2026-12-10",
+   "lane": "news"
   }
  ],
  "found_lt": [
   {
-   "title": "Trečiadienio katechezė. Pažinkime ir remkime Rytų Bažnyčias",
-   "url": "https://www.bernardinai.lt/treciadienio-katecheze-pazinkime-ir-remkime-rytu-baznycias/",
-   "dek": "Visų pirma Šventasis Tėvas kalbėjo, primindamas istorines ištakas, apie tai, kas yra Rytų Bažnyčios.",
+   "title": "Kalėdos Vilniaus Bernardinuose: gyva prakartėlė, mugė, trys šventiniai koncertai ir šv. Mišių laikai",
+   "url": "https://www.bernardinai.lt/kaledos-vilniaus-bernardinuose-gyva-prakartele-muge-trys-sventiniai-koncertai-ir-sv-misiu-laikai/",
+   "dek": "Vilniaus Šv. Pranciškaus Asyžiečio (Bernardinų) bažnyčia ir šiemet kviečia švęsti Kalėdas bendrystėje. Šventinė programa prasideda jau gruodžio 20 dieną mugės šurmuliu ir muzika, o nuo…",
    "source": "Bernardinai",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "lane": "news"
   },
   {
-   "title": "Lazerinė 3D spauda: ar implantus galėsime formuoti tiesiai žmogaus organizme?",
-   "url": "https://mokslolietuva.lt/2026/12/lazerine-3d-spauda-ar-implantus-galesime-formuoti-tiesiai-zmogaus-organizme/",
-   "dek": "Medicininius implantus įprasta pirmiausia pagaminti, o tuomet chirurginiu būdu įsodinti į organizmą. Ateityje kai kuriuos iš jų būtų galima formuoti …",
+   "title": "Laisvės kovų ir valstybės istorinės atminties komisijos konferencijoje aptartas K. Griniaus politinis palikimas ir 1926 m. perversmo pamokos",
+   "url": "https://mokslolietuva.lt/2026/12/laisves-kovu-ir-valstybes-istorines-atminties-komisijos-konferencijoje-aptartas-k-griniaus-politinis-palikimas-ir-1926-m-perversmo-pamokos/",
+   "dek": "„Kalbėti apie demokratiją, kovoti už demokratiją gali būti tiktai per vėlu, bet niekada ne per anksti“, – praėjusiame amžiuje pabrėžė …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "lane": "research"
   },
   {
    "title": "Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu",
    "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/",
    "dek": "Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pasiekimus ir…",
+   "source": "Gamtos tyrimai",
+   "date": "2026-12-16",
+   "lane": "animals"
+  },
+  {
+   "title": "Pirmoji „Kaunas Jazz 2027” žvaigždė – JAV trimitininkas Marquisas Hillas",
+   "url": "https://kaunaspilnas.lt/pirmoji-festivalio-kaunas-jazz-2027-zvaigzde-dramos-teatre-garsus-jav-trimitininkas-marquisas-hillas/",
+   "dek": "Tarptautinis festivalis „Kaunas Jazz“ skelbia dar vieną savo 2027-ųjų sezono koncertą. Balandžio 23-ąją, penktadienį, Nacionaliniame Kauno dramos teatre pasirodymą surengs vienas ryškiausių…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-17",
+   "lane": "culture"
+  },
+  {
+   "title": "Kai muziejus tampa kūrybos laboratorija: kuo 2026-aisiais gyveno „Kūrybatorija“?",
+   "url": "https://lnm.lt/aktualijos/kai-muziejus-tampa-kurybos-laboratorija-kuo-2026-aisiais-gyveno-kurybatorija/",
+   "dek": "Ką muziejus gali pasiūlyti ne tik savo lankytojams, bet ir tiems, kurie kuria jo turinį? Kaip profesionalų kūrybos procesas gali tapti prasminga patirtimi vietos bendruomenei? Į šiuos…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-11",
+   "lane": "culture"
+  },
+  {
+   "title": "Lietuva Kyjivui perdavė pirmąją iš 79 ES finansuojamų mobiliųjų slėptuvių",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/lietuva-kyjivui-perdave-pirmaja-is-79-es-finansuojamu-mobiliuju-sleptuviu-56-2831450?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Ukrainos sostinėje Kyjive ketvirtadienį perduota naudoti pirmoji iš 79 Europos Sąjungos finansuojamų mobiliųjų slėptuvių, kurias Ukrainoje įrengs Lietuvos tarptautinių partnerysčių centras.",
+   "source": "15min Kultūra",
+   "date": "2026-12-17",
+   "lane": "culture"
+  },
+  {
+   "title": "Sostinė kultūros ir meno edukacijų programoms kasmet skirs 250 tūkst. eurų",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3147350/sostine-kulturos-ir-meno-edukaciju-programoms-kasmet-skirs-250-tukst-euru",
+   "dek": "Vilniaus kultūros organizacijos nuo ketvirtadienio kviečiamos teikti paraiškas naujam kultūros ir meno edukacinių programų finansavimo konkursui. 2027–2029 metų laikotarpiu keturioms…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-17",
+   "lane": "culture"
+  },
+  {
+   "title": "„Agathum“ vadovas apie VDU fondą: tai lyg prižiūrimas sodas, kuris gali duoti derlių daug metų",
+   "url": "https://mokslolietuva.lt/2026/12/agathum-vadovas-apie-vdu-fonda-tai-lyg-priziurimas-sodas-kuris-gali-duoti-derliu-daug-metu/",
+   "dek": "„Mūsų šeimos gyvenimas ir veikla jau daug metų susiję su Kaunu. Norime prisidėti prie Vytauto Didžiojo universiteto (VDU), kuris miestui …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-17",
+   "lane": "research"
+  },
+  {
+   "title": "Gamtos tyrimų centro mokslininkai prisidėjo prie naujos mineralų ekspozicijos Visagine",
+   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkai-prisidejo-prie-naujos-mineralu-ekspozicijos-visagine/",
+   "dek": "Visagino miesto muziejuje atidaryta įspūdinga mineralų ekspozicija, kurioje pristatoma apie 1 500 eksponatų kolekcija. Prie jos parengimo savo mokslinėmis žiniomis ir ekspertine patirtimi…",
    "source": "Gamtos tyrimai",
    "date": "2026-12-16",
    "lane": "animals"
@@ -2165,77 +2233,29 @@
    "lane": "culture"
   },
   {
-   "title": "Kai muziejus tampa kūrybos laboratorija: kuo 2026-aisiais gyveno „Kūrybatorija“?",
-   "url": "https://lnm.lt/aktualijos/kai-muziejus-tampa-kurybos-laboratorija-kuo-2026-aisiais-gyveno-kurybatorija/",
-   "dek": "Ką muziejus gali pasiūlyti ne tik savo lankytojams, bet ir tiems, kurie kuria jo turinį? Kaip profesionalų kūrybos procesas gali tapti prasminga patirtimi vietos bendruomenei? Į šiuos…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-12-11",
-   "lane": "culture"
-  },
-  {
-   "title": "Latvijoje už šnipinėjimą Rusijai nuteistas kalėti apsaugos darbuotojas",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/latvijoje-uz-snipinejima-rusijai-nuteistas-kaleti-apsaugos-darbuotojas-57-2830798?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Rygos miesto teismas vieną Latvijos pilietį trečiadienį nuteisė aštuonerius metus ir 10 mėnesių kalėti už tai, kad, dirbdamas apsaugos darbuotoju vienoje Rygos parduotuvėje, jis šnipinėjo…",
-   "source": "15min Kultūra",
-   "date": "2026-12-16",
-   "lane": "culture"
-  },
-  {
-   "title": "Jonavietė kuria pagalves su nertais įsiuvais: galimybės sustoti nematau",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3132331/jonaviete-kuria-pagalves-su-nertais-isiuvais-galimybes-sustoti-nematau",
-   "dek": "Nuo vaikystės Kristiną Adukaitę lydintis pomėgis šiandien tapęs ne tik kūryba, bet ir tautodailės paveldo tyrinėjimais. Vąšeliu nerianti jonavietė prieš kurį laiką susidomėjo mažai tyrinėta…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-16",
-   "lane": "culture"
-  },
-  {
-   "title": "ES: įmonėms turi būti uždrausta atleisti darbuotojus pasitelkiant DI",
-   "url": "https://www.bernardinai.lt/es-imonems-turi-buti-uzdrausta-atleisti-darbuotojus-pasitelkiant-di/",
-   "dek": "Įmonėms turėtų būti uždrausta leisti dirbtiniam intelektui atleisti darbuotojus, antradienį pareiškė Europos Sąjunga (ES). Kartu Bendrija pasiūlė naujas taisykles, skirtas geriau apsaugoti…",
-   "source": "Bernardinai",
-   "date": "2026-12-16",
-   "lane": "news"
-  },
-  {
-   "title": "Atnaujintos Dirbtinio intelekto etiško naudojimo mokslo ir studijų procese gairės",
-   "url": "https://mokslolietuva.lt/2026/12/atnaujintos-dirbtinio-intelekto-etisko-naudojimo-mokslo-ir-studiju-procese-gaires/",
-   "dek": "informuojame, kad 2026 m. gruodžio 10 d. patvirtintos atnaujintos Dirbtinio intelekto etiško naudojimo mokslo ir studijų procese gairės. Gairėse aptariamos dirbtinio …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-16",
-   "lane": "research"
-  },
-  {
-   "title": "Gamtos tyrimų centro mokslininkai prisidėjo prie naujos mineralų ekspozicijos Visagine",
-   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkai-prisidejo-prie-naujos-mineralu-ekspozicijos-visagine/",
-   "dek": "Visagino miesto muziejuje atidaryta įspūdinga mineralų ekspozicija, kurioje pristatoma apie 1 500 eksponatų kolekcija. Prie jos parengimo savo mokslinėmis žiniomis ir ekspertine patirtimi…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-12-16",
-   "lane": "animals"
-  },
-  {
-   "title": "Čia ateina žmonės: „Caritas“ dienos centras „Ateik“",
-   "url": "https://kaunaspilnas.lt/cia-ateina-zmones-caritas-dienos-centrasateik/",
-   "dek": "Kol pro langą stebiu, kaip vėjas nešioja geltonus lapus, o tingi rytinė saulė lėtai budina daugiabučiuose besiilsinčius žmones, pašnekovė nuskuba užkaisti vandens. Sėdžiu ant kėdės, geriame…",
-   "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-16",
-   "lane": "culture"
-  },
-  {
    "title": "Kazio Morkūno vitražų projektų atgimimas: restauravimo darbai ir tarptautinis įvertinimas",
    "url": "https://lnm.lt/aktualijos/kazio-morkuno-vitrazu-projektu-atgimimas-restauravimo-darbai-ir-tarptautinis-ivertinimas/",
    "dek": "Lietuvos nacionalinis muziejus (LNM), bendradarbiaudamas su LNDM Prano Gudyno restauravimo centru tęsia vieno iškiliausių Lietuvos vitražo meistrų Kazio Morkūno kūrybinio palikimo…",
    "source": "Nacionalinis muziejus",
    "date": "2026-12-10",
    "lane": "culture"
+  },
+  {
+   "title": "Kalta pripažinta Lina Jaruševičienė: man teko atsakyti už rimtesnių pareigūnų veiksmus",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/kalta-pripazinta-lina-jaruseviciene-man-teko-atsakyti-uz-rimtesniu-pareigunu-veiksmus-59-2831448?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Greitųjų COVID-19 testų byloje kalta pripažinta buvusi sveikatos apsaugos viceministrė Lina Jaruševičienė sako, kad jai teko atsakyti už aukštesnes pareigas užimančių asmenų veiksmus.",
+   "source": "15min Kultūra",
+   "date": "2026-12-17",
+   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "The Grass That Once Kept Indian Homes Cool Is Also Used to Make Beautiful Handicrafts in Bihar",
-   "url": "https://thebetterindia.com/culture/sikki-grass-craft-bihar-khus-vetiver-12915610",
-   "dek": "In Rampur village in Bihar’s Madhubani district, artisans bend, cut and paste golden strands of grass to create intricate wall hangings. The grass they work with is something many Indian…",
+   "title": "The Architect Who Turned Down a Swiss Job & Used Mock Tests to Crack UPSC With AIR 164",
+   "url": "https://thebetterindia.com/governance/ambika-raina-architect-switzerland-upsc-air-164-12917652",
+   "dek": "After years of studying architecture, Ambika Raina had the chance to build a career in Switzerland. An internship at a firm in Zurich had opened up opportunities abroad for the young…",
    "source": "The Better India",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "lane": "news"
   },
   {
@@ -2247,11 +2267,11 @@
    "lane": "news"
   },
   {
-   "title": "1 ingredient to add to your winter meals for stronger bones, according to an orthopaedic surgeon",
-   "url": "https://www.hindustantimes.com/lifestyle/health/1-ingredient-to-add-to-your-winter-meals-for-stronger-bones-according-to-an-orthopaedic-surgeon-101797413307357.html",
-   "dek": "Sesame seeds, a popular winter ingredient, contain minerals that help maintain bone strength and density.",
+   "title": "Doctor shares 7 tips for reheating leftovers safely and suggests this 2-hour rule to follow for cooked food",
+   "url": "https://www.hindustantimes.com/lifestyle/health/doctor-shares-7-tips-for-reheating-leftovers-safely-and-suggests-this-2-hour-rule-to-follow-for-cooked-food-101797501992859.html",
+   "dek": "Learn from an expert on how to properly store your food and then put it in your oven for reheating.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "lane": "running"
   },
   {
@@ -2263,11 +2283,11 @@
    "lane": "land"
   },
   {
-   "title": "Red Panda Conservation in Eastern Nepal",
-   "url": "https://roundglasssustain.com/photo-stories/red-panda-conservation-eastern-nepal",
-   "dek": "In a remote corner of eastern Nepal, a handful of families have shown that protecting forests can also secure their own future, and that of one of the most elusive mammals of the Himalayas",
+   "title": "Bird’s the Word | Episode 1: Fantastic Feathers",
+   "url": "https://roundglasssustain.com/films/fantastic-feathers-early-bird",
+   "dek": "Feathers aren't just for show. In nature, they act as built-in pullovers, ultimate camouflage suits, and use them to charm mates. But did you know that some birds use them to play music?",
    "source": "Roundglass Sustain",
-   "date": "2026-12-10",
+   "date": "2026-12-17",
    "lane": "animals"
   },
   {
@@ -2287,11 +2307,11 @@
    "lane": "culture"
   },
   {
-   "title": "Want to Start a Business But Have Little Money? 3 Founders Share How They Began",
-   "url": "https://thebetterindia.com/startup/start-a-business-with-no-external-funding-guide-indian-founders-12911891",
-   "dek": "Remember that business idea you had in school? Perhaps it was a little bakery, a handmade jewellery brand or a small venture selling something you loved making. You had the idea, maybe even…",
+   "title": "‘Designing Vaccines Takes Time’: The 1947 Discovery of Zika and India’s Race Towards a Vaccine",
+   "url": "https://thebetterindia.com/health-care/india-first-zika-vaccine-phase-1-human-trials-12914455",
+   "dek": "In 1947, scientists investigating yellow fever in Uganda noticed that a rhesus monkey kept in a forest developed a fever. When they examined its blood, they discovered a virus that had…",
    "source": "The Better India",
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "lane": "news"
   },
   {
@@ -2321,11 +2341,11 @@
    "lane": "news"
   },
   {
-   "title": "Tibetan Community in Belgium Joyously Commemorates the 37th Anniversary of Nobel Peace Prize of Conferment Upon His Holiness the Dalai Lama",
-   "url": "https://tibet.net/tibetan-community-in-belgium-joyously-commemorates-the-37th-anniversary-of-nobel-peace-prize-of-conferment-upon-his-holiness-the-dalai-lama/",
-   "dek": "Brussels, 12 December: On Saturday, the Tibetan Community in Belgium came together in a vibrant and moving display of gratitude to commemorate the 37th anniversary of the conferment of the…",
+   "title": "Compliance Cell Organises Three-Day Legal Compliance Training for Tibetan Organisations in North & North-East India",
+   "url": "https://tibet.net/compliance-cell-organises-three-day-legal-compliance-training-for-tibetan-organisations-in-north-north-east-india/",
+   "dek": "Dharamshala: The Compliance Cell under the Department of Finance, Central Tibetan Administration (CTA), successfully organised a three-day legal compliance training programme for Tibetan…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-15",
+   "date": "2026-12-17",
    "lane": "news"
   },
   {
@@ -2345,11 +2365,11 @@
    "lane": "news"
   },
   {
-   "title": "Office of Tibet in Taiwan Organises Commemorative Banquet on the 37th Anniversary of His Holiness the Dalai Lama’s Nobel Peace Prize",
-   "url": "https://tibet.net/office-of-tibet-in-taiwan-organises-commemorative-banquet-on-the-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize/",
-   "dek": "Taipei: On the evening of 10 December 2026, from 6:00 PM to 9:00 PM, under the organisation of the Office of Tibet in Taiwan, a grand dinner was held at the Great Skyview Hotel in Wanhua…",
+   "title": "Tibetans in Switzerland and Liechtenstein Commemorate His Holiness the Dalai Lama’s 37th Nobel Peace Prize Anniversary",
+   "url": "https://tibet.net/tibetans-in-switzerland-and-liechtenstein-commemorate-his-holiness-the-dalai-lamas-37th-nobel-peace-prize-anniversary/",
+   "dek": "Bülach, Switzerland: Tibetans in Switzerland and Liechtenstein commemorated the 37th anniversary of the conferment of the Nobel Peace Prize on His Holiness the 14th Dalai Lama with a grand…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-14",
+   "date": "2026-12-17",
    "lane": "news"
   },
   {
@@ -2361,19 +2381,19 @@
    "lane": "culture"
   },
   {
-   "title": "Capital Area Tibetan Association Commemorates the 37th Anniversary of Conferment of Nobel Peace Prize Upon His Holiness the 14th Dalai Lama",
-   "url": "https://tibet.net/capital-area-tibetan-association-commemorates-the-37th-anniversary-of-conferment-of-nobel-peace-prize-upon-his-holiness-the-14th-dalai-lama/",
-   "dek": "Washington, D.C.: The Capital Area Tibetan Association (CATA) joyfully celebrated the 37th anniversary of the conferment of the Nobel Peace Prize upon His Holiness the 14th Dalai Lama…",
+   "title": "Tibetan Community in France Celebrates Anniversary of the Conferment of Nobel Peace Prize Upon His Holiness the Dalai Lama in Paris",
+   "url": "https://tibet.net/tibetan-community-in-france-celebrates-anniversary-of-the-conferment-of-nobel-peace-prize-upon-his-holiness-the-dalai-lama-in-paris/",
+   "dek": "Paris: The Tibetan Community in France, in collaboration with the Bureau du Tibet, Paris, commemorated the 37th anniversary of the conferment of the Nobel Peace Prize on His Holiness the…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-14",
+   "date": "2026-12-17",
    "lane": "news"
   },
   {
-   "title": "Tibetan Community in Switzerland and Liechtenstein Marks International Human Rights Day with Peaceful Demonstration in Geneva",
-   "url": "https://tibet.net/tibetan-community-in-switzerland-and-liechtenstein-marks-international-human-rights-day-with-peaceful-demonstration-in-geneva/",
-   "dek": "Geneva, Switzerland: On 10 December 2026, the Tibetan Community in Switzerland and Liechtenstein organised a peaceful march and demonstration in Geneva to mark International Human Rights…",
+   "title": "Tibetan Community in Belgium Joyously Commemorates the 37th Anniversary of Nobel Peace Prize Conferment Upon His Holiness the Dalai Lama",
+   "url": "https://tibet.net/tibetan-community-in-belgium-joyously-commemorates-the-37th-anniversary-of-nobel-peace-prize-conferment-upon-his-holiness-the-dalai-lama/",
+   "dek": "Brussels, 12 December: On Saturday, the Tibetan Community in Belgium came together in a vibrant and moving display of gratitude to commemorate the 37th anniversary of the conferment of the…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-14",
+   "date": "2026-12-15",
    "lane": "news"
   }
  ]
