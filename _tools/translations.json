@@ -858,5 +858,25 @@
    "dek": "Jie stengiasi vienas kitą pralenkti, stengiasi būti tobuli.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "what-my-family-told-at-night": {
+  "es": {
+   "href": "/es/lo-que-mi-familia-contaba-de-noche/",
+   "title": "Lo que mi familia contaba de noche",
+   "dek": "Las historias de tu familia, las historias del pasado de tu sociedad, te están guiando en este viaje.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/yoru-kazoku-ga-katatta-koto/",
+   "title": "夜、家族が語ったこと",
+   "dek": "あなたの家族の物語、あなたの社会の過去の物語が、この旅であなたを導いている。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/ka-seima-pasakodavo-nakti/",
+   "title": "Ką šeima pasakodavo naktį",
+   "dek": "Jūsų šeimos istorijos, jūsų visuomenės praeities istorijos, jos veda jus šioje kelionėje.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
