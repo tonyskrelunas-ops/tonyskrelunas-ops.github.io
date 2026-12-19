@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T17:40:44",
+ "generated": "2026-12-19T13:42:07",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "I was this weird little kid that was Lithuanian at Navajo, but that's the fortunate thing, it really makes me who I am.",
    "img": "/assets/img/journal-1218/i-was-the-weird-little-kid-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/yo-era-el-nino-raro/",
+     "title": "Yo era el niño raro",
+     "dek": "Yo era un niño raro, un lituano entre los navajos, pero ahí está la fortuna: de verdad me hace quien soy.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/kawatta-kodomo-datta/",
+     "title": "私は変わった子どもだった",
+     "dek": "私は、ナバホの中のリトアニア人という変わった子どもだった。だがそれが幸運なことで、それが本当に私を私にしている。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/as-buvau-keistas-vaikas/",
+     "title": "Aš buvau keistas vaikas",
+     "dek": "Aš buvau keistas vaikas, lietuvis tarp navahų, bet tai ir yra laimė: iš tiesų tai mane padarė tuo, kas esu.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-years-the-pebble-didnt-move",
@@ -1875,11 +1895,11 @@
  ],
  "found": [
   {
-   "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
-   "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
-   "dek": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual…",
+   "title": "Good News in History, December 19",
+   "url": "https://www.goodnewsnetwork.org/events061219/",
+   "dek": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand. Paine knew…",
    "source": "Good News Network",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "news"
   },
   {
@@ -1907,18 +1927,10 @@
    "lane": "running"
   },
   {
-   "title": "You Don’t Know Ohio Hills Until You’ve Run Mohican",
-   "url": "https://www.trailrunnermag.com/races/you-dont-know-ohio-hills-until-youve-run-mohican/",
-   "dek": "Nearly 40 years in, one of the country's oldest 100-milers is still humbling fast runners and welcoming first-timers.",
+   "title": "What the Ikea Marathon Gets Right About Running",
+   "url": "https://www.trailrunnermag.com/races/ikea-marathon-2026/",
+   "dek": "As trail running grapples with the weight of its own success, a growing subculture of delightfully absurd events is optimizing for something else entirely.",
    "source": "Trail Runner",
-   "date": "2026-12-16",
-   "lane": "running"
-  },
-  {
-   "title": "The best earbuds for your winter treadmill arc",
-   "url": "https://runningmagazine.ca/sections/gear/the-best-earbuds-for-your-winter-treadmill-arc/",
-   "dek": "We've been testing some of the best running and gym options to help you find the right fit The post The best earbuds for your winter treadmill arc appeared first on Canadian Running…",
-   "source": "Canadian Running",
    "date": "2026-12-18",
    "lane": "running"
   },
@@ -1947,9 +1959,9 @@
    "lane": "land"
   },
   {
-   "title": "Meet the Next Generation of Conservation Leaders Restoring Chicago’s Wetlands",
-   "url": "https://www.audubon.org/great-lakes/news/meet-next-generation-of-conservation-leaders-restoring-chicagos-wetlands",
-   "dek": "27181(December 18, 2026) — What is it like to be one of the young people spending early mornings out in the urban marshes of southeast Chicago, restoring habitats for birds and people? For…",
+   "title": "A New Farm Bill, a Win for Birds and Working Lands",
+   "url": "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-lands",
+   "dek": "After years of negotiation, Congress passed the Farm, Food, and National Security Act of 2026. The Farm Bill now heads to the President’s desk to be signed into law. Among its provisions…",
    "source": "Audubon",
    "date": "2026-12-18",
    "lane": "animals"
@@ -1963,25 +1975,17 @@
    "lane": "animals"
   },
   {
-   "title": "The Old Brick in Ste. Genevieve, Missouri",
-   "url": "https://www.atlasobscura.com/places/the-old-brick",
-   "dek": "In the heart of Sainte Geneviève, Missouri, a building rumored to be the oldest brick house west of the Mississippi River serves an unlikely regional delicacy: liver dumplings. The Old…",
+   "title": "The Top 10 Foods of 2026",
+   "url": "https://www.atlasobscura.com/articles/the-top-10-foods-of-2026",
+   "dek": "At Gastro Obscura, we’ve been seeking out and sharing the world’s most wondrous food for almost ten years now. In that time, we’ve amassed a collection of nearly 1,400 drinks, dishes…",
    "source": "Atlas Obscura",
    "date": "2026-12-18",
    "lane": "culture"
   },
   {
-   "title": "For Decades, Modern Wars Prevented Researchers From Learning More About This Bloody, 3,000-Year-Old Babylonian Epic Poem. They’ve Now Recovered 120 Lo",
-   "url": "https://www.smithsonianmag.com/smart-news/for-decades-modern-wars-prevented-researchers-from-learning-more-about-this-bloody-3000-year-old-babylonian-epic-poem-they-recovered-120-lost-lines-and-a-plot-twist-for-the-ages-180990078/",
-   "dek": "Drawing largely from four clay tablets excavated decades ago in Iraq, researchers used a vast A.I.-assisted database of Babylonian tablets to help piece together missing fragments of the…",
-   "source": "Smithsonian",
-   "date": "2026-12-17",
-   "lane": "culture"
-  },
-  {
-   "title": "Christmas Lights Were This Pest Control Boss’ Chance to Keep His Team Employed in Winter",
-   "url": "https://www.goodnewsnetwork.org/christmas-lights-were-this-pest-control-boss-chance-to-keep-his-team-employed-in-winter/",
-   "dek": "A New Jersey pest control business owner has swapped bug lights for Christmas lights in a bid to keep his employees earning during the off-season. For about 7 years, Ticked Off Mosquito…",
+   "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
+   "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
+   "dek": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual…",
    "source": "Good News Network",
    "date": "2026-12-18",
    "lane": "news"
@@ -2011,12 +2015,28 @@
    "lane": "running"
   },
   {
-   "title": "What Most Runners Get Wrong About Recovery",
-   "url": "https://www.trailrunnermag.com/training/what-most-runners-get-wrong-about-recovery/",
-   "dek": "Cat’s out of the bag: I am your prototypical 30-something-year-old runner. I log way too many miles in Zone 3, I have nagging injuries that are more clingy than any ex, and I neglect…",
+   "title": "You Don’t Know Ohio Hills Until You’ve Run Mohican",
+   "url": "https://www.trailrunnermag.com/races/you-dont-know-ohio-hills-until-youve-run-mohican/",
+   "dek": "Nearly 40 years in, one of the country's oldest 100-milers is still humbling fast runners and welcoming first-timers.",
    "source": "Trail Runner",
-   "date": "2026-12-10",
+   "date": "2026-12-16",
    "lane": "running"
+  },
+  {
+   "title": "6 Types Of Poultry to Consider For Your Farm",
+   "url": "https://www.hobbyfarms.com/poultry-types-consider-farm/",
+   "dek": "Chickens are an obvious choice for eggs and meat, but also consider other types of poultry. The post 6 Types Of Poultry to Consider For Your Farm appeared first on Hobby Farms.",
+   "source": "Hobby Farms",
+   "date": "2026-12-18",
+   "lane": "land"
+  },
+  {
+   "title": "How to Store Your Root Crops in Winter",
+   "url": "https://modernfarmer.com/2026/12/winter-root-crop-storage/",
+   "dek": "Just because it's cold in your basement, or storage area, it may still be too warm to keep carrots until spring. Find out how to store root vegetables, depending on the type. The post How…",
+   "source": "Modern Farmer",
+   "date": "2026-12-16",
+   "lane": "land"
   }
  ],
  "found_es": [
@@ -2029,27 +2049,19 @@
    "lane": "news"
   },
   {
-   "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
-   "url": "https://climatica.coop/tapa-climatica/",
-   "dek": "Esfera Climática organiza, junto al Col·legi de Periodistes de Catalunya, Climática y Covering Climate Now, una nueva edición de La Tapa Climàtica, un evento para periodistas en el que tres…",
-   "source": "Climática",
-   "date": "2026-12-04",
-   "lane": "news"
-  },
-  {
-   "title": "De la sorprendente biodiversidad del río Hirviente al regreso de un ingeniero de la NASA, las diez noticias que marcaron el 2026 en Inforegión",
-   "url": "https://inforegion.pe/de-la-sorprendente-biodiversidad-del-rio-hirviente-al-regreso-de-un-ingeniero-de-la-nasa-las-diez-noticias-que-marcaron-el-2026-en-inforegion/",
-   "dek": "La biodiversidad, la ciencia, el deporte y el desarrollo regional figuran entre ... La entrada De la sorprendente biodiversidad del río Hirviente al regreso de un ingeniero de la NASA, las…",
+   "title": "San Martín: Cámaras trampa registran osos de anteojos, otorongos, tapires y otros mamíferos esenciales para los ecosistemas amazónicos protegidos",
+   "url": "https://inforegion.pe/san-martin-camaras-trampa-registran-osos-de-anteojos-otorongos-tapires-y-otros-mamiferos-esenciales-para-los-ecosistemas-amazonicos-protegidos/",
+   "dek": "Los bosques de San Martín albergan una importante variedad de animales silvestre... La entrada San Martín: Cámaras trampa registran osos de anteojos, otorongos, tapires y otros mamíferos…",
    "source": "Inforegión",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "lane": "news"
   },
   {
-   "title": "Grupo Anderson’s amplía su trayectoria internacional con nueve galardones en los FIP Festival 2026",
-   "url": "https://www.mexicodesconocido.com.mx/grupo-andersons-en-los-fip-awards.html",
-   "dek": "El grupo restaurantero mexicano se llevó 9 premios de sus 10 nominaciones, durante la 27.ª edición de los FIP Awards 2026. The post Grupo Anderson’s amplía su trayectoria internacional con…",
+   "title": "México ingresa al Foro de las Antiguas Civilizaciones por invitación de Italia",
+   "url": "https://www.mexicodesconocido.com.mx/mexico-ingresa-al-foro-de-las-antiguas-civilizaciones.html",
+   "dek": "¡Nuestro país ya es parte de esta prestigiosa organización que protege el patrimonio histórico! The post México ingresa al Foro de las Antiguas Civilizaciones por invitación de Italia…",
    "source": "México Desconocido",
-   "date": "2026-12-15",
+   "date": "2026-12-18",
    "lane": "land"
   },
   {
@@ -2085,11 +2097,11 @@
    "lane": "culture"
   },
   {
-   "title": "Salvador Amaya: “Puedes tener un Alatriste en casa”",
-   "url": "https://www.zendalibros.com/salvador-amaya-puedes-tener-un-alatriste-en-casa/",
-   "dek": "Salvador Amaya nació en Madrid en 1970 y prácticamente nació también escultor. Hijo de Marino Amaya, creció entre barro, escayola, mármol, hierros, herramientas y aquella extraña bohemia…",
+   "title": "Benjamin Lacombe: “Necesitamos libros para vivir”",
+   "url": "https://www.zendalibros.com/benjamin-lacombe-necesitamos-libros-para-vivir/",
+   "dek": "Así lo ha explicado a EFE Lacombe (París, 1982) en una entrevista realizada durante su visita a Madrid para promocionar esta nueva novela histórica y juvenil editada por Edelvives. Cuenta…",
    "source": "Zenda Libros",
-   "date": "2026-12-17",
+   "date": "2026-12-19",
    "lane": "culture"
   },
   {
@@ -2109,12 +2121,20 @@
    "lane": "news"
   },
   {
-   "title": "FAO abre convocatoria internacional para reconocer a comunidades rurales del Perú que protegen la biodiversidad y sus tradiciones",
-   "url": "https://inforegion.pe/fao-abre-convocatoria-internacional-para-reconocer-a-comunidades-rurales-del-peru-que-protegen-la-biodiversidad-y-sus-tradiciones/",
-   "dek": "Las comunidades rurales del Perú pueden obtener reconocimiento internacional por... La entrada FAO abre convocatoria internacional para reconocer a comunidades rurales del Perú que protegen…",
+   "title": "De la sorprendente biodiversidad del río Hirviente al regreso de un ingeniero de la NASA, las diez noticias que marcaron el 2026 en Inforegión",
+   "url": "https://inforegion.pe/de-la-sorprendente-biodiversidad-del-rio-hirviente-al-regreso-de-un-ingeniero-de-la-nasa-las-diez-noticias-que-marcaron-el-2026-en-inforegion/",
+   "dek": "La biodiversidad, la ciencia, el deporte y el desarrollo regional figuran entre ... La entrada De la sorprendente biodiversidad del río Hirviente al regreso de un ingeniero de la NASA, las…",
    "source": "Inforegión",
    "date": "2026-12-17",
    "lane": "news"
+  },
+  {
+   "title": "Sendero del Espinazo, donde antes pasaba el tren, hoy se cruza la sierra a pie",
+   "url": "https://www.mexicodesconocido.com.mx/sendero-del-espinazo-en-durango.html",
+   "dek": "Un antiguo terraplén ferroviario fue convertido en uno de los mejores senderos del país. ¡Está en Mexiquillo, en la sierra de Durango! The post Sendero del Espinazo, donde antes pasaba el…",
+   "source": "México Desconocido",
+   "date": "2026-12-18",
+   "lane": "land"
   }
  ],
  "found_ja": [
@@ -2143,19 +2163,19 @@
    "lane": "news"
   },
   {
-   "title": "おせちの縁起物「クワイ」とは？ 特徴・種類・下処理方法、レシピや家庭での育て方まで紹介【日本伝統野菜推進協会監修】",
-   "url": "https://agri.mynavi.jp/2026_12_18_635232/",
-   "dek": "縁起物として、おせち料理に用いられる「クワイ」。ほくほくとした食感とほろ苦さが持ち味で、1000年以上前から日本で食べられてきたとされる歴史ある野菜です。この記事では、クワイの特徴や来歴、種類、伝統野菜として受け継がれる産地のほか、下処理や保存の方法、おすすめのレシピ、育て方まで紹介します。",
+   "title": "田舎への移住を実現するには？ 仕事・家族・物件探し、私が考えたこと、やったこと【DIY的半農生活Vol.63】",
+   "url": "https://agri.mynavi.jp/2026_12_19_633694/",
+   "dek": "茨城県筑波山のふもとでセルフビルドした住まいに暮らし、約3.5反（35アール）の田畑でコメや野菜を栽培するフリーライターの和田義弥（わだ・よしひろ）が、実践と経験をもとに教える自給自足的暮らしのノウハウ。 この土地に暮らし始めてまもなく17年。今回は、都会から田舎へ移り住むまでの道のりと、仕事、家族、物件探しなど、移住を実現するために考えたこと、実践してきたことをご紹介。",
    "source": "マイナビ農業",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "land"
   },
   {
-   "title": "2026年日本の主要文学賞受賞作5選を一挙紹介",
-   "url": "https://www.nippon.com/ja/articles/-/58511",
-   "dek": "日本の小説やノンフィクションが海外で存在感を増す中、2026年も日本の出版界からは読み応えのある作品が次々と生まれた。文学界を代表する芥川賞・直木賞をはじめ、書店員の投票で決まる本屋大賞など、今年を象徴する5つの受賞作を紹介する。（敬称略）",
+   "title": "日本人の英語力、非英語圏で86位に：前年より順位を10上げる―スイス教育機関の26年版調査",
+   "url": "https://www.nippon.com/ja/articles/-/58603",
+   "dek": "非英語圏の117カ国・地域の中で、日本人の英語力は86位という調査結果が出た。前年より10も順位を上げたが、依然アジア諸国の下位グループにいる。",
    "source": "Nippon.com",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "culture"
   },
   {
@@ -2183,15 +2203,23 @@
    "lane": "news"
   },
   {
-   "title": "修理に50万円、中古の価格も1.5倍！ 農機具高騰に直面する農業経営の厳しい現実【転生レベル44】",
-   "url": "https://agri.mynavi.jp/2026_12_16_629783/",
-   "dek": "異世界のルールを理解し、コツコツと努力を重ねた結果、ついに地域の農家が集まる部会のトップに上り詰めた僕・平松ケン。 肥料や農薬、農業資材など、さまざまなものの値上がりに頭を悩ませていた僕だったが、ある日、長年愛用してきたトラクターが故障してしまった。地元の農機具店に修理を依頼したものの、交換部品が手に入らず、提示された見積金額は当初の想定を大幅に上回るものだった。…",
+   "title": "おせちの縁起物「クワイ」とは？ 特徴・種類・下処理方法、レシピや家庭での育て方まで紹介【日本伝統野菜推進協会監修】",
+   "url": "https://agri.mynavi.jp/2026_12_18_635232/",
+   "dek": "縁起物として、おせち料理に用いられる「クワイ」。ほくほくとした食感とほろ苦さが持ち味で、1000年以上前から日本で食べられてきたとされる歴史ある野菜です。この記事では、クワイの特徴や来歴、種類、伝統野菜として受け継がれる産地のほか、下処理や保存の方法、おすすめのレシピ、育て方まで紹介します。",
    "source": "マイナビ農業",
-   "date": "2026-12-15",
+   "date": "2026-12-18",
    "lane": "land"
   }
  ],
  "found_lt": [
+  {
+   "title": "Kultūros savaitraštis Nr. 2026/22 | 2026 m. gruodžio 19 d.",
+   "url": "https://www.bernardinai.lt/kulturos-savaitrastis-nr-2026-22-2026-12-19/",
+   "dek": "Naujausias „Bernardinai.lt“ kultūros savaitraštis (Nr. 2026/22). Skaitykite svarbiausius savaitės tekstus PDF formatu.",
+   "source": "Bernardinai",
+   "date": "2026-12-19",
+   "lane": "news"
+  },
   {
    "title": "Kauno RATC atidarė naują edukacinę erdvę: aplinkosaugines programas papildys daiktų taisymo ir kūrybinės dirbtuvės",
    "url": "https://mokslolietuva.lt/2026/12/kauno-ratc-atidare-nauja-edukacine-erdve-aplinkosaugines-programas-papildys-daiktu-taisymo-ir-kurybines-dirbtuves/",
@@ -2225,19 +2253,19 @@
    "lane": "culture"
   },
   {
-   "title": "Lenkijoje labdaros aukas savinęsi įtariamieji išnaudojo ir nepilnamečius iš Lietuvos",
-   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/lenkijoje-labdaros-aukas-savinesi-itariamieji-isnaudojo-ir-nepilnamecius-is-lietuvos-59-2832176?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Lenkijoje teisėsauga atskleidė organizuotą nusikalstamą grupuotę, kurios nariai įtariami pasisavinę mažiausiai 409 tūkst. zlotų, surinktų per labdaros akcijas. Įtariama, kad pinigams rinkti…",
+   "title": "AP: Kramatorskas virto žmonių medžioklės zona – kaip jiems vis dar pavyksta čia išgyventi",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/ap-kramatorskas-virto-zmoniu-medziokles-zona-kaip-jiems-vis-dar-pavyksta-cia-isgyventi-57-2832614?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Rusijos pajėgos Kramatorską Donecko srityje pavertė didele dronų atakų zona, kurioje taikiniu tampa viskas, kas juda. Dėl nuolatinių smūgių miestas pamažu tuštėja: iš maždaug 150 tūkst…",
    "source": "15min Kultūra",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "culture"
   },
   {
-   "title": "Veidai, prabylantys jausmais: galerijoje „Laiptai“ atidaryta Ilonos Janulienės paroda",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3148133/veidai-prabylantys-jausmais-galerijoje-laiptai-atidaryta-ilonos-janulienes-paroda",
-   "dek": "Šiaulių kultūros centro galerijoje „Laiptai“ atidaryta šiaulietės dailininkės Ilonos Janulienės kūrybos darbų paroda „Veidai“. Ekspozicijoje susitinka tapyba, piešinys ir koliažas – trys…",
+   "title": "Patricija Tilvikaitė. Knygų dovanų gidas išrankiems skaitytojams: 5 rekomendacijos",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3147126/patricija-tilvikaite-knygu-dovanu-gidas-isrankiems-skaitytojams-5-rekomendacijos",
+   "dek": "Turbūt sunkiausia knygą padovanoti tam, kuris tikrai daug skaito. Tačiau jei jau tokiam iššūkiui vis dėlto esate pakankamai drąsus, turiu keletą pasiūlymų, kurie gali tikti net ir išrankiam…",
    "source": "LRT Kultūra",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "culture"
   },
   {
@@ -2265,17 +2293,9 @@
    "lane": "culture"
   },
   {
-   "title": "Saugumas Kalėdų renginiuose: ką privalo žinoti organizatoriai?",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/saugumas-masiniuose-kaledu-renginiuose-ka-turi-zinoti-organizatoriai-ir-lankytojai-56-2831330?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Artėjant didžiosioms metų šventėms, miestų aikštėse, koncertų salėse, prekybos centruose ir kitose viešose erdvėse vis dažniau organizuojami masiniai renginiai. Eglučių įžiebimo šventės…",
-   "source": "15min Kultūra",
-   "date": "2026-12-18",
-   "lane": "culture"
-  },
-  {
-   "title": "Replika, kuri... Vilniaus mažojo teatro aktorių pasakojimai. Ilona Kvietkutė",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3148107/replika-kuri-vilniaus-mazojo-teatro-aktoriu-pasakojimai-ilona-kvietkute",
-   "dek": "Tęsiame ciklą, kuriame Mažojo teatro aktoriai pasakoja apie savo sukurtus vaidmenis, atspirties tašku laikydami vieną savo sukurto sceninio personažo repliką. Sakinį ar keletą sakinių…",
+   "title": "Šilalėje – atidaryta paroda, atskleidžianti šilališkių sumanumą, kruopštumą ir taupumą",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3148451/silaleje-atidaryta-paroda-atskleidzianti-silaliskiu-sumanuma-kruopstuma-ir-taupuma",
+   "dek": "Šilalėje, Vlado Statkevičiaus muziejuje, veikia paroda, atskleidžianti šilališkių sumanumą, kruopštumą ir taupumą – greta archeologinių radinių, perdarytų į buityje pravertusius daiktus ir…",
    "source": "LRT Kultūra",
    "date": "2026-12-18",
    "lane": "culture"
@@ -2291,11 +2311,11 @@
  ],
  "found_india": [
   {
-   "title": "Rafoogari: The Indian Art of Repairing Torn Sarees So Seamlessly, You Can Barely See the Stitch",
-   "url": "https://thebetterindia.com/culture/rafoogari-invisible-darning-india-saree-repair-artisans-12911958",
-   "dek": "A treasured silk saree has a tiny tear near its border. You run your fingers over the damaged patch, wondering whether it can ever look the same again. Then a rafoogar takes it into their…",
+   "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+   "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+   "dek": "December is prime time at Debrigarh Wildlife Sanctuary. Winter brings more than 110 migratory bird species to the Hirakud wetland beside it, where a 2-km birding trail was opened during…",
    "source": "The Better India",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "news"
   },
   {
@@ -2307,11 +2327,11 @@
    "lane": "news"
   },
   {
-   "title": "Cold weather and rising air pollution can affect your heart, lungs and blood sugar; doctors explain health risks and prevention tips",
-   "url": "https://www.hindustantimes.com/lifestyle/health/cold-weather-and-rising-air-pollution-can-affect-your-heart-lungs-and-blood-sugar-doctors-explain-health-risks-and-prevention-tips-101797592217931.html",
-   "dek": "Winter pollution and falling temperatures can aggravate existing health conditions. Doctors explain how to protect your heart, lungs and metabolic health.",
+   "title": "Dentist explains ozempic teeth: How GLP-1 drugs affect oral health",
+   "url": "https://www.hindustantimes.com/lifestyle/health/dentist-explains-ozempic-teeth-how-glp-1-drugs-affect-oral-health-101797673712899.html",
+   "dek": "The effect of GLP-1 drugs on oral health is indirect, in the form of side effects, shares Dr Ankit Mashru.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "running"
   },
   {
@@ -2331,11 +2351,11 @@
    "lane": "animals"
   },
   {
-   "title": "Column | Is Jatayu a vulture or an eagle?",
-   "url": "https://www.thehindu.com/society/history-and-culture/column-devdutt-pattanaik-ramayana-jatayu-vulture-or-eagle/article71813480.ece",
-   "dek": "From retellings through the years to the recent Bollywood adaptation of ‘Ramayana’, how the mythological bird has undergone a transformation",
+   "title": "How Naveen Kishore uses rust and tar to transform photography",
+   "url": "https://www.thehindu.com/entertainment/art/naveen-kishore-photography-rust-tar/article71813629.ece",
+   "dek": "Rust-stained trees in Mumbai to tar-darkened stepwells in Jodhpur: the Seagull Books founder turns images into meditations on time, decay and nature’s destruction",
    "source": "The Hindu Society",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "culture"
   },
   {
@@ -2347,11 +2367,11 @@
    "lane": "culture"
   },
   {
-   "title": "In Assam’s Karbi Hills, Ginger Has Its Own 2-Day Festival & Even Features in a Love Song",
-   "url": "https://thebetterindia.com/food/assam-karbi-anglong-ginger-hanso-festival-12920558",
-   "dek": "Ever heard of a festival dedicated to a single spice? In Assam’s Karbi Anglong district, ginger gets its own two-day celebration. For the Karbi people, this familiar kitchen ingredient has…",
+   "title": "This Plant With Bright Red Christmas Leaves Can Live for Years: How to Grow & Care for It at Home",
+   "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
+   "dek": "Walk into a nursery in December, and you are likely to spot a plant that looks as though it has dressed up for Christmas. With bright red, star-shaped leaves nestled among green foliage…",
    "source": "The Better India",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "news"
   },
   {
