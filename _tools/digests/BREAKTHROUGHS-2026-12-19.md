@@ -6,17 +6,17 @@ Everything I read this morning that was worth keeping. Every one is live and sha
 What does flourishing mean in the context of education, and how do we create school climates that promote flourishing for adults and students alike? According to scientis  
 <https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators>
 
-**Vida en sombras: regreso al cine de Alice Guy** — Jot Down · ES  
-En 2017, el Festival de Cine de Alcalá de Henares (Alcine) dedicó su 47.ª edición a la figura de Alice Guy, la primera directora de cine y una de las pioneras del séptimo  
-<https://www.jotdown.es/2026/12/vida-en-sombras-regreso-cine-de-alice-guy/>
+**Brasil protege otras 44 mil hectáreas para conservar al jaguar en el Pantanal, el humedal con la mayor densidad de estos felinos en el mundo** — Mongabay Latam · ES  
+El estado brasileño de Mato Grosso creó dos nuevos refugios de vida silvestre para proteger al jaguar (Panthera onca) en el Pantanal, el humedal que alberga la mayor dens  
+<https://es.mongabay.com/short-article/2026/12/brasil-protege-mas-de-44-mil-hectareas-conservar-jaguar-el-pantanal/>
 
 **【12/17オンライン開催】Refuturing: サーキュラーエコノミーは「小売」をどう変える？エイチ・ツー・オー リテイリングと考える、循環型商業という未来** — IDEAS FOR GOOD · JA  
 循環経済で小売はどう変わるのか。地域とともに衣・食・森の循環に取り組むエイチ・ツー・オー リテイリングの西田哲也氏を迎え、小売と生活者の新しい関係性と、循環型商業の未来を探ります。12/17（木）オンライン開催。 The post 【12/17オンライン開催】Refuturing: サーキュラーエコノミーは「小売」をどう変える？エイチ・ツ  
 <https://ideasforgood.jp/2026/12/11/refuturing-11/>
 
-**Kauno RATC atidarė naują edukacinę erdvę: aplinkosaugines programas papildys daiktų taisymo ir kūrybinės dirbtuvės** — Mokslo Lietuva · LT  
-Gruodžio 16 d. Kauno regiono atliekų tvarkymo centras ( toliau – Kauno RATC) atvėrė naująją edukacinę erdvę, kurioje po vienu …  
-<https://mokslolietuva.lt/2026/12/kauno-ratc-atidare-nauja-edukacine-erdve-aplinkosaugines-programas-papildys-daiktu-taisymo-ir-kurybines-dirbtuves/>
+**Lietuva parengė Nacionalinio gamtos atkūrimo plano projektą** — Bernardinai · LT  
+Lietuva parengė Nacionalinio gamtos atkūrimo plano projektą, kuriame numatoma palaipsniui atkurti pažeistas ekosistemas – pelkes, miškus, pievas, upes ir ežerus, Baltijos  
+<https://www.bernardinai.lt/lietuva-parenge-nacionalinio-gamtos-atkurimo-plano-projekta/>
 
 **Trekking with awe and respect** — Village Square · INDIA  
 Imagine walking through one of the most beautiful valleys in the Himalayas. Snow-covered peaks rise in the distance, mountain streams wind through forests and open meadow  
@@ -30,17 +30,17 @@ DHARAMSHALA, Dec. 11: Tibetan scholar and human rights advocate Dr. Gyal Lo rece
 Adding a homestead guardian to your pack of animals is almost always a smart choice. But the question is, what animal should you pick? Depending on what you are protectin  
 <https://modernfarmer.com/2026/12/homestead-guardian-animals/>
 
-**De la sorprendente biodiversidad del río Hirviente al regreso de un ingeniero de la NASA, las diez noticias que marcaron el 2026 en Inforegión** — Inforegión · ES  
-La biodiversidad, la ciencia, el deporte y el desarrollo regional figuran entre ... La entrada De la sorprendente biodiversidad del río Hirviente al regreso de un ingenie  
-<https://inforegion.pe/de-la-sorprendente-biodiversidad-del-rio-hirviente-al-regreso-de-un-ingeniero-de-la-nasa-las-diez-noticias-que-marcaron-el-2026-en-inforegion/>
+**Vida en sombras: regreso al cine de Alice Guy** — Jot Down · ES  
+En 2017, el Festival de Cine de Alcalá de Henares (Alcine) dedicó su 47.ª edición a la figura de Alice Guy, la primera directora de cine y una de las pioneras del séptimo  
+<https://www.jotdown.es/2026/12/vida-en-sombras-regreso-cine-de-alice-guy/>
 
-**「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】** — ソトコト · JA  
-2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]  
-<https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8>
+**2026年日本の主要文学賞受賞作5選を一挙紹介** — Nippon.com · JA  
+日本の小説やノンフィクションが海外で存在感を増す中、2026年も日本の出版界からは読み応えのある作品が次々と生まれた。文学界を代表する芥川賞・直木賞をはじめ、書店員の投票で決まる本屋大賞など、今年を象徴する5つの受賞作を紹介する。（敬称略）  
+<https://www.nippon.com/ja/articles/-/58511>
 
-**Patricija Tilvikaitė. Knygų dovanų gidas išrankiems skaitytojams: 5 rekomendacijos** — LRT Kultūra · LT  
-Turbūt sunkiausia knygą padovanoti tam, kuris tikrai daug skaito. Tačiau jei jau tokiam iššūkiui vis dėlto esate pakankamai drąsus, turiu keletą pasiūlymų, kurie gali tik  
-<https://www.lrt.lt/naujienos/kultura/12/3147126/patricija-tilvikaite-knygu-dovanu-gidas-isrankiems-skaitytojams-5-rekomendacijos>
+**Kauno RATC atidarė naują edukacinę erdvę: aplinkosaugines programas papildys daiktų taisymo ir kūrybinės dirbtuvės** — Mokslo Lietuva · LT  
+Gruodžio 16 d. Kauno regiono atliekų tvarkymo centras ( toliau – Kauno RATC) atvėrė naująją edukacinę erdvę, kurioje po vienu …  
+<https://mokslolietuva.lt/2026/12/kauno-ratc-atidare-nauja-edukacine-erdve-aplinkosaugines-programas-papildys-daiktu-taisymo-ir-kurybines-dirbtuves/>
 
 **Dentist explains ozempic teeth: How GLP-1 drugs affect oral health** — Hindustan Times Health · INDIA  
 The effect of GLP-1 drugs on oral health is indirect, in the form of side effects, shares Dr Ankit Mashru.  
@@ -61,7 +61,10 @@ list for a few days has moved or died and wants replacing.
 - **en** · news · Positive News — unreachable
 - **en** · running · Canadian Running — empty
 - **en** · land · Western Horseman — unreachable
-- **es** · news · Climática — unreachable
+- **en** · land · Civil Eats — empty
+- **es** · animals · Servindi — empty
+- **ja** · news · ソトコト — empty
 - **lt** · news · Kauno diena — unreachable
+- **tibet** · news · Tibetan Review — empty
 - **tibet** · research · Buddhist Digital Resource Center — unreachable
 - **tibet** · research · — — nothing cleared the gates

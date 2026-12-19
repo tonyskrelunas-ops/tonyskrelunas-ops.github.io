@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T13:42:07",
+ "generated": "2026-12-19T16:57:05",
  "lead": null,
  "mine": [
   {
@@ -1951,14 +1951,6 @@
    "lane": "land"
   },
   {
-   "title": "Congress Passes a Long-Awaited Farm Bill",
-   "url": "https://civileats.com/2026/12/18/congress-passes-a-long-awaited-farm-bill/",
-   "dek": "By Lisa Held and Rebekah Alvey • December 18, 2026The 2026 Farm Bill delays changes to SNAP, secures conservation funding, and restores a beloved local food program.Read the full article →",
-   "source": "Civil Eats",
-   "date": "2026-12-18",
-   "lane": "land"
-  },
-  {
    "title": "A New Farm Bill, a Win for Birds and Working Lands",
    "url": "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-lands",
    "dek": "After years of negotiation, Congress passed the Farm, Food, and National Security Act of 2026. The Farm Bill now heads to the President’s desk to be signed into law. Among its provisions…",
@@ -2037,6 +2029,14 @@
    "source": "Modern Farmer",
    "date": "2026-12-16",
    "lane": "land"
+  },
+  {
+   "title": "Local Counts, Big Picture: Counting Birds at Great Salt Lake’s Bear River Migratory Bird Refuge",
+   "url": "https://www.audubon.org/news/local-counts-big-picture-counting-birds-great-salt-lakes-bear-river-migratory-bird-refuge",
+   "dek": "For a first-time participant in the Christmas Bird Count, you couldn’t ask for a more magnificent display of bird life than the Bear River Migratory Bird Refuge. The first Christmas Bird…",
+   "source": "Audubon",
+   "date": "2026-12-18",
+   "lane": "animals"
   }
  ],
  "found_es": [
@@ -2046,6 +2046,14 @@
    "dek": "Eduardo Stein Barillas es un diplomático y académico, reconocido por sus cargos como canciller en el gobierno de Álvaro Arzú (1996-2000) y vicepresidente en la administración de Óscar…",
    "source": "Agencia Ocote",
    "date": "2026-12-18",
+   "lane": "news"
+  },
+  {
+   "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
+   "url": "https://climatica.coop/tapa-climatica/",
+   "dek": "Esfera Climática organiza, junto al Col·legi de Periodistes de Catalunya, Climática y Covering Climate Now, una nueva edición de La Tapa Climàtica, un evento para periodistas en el que tres…",
+   "source": "Climática",
+   "date": "2026-12-04",
    "lane": "news"
   },
   {
@@ -2073,9 +2081,9 @@
    "lane": "land"
   },
   {
-   "title": "Cómo Mongabay se convirtió en mucho más de lo que imaginé",
-   "url": "https://es.mongabay.com/2026/12/mongabay-historia-evolucion-periodismo-ambiental/",
-   "dek": "Crecí en una familia que le daba prioridad a viajar. Nada raro: mi madre era agente de viajes y eso nos ofrecía oportunidades que de otro modo no habríamos tenido. Mis lugares favoritos…",
+   "title": "Brasil protege otras 44 mil hectáreas para conservar al jaguar en el Pantanal, el humedal con la mayor densidad de estos felinos en el mundo",
+   "url": "https://es.mongabay.com/short-article/2026/12/brasil-protege-mas-de-44-mil-hectareas-conservar-jaguar-el-pantanal/",
+   "dek": "El estado brasileño de Mato Grosso creó dos nuevos refugios de vida silvestre para proteger al jaguar (Panthera onca) en el Pantanal, el humedal que alberga la mayor densidad de estos…",
    "source": "Mongabay Latam",
    "date": "",
    "lane": "animals"
@@ -2127,14 +2135,6 @@
    "source": "Inforegión",
    "date": "2026-12-17",
    "lane": "news"
-  },
-  {
-   "title": "Sendero del Espinazo, donde antes pasaba el tren, hoy se cruza la sierra a pie",
-   "url": "https://www.mexicodesconocido.com.mx/sendero-del-espinazo-en-durango.html",
-   "dek": "Un antiguo terraplén ferroviario fue convertido en uno de los mejores senderos del país. ¡Está en Mexiquillo, en la sierra de Durango! The post Sendero del Espinazo, donde antes pasaba el…",
-   "source": "México Desconocido",
-   "date": "2026-12-18",
-   "lane": "land"
   }
  ],
  "found_ja": [
@@ -2152,14 +2152,6 @@
    "dek": "この記事はgreenz peopleからのギフト（寄付）で届けられています。あなたもgreenz peopleになって、すてきな記事を誰かに届けてみませんか？ 人生のなかで直面する、さまざまなできごと。いいこともあれば耐え難く辛いこともあり、ときにはそれが生きづらさにつながってしまうこともあります。 そんな人のとなりで、わたしたちは何をしてあげられるのでしょう。…",
    "source": "greenz.jp",
    "date": "2026-12-17",
-   "lane": "news"
-  },
-  {
-   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
-   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
-   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
-   "source": "ソトコト",
-   "date": "2026-12-08",
    "lane": "news"
   },
   {
@@ -2209,13 +2201,21 @@
    "source": "マイナビ農業",
    "date": "2026-12-18",
    "lane": "land"
+  },
+  {
+   "title": "2026年日本の主要文学賞受賞作5選を一挙紹介",
+   "url": "https://www.nippon.com/ja/articles/-/58511",
+   "dek": "日本の小説やノンフィクションが海外で存在感を増す中、2026年も日本の出版界からは読み応えのある作品が次々と生まれた。文学界を代表する芥川賞・直木賞をはじめ、書店員の投票で決まる本屋大賞など、今年を象徴する5つの受賞作を紹介する。（敬称略）",
+   "source": "Nippon.com",
+   "date": "2026-12-18",
+   "lane": "culture"
   }
  ],
  "found_lt": [
   {
-   "title": "Kultūros savaitraštis Nr. 2026/22 | 2026 m. gruodžio 19 d.",
-   "url": "https://www.bernardinai.lt/kulturos-savaitrastis-nr-2026-22-2026-12-19/",
-   "dek": "Naujausias „Bernardinai.lt“ kultūros savaitraštis (Nr. 2026/22). Skaitykite svarbiausius savaitės tekstus PDF formatu.",
+   "title": "Lietuva parengė Nacionalinio gamtos atkūrimo plano projektą",
+   "url": "https://www.bernardinai.lt/lietuva-parenge-nacionalinio-gamtos-atkurimo-plano-projekta/",
+   "dek": "Lietuva parengė Nacionalinio gamtos atkūrimo plano projektą, kuriame numatoma palaipsniui atkurti pažeistas ekosistemas – pelkes, miškus, pievas, upes ir ežerus, Baltijos jūrą, gyvybingą…",
    "source": "Bernardinai",
    "date": "2026-12-19",
    "lane": "news"
@@ -2253,9 +2253,9 @@
    "lane": "culture"
   },
   {
-   "title": "AP: Kramatorskas virto žmonių medžioklės zona – kaip jiems vis dar pavyksta čia išgyventi",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/ap-kramatorskas-virto-zmoniu-medziokles-zona-kaip-jiems-vis-dar-pavyksta-cia-isgyventi-57-2832614?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Rusijos pajėgos Kramatorską Donecko srityje pavertė didele dronų atakų zona, kurioje taikiniu tampa viskas, kas juda. Dėl nuolatinių smūgių miestas pamažu tuštėja: iš maždaug 150 tūkst…",
+   "title": "Lietuvoje dirbtinį intelektą naudoja daugiau įmonių nei vidutiniškai ES",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/lietuvoje-dirbtini-intelekta-naudoja-daugiau-imoniu-nei-vidutiniskai-es-56-2832680?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Lietuvoje dirbtinį intelektą (DI) naudoja šiek tiek daugiau įmonių, turinčių bent 10 darbuotojų, nei vidutiniškai Europos Sąjungoje (ES), šeštadienį rašo „Verslo žinios“.",
    "source": "15min Kultūra",
    "date": "2026-12-19",
    "lane": "culture"
@@ -2293,20 +2293,20 @@
    "lane": "culture"
   },
   {
+   "title": "AP: Kramatorskas virto žmonių medžioklės zona – kaip jiems vis dar pavyksta čia išgyventi",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/ap-kramatorskas-virto-zmoniu-medziokles-zona-kaip-jiems-vis-dar-pavyksta-cia-isgyventi-57-2832614?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Rusijos pajėgos Kramatorską Donecko srityje pavertė didele dronų atakų zona, kurioje taikiniu tampa viskas, kas juda. Dėl nuolatinių smūgių miestas pamažu tuštėja: iš maždaug 150 tūkst…",
+   "source": "15min Kultūra",
+   "date": "2026-12-19",
+   "lane": "culture"
+  },
+  {
    "title": "Šilalėje – atidaryta paroda, atskleidžianti šilališkių sumanumą, kruopštumą ir taupumą",
    "url": "https://www.lrt.lt/naujienos/kultura/12/3148451/silaleje-atidaryta-paroda-atskleidzianti-silaliskiu-sumanuma-kruopstuma-ir-taupuma",
    "dek": "Šilalėje, Vlado Statkevičiaus muziejuje, veikia paroda, atskleidžianti šilališkių sumanumą, kruopštumą ir taupumą – greta archeologinių radinių, perdarytų į buityje pravertusius daiktus ir…",
    "source": "LRT Kultūra",
    "date": "2026-12-18",
    "lane": "culture"
-  },
-  {
-   "title": "Gamtos tyrimų centro mokslininkai prisidėjo prie naujos mineralų ekspozicijos Visagine",
-   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkai-prisidejo-prie-naujos-mineralu-ekspozicijos-visagine/",
-   "dek": "Visagino miesto muziejuje atidaryta įspūdinga mineralų ekspozicija, kurioje pristatoma apie 1 500 eksponatų kolekcija. Prie jos parengimo savo mokslinėmis žiniomis ir ekspertine patirtimi…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-12-16",
-   "lane": "animals"
   }
  ],
  "found_india": [
@@ -2359,14 +2359,6 @@
    "lane": "culture"
   },
   {
-   "title": "Farming Is Where The Fortunes Of Civilisations Lie",
-   "url": "https://madrascourier.com/environment/farming-is-where-the-fortunes-of-civilisations-lie/?utm_source=rss&utm_medium=rss&utm_campaign=farming-is-where-the-fortunes-of-civilisations-lie",
-   "dek": "Agriculture's greatest promise resides in its capacity to reconcile the pursuit of wealth with the preservation of life. The post Farming Is Where The Fortunes Of Civilisations Lie first…",
-   "source": "Madras Courier",
-   "date": "2026-12-08",
-   "lane": "culture"
-  },
-  {
    "title": "This Plant With Bright Red Christmas Leaves Can Live for Years: How to Grow & Care for It at Home",
    "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
    "dek": "Walk into a nursery in December, and you are likely to spot a plant that looks as though it has dressed up for Christmas. With bright red, star-shaped leaves nestled among green foliage…",
@@ -2381,6 +2373,14 @@
    "source": "Village Square",
    "date": "2026-12-07",
    "lane": "news"
+  },
+  {
+   "title": "HT Rewind 2026: From Ozempic and Mounjaro to muscle preservation, 7 weight loss trends that reshaped how we approach obesity",
+   "url": "https://www.hindustantimes.com/lifestyle/health/ht-rewind-2026-from-ozempic-and-mounjaro-to-muscle-preservation-7-weight-loss-trends-that-reshaped-how-we-approach-obesity-101797670783248.html",
+   "dek": "Weight management in 2026 went beyond fad diets and calorie counting, with GLP-1 drugs, muscle preservation and metabolic health taking centre stage.",
+   "source": "Hindustan Times Health",
+   "date": "2026-12-19",
+   "lane": "running"
   }
  ],
  "found_tibet": [
@@ -2390,14 +2390,6 @@
    "dek": "DHARAMSHALA, Dec. 11: Tibetan scholar and human rights advocate Dr. Gyal Lo received the 21st Asia Democracy and Human Rights Award from Taiwanese President Lai Ching-te in Taipei on…",
    "source": "Phayul",
    "date": "2026-12-11",
-   "lane": "news"
-  },
-  {
-   "title": "Cyclones devastate crops of Tibetan settlement in Odisha’s Gajapati district",
-   "url": "https://www.tibetanreview.net/cyclones-devastate-crops-of-tibetan-settlement-in-odishas-gajapati-district/",
-   "dek": "(TibetanReview.net, Dec16’26) – Two successive cyclones have devastated maize crops across the Indian state of Odisha’s Gajapati district, leaving over 500 Tibetan farmers in Mohana and R…",
-   "source": "Tibetan Review",
-   "date": "2026-12-16",
    "lane": "news"
   },
   {
