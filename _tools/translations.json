@@ -878,5 +878,25 @@
    "dek": "Jūsų šeimos istorijos, jūsų visuomenės praeities istorijos, jos veda jus šioje kelionėje.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "i-was-the-weird-little-kid": {
+  "es": {
+   "href": "/es/yo-era-el-nino-raro/",
+   "title": "Yo era el niño raro",
+   "dek": "Yo era un niño raro, un lituano entre los navajos, pero ahí está la fortuna: de verdad me hace quien soy.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/kawatta-kodomo-datta/",
+   "title": "私は変わった子どもだった",
+   "dek": "私は、ナバホの中のリトアニア人という変わった子どもだった。だがそれが幸運なことで、それが本当に私を私にしている。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/as-buvau-keistas-vaikas/",
+   "title": "Aš buvau keistas vaikas",
+   "dek": "Aš buvau keistas vaikas, lietuvis tarp navahų, bet tai ir yra laimė: iš tiesų tai mane padarė tuo, kas esu.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
