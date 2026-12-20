@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19T16:57:05",
+ "generated": "2026-12-20T17:13:50",
  "lead": null,
  "mine": [
   {
@@ -40,7 +40,27 @@
    "pillar": "Human Resilience",
    "dek": "Some days, some years, it didn't move. But now it's been blessed to be in your palms.",
    "img": "/assets/img/journal-1218/the-years-the-pebble-didnt-move-1600.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/los-anos-en-que-el-guijarro-no-se-movio/",
+     "title": "Los años en que el guijarro no se movió",
+     "dek": "Algunos días, algunos años, no se movió. Pero ahora ha sido bendecido con estar en tus palmas.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/koishi-ga-ugokanakatta-toshitsuki/",
+     "title": "小石が動かなかった年月",
+     "dek": "ある日、ある年、小石は動かなかった。けれど今、あなたの手のひらにあるという祝福を受けた。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/metai-kai-akmenukas-nejudejo/",
+     "title": "Metai, kai akmenukas nejudėjo",
+     "dek": "Kai kurias dienas, kai kuriuos metus jis nejudėjo. Bet dabar jam suteikta palaima būti jūsų delnuose.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-yelling-before-the-feast",
@@ -1895,9 +1915,9 @@
  ],
  "found": [
   {
-   "title": "Good News in History, December 19",
-   "url": "https://www.goodnewsnetwork.org/events061219/",
-   "dek": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand. Paine knew…",
+   "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
+   "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+   "dek": "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research. The American engineer who developed the system says…",
    "source": "Good News Network",
    "date": "2026-12-19",
    "lane": "news"
@@ -1935,6 +1955,14 @@
    "lane": "running"
   },
   {
+   "title": "Upper-Body Training for Runners",
+   "url": "https://runningmagazine.ca/sections/training/upper-body-training-for-runners/",
+   "dek": "Runners: don’t neglect upper-body strength! The post Upper-Body Training for Runners appeared first on Canadian Running Magazine.",
+   "source": "Canadian Running",
+   "date": "2026-12-20",
+   "lane": "running"
+  },
+  {
    "title": "The Parsley Worm: A Love-Hate Relationship",
    "url": "https://www.hobbyfarms.com/the-parsley-worm-a-love-hate-relationship/",
    "dek": "You may be conflicted about finding this caterpillar in your garden—whatever you do, handle the situation with care. The post The Parsley Worm: A Love-Hate Relationship appeared first on…",
@@ -1951,11 +1979,19 @@
    "lane": "land"
   },
   {
-   "title": "A New Farm Bill, a Win for Birds and Working Lands",
-   "url": "https://www.audubon.org/news/new-farm-bill-win-birds-and-working-lands",
-   "dek": "After years of negotiation, Congress passed the Farm, Food, and National Security Act of 2026. The Farm Bill now heads to the President’s desk to be signed into law. Among its provisions…",
-   "source": "Audubon",
+   "title": "Congress Passes a Long-Awaited Farm Bill",
+   "url": "https://civileats.com/2026/12/18/congress-passes-a-long-awaited-farm-bill/",
+   "dek": "By Lisa Held and Rebekah Alvey • December 18, 2026The 2026 Farm Bill delays changes to SNAP, secures conservation funding, and restores a beloved local food program.Read the full article →",
+   "source": "Civil Eats",
    "date": "2026-12-18",
+   "lane": "land"
+  },
+  {
+   "title": "Celebrating Another Year of Conservation Impact",
+   "url": "https://www.audubon.org/southwest/news/celebrating-another-year-of-conservation-impact",
+   "dek": "Our Audubon Southwest team is proud to celebrate another year of conservation impact. Read on to learn how our work made things better for birds and people in the Southwest in 2026…",
+   "source": "Audubon",
+   "date": "2026-12-19",
    "lane": "animals"
   },
   {
@@ -1975,11 +2011,11 @@
    "lane": "culture"
   },
   {
-   "title": "‘Built by Galileo’–the Newly-Discovered Words Changing the History of the Telescope",
-   "url": "https://www.goodnewsnetwork.org/built-by-galileo-the-newly-discovered-words-changing-the-history-of-the-telescope/",
-   "dek": "A potentially history-altering finding by researchers suggests that the famous astronomer Galileo Galilei built, or at least conceived of, the 4-lens telescope decades before its eventual…",
+   "title": "Good News in History, December 19",
+   "url": "https://www.goodnewsnetwork.org/events061219/",
+   "dek": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand. Paine knew…",
    "source": "Good News Network",
-   "date": "2026-12-18",
+   "date": "2026-12-19",
    "lane": "news"
   },
   {
@@ -2015,28 +2051,12 @@
    "lane": "running"
   },
   {
-   "title": "6 Types Of Poultry to Consider For Your Farm",
-   "url": "https://www.hobbyfarms.com/poultry-types-consider-farm/",
-   "dek": "Chickens are an obvious choice for eggs and meat, but also consider other types of poultry. The post 6 Types Of Poultry to Consider For Your Farm appeared first on Hobby Farms.",
-   "source": "Hobby Farms",
-   "date": "2026-12-18",
-   "lane": "land"
-  },
-  {
-   "title": "How to Store Your Root Crops in Winter",
-   "url": "https://modernfarmer.com/2026/12/winter-root-crop-storage/",
-   "dek": "Just because it's cold in your basement, or storage area, it may still be too warm to keep carrots until spring. Find out how to store root vegetables, depending on the type. The post How…",
-   "source": "Modern Farmer",
-   "date": "2026-12-16",
-   "lane": "land"
-  },
-  {
-   "title": "Local Counts, Big Picture: Counting Birds at Great Salt Lake’s Bear River Migratory Bird Refuge",
-   "url": "https://www.audubon.org/news/local-counts-big-picture-counting-birds-great-salt-lakes-bear-river-migratory-bird-refuge",
-   "dek": "For a first-time participant in the Christmas Bird Count, you couldn’t ask for a more magnificent display of bird life than the Bear River Migratory Bird Refuge. The first Christmas Bird…",
-   "source": "Audubon",
-   "date": "2026-12-18",
-   "lane": "animals"
+   "title": "Yomif Kejelcha to target his own 10K world record in Spain",
+   "url": "https://runningmagazine.ca/the-scene/yomif-kejelcha-to-target-his-own-10k-world-record-in-spain/",
+   "dek": "The Ethiopian distance runner will return to the Spanish course where he ran 26:31 nearly two years ago The post Yomif Kejelcha to target his own 10K world record in Spain appeared first on…",
+   "source": "Canadian Running",
+   "date": "2026-12-20",
+   "lane": "running"
   }
  ],
  "found_es": [
@@ -2105,19 +2125,11 @@
    "lane": "culture"
   },
   {
-   "title": "Benjamin Lacombe: “Necesitamos libros para vivir”",
-   "url": "https://www.zendalibros.com/benjamin-lacombe-necesitamos-libros-para-vivir/",
-   "dek": "Así lo ha explicado a EFE Lacombe (París, 1982) en una entrevista realizada durante su visita a Madrid para promocionar esta nueva novela histórica y juvenil editada por Edelvives. Cuenta…",
+   "title": "Noche de Navidad, un cuento de Guillermo Buendía Navas",
+   "url": "https://www.zendalibros.com/noche-de-navidad-un-cuento-de-guillermo-buendia-navas/",
+   "dek": "Imagen de portada: ‘Christmas Eve in Siberia’, de Jacek Malczewski (1892). Se acercan fechas señaladas para celebrar con nuestros seres queridos y la Escuela de Imaginadores llega justo a…",
    "source": "Zenda Libros",
-   "date": "2026-12-19",
-   "lane": "culture"
-  },
-  {
-   "title": "Los apocalipsis también fallan",
-   "url": "https://www.revistaanfibia.com/los-apocalipsis-tambien-fallan/",
-   "dek": "Frackibacter Vaccamortensis: descargá el libro gratis, acá. –Señora, ¿usted sabe dónde está? Acá el agua se vende. Gabriela Cabezón Cámara está en Añelo, Vaca Muerta, en plan road-book…",
-   "source": "Revista Anfibia",
-   "date": "2026-11-27",
+   "date": "2026-12-20",
    "lane": "culture"
   },
   {
@@ -2135,6 +2147,14 @@
    "source": "Inforegión",
    "date": "2026-12-17",
    "lane": "news"
+  },
+  {
+   "title": "Sendero del Espinazo, donde antes pasaba el tren, hoy se cruza la sierra a pie",
+   "url": "https://www.mexicodesconocido.com.mx/sendero-del-espinazo-en-durango.html",
+   "dek": "Un antiguo terraplén ferroviario fue convertido en uno de los mejores senderos del país. ¡Está en Mexiquillo, en la sierra de Durango! The post Sendero del Espinazo, donde antes pasaba el…",
+   "source": "México Desconocido",
+   "date": "2026-12-18",
+   "lane": "land"
   }
  ],
  "found_ja": [
@@ -2152,6 +2172,14 @@
    "dek": "この記事はgreenz peopleからのギフト（寄付）で届けられています。あなたもgreenz peopleになって、すてきな記事を誰かに届けてみませんか？ 人生のなかで直面する、さまざまなできごと。いいこともあれば耐え難く辛いこともあり、ときにはそれが生きづらさにつながってしまうこともあります。 そんな人のとなりで、わたしたちは何をしてあげられるのでしょう。…",
    "source": "greenz.jp",
    "date": "2026-12-17",
+   "lane": "news"
+  },
+  {
+   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
+   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
+   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
+   "source": "ソトコト",
+   "date": "2026-12-08",
    "lane": "news"
   },
   {
@@ -2201,31 +2229,23 @@
    "source": "マイナビ農業",
    "date": "2026-12-18",
    "lane": "land"
-  },
-  {
-   "title": "2026年日本の主要文学賞受賞作5選を一挙紹介",
-   "url": "https://www.nippon.com/ja/articles/-/58511",
-   "dek": "日本の小説やノンフィクションが海外で存在感を増す中、2026年も日本の出版界からは読み応えのある作品が次々と生まれた。文学界を代表する芥川賞・直木賞をはじめ、書店員の投票で決まる本屋大賞など、今年を象徴する5つの受賞作を紹介する。（敬称略）",
-   "source": "Nippon.com",
-   "date": "2026-12-18",
-   "lane": "culture"
   }
  ],
  "found_lt": [
   {
-   "title": "Lietuva parengė Nacionalinio gamtos atkūrimo plano projektą",
-   "url": "https://www.bernardinai.lt/lietuva-parenge-nacionalinio-gamtos-atkurimo-plano-projekta/",
-   "dek": "Lietuva parengė Nacionalinio gamtos atkūrimo plano projektą, kuriame numatoma palaipsniui atkurti pažeistas ekosistemas – pelkes, miškus, pievas, upes ir ežerus, Baltijos jūrą, gyvybingą…",
+   "title": "Vilnius patvirtino pirmąjį benamystės mažinimo planą: sieks, kad mažiau žmonių nakvotų gatvėje",
+   "url": "https://www.bernardinai.lt/vilnius-patvirtino-pirmaji-benamystes-mazinimo-plana-sieks-kad-maziau-zmoniu-nakvotu-gatveje/",
+   "dek": "Vilniaus miesto savivaldybės taryba šią savaitę bendru sutarimu patvirtino pirmąjį Benamystės mažinimo strateginį veiksmų planą. Juo iki 2029 metų siekiama sumažinti ilgalaikę benamystę…",
    "source": "Bernardinai",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lane": "news"
   },
   {
-   "title": "Kauno RATC atidarė naują edukacinę erdvę: aplinkosaugines programas papildys daiktų taisymo ir kūrybinės dirbtuvės",
-   "url": "https://mokslolietuva.lt/2026/12/kauno-ratc-atidare-nauja-edukacine-erdve-aplinkosaugines-programas-papildys-daiktu-taisymo-ir-kurybines-dirbtuves/",
-   "dek": "Gruodžio 16 d. Kauno regiono atliekų tvarkymo centras ( toliau – Kauno RATC) atvėrė naująją edukacinę erdvę, kurioje po vienu …",
+   "title": "Nuo medicinos prie vadybos: kodėl Santaros klinikų profesionalai vėl tapo studentais?",
+   "url": "https://mokslolietuva.lt/2026/12/nuo-medicinos-prie-vadybos-kodel-santaros-kliniku-profesionalai-vel-tapo-studentais/",
+   "dek": "Ko mokosi tie, kurie patys dėsto universitete? Profesoriai, docentai, medicinos mokslų daktarai, ilgametę profesinę ir vadovavimo patirtį sukaupę gydytojai bei …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "lane": "research"
   },
   {
@@ -2237,11 +2257,11 @@
    "lane": "animals"
   },
   {
-   "title": "32-ojo Pažaislio festivalio baigiamajame koncerte – opera „Pajacai“",
-   "url": "https://kaunaspilnas.lt/32-ojo-pazaislio-festivalio-baigiamajame-koncerte-opera-pajacai/",
-   "dek": "Festivalio baigiamajame koncerte skambės vienos garsiausių italų operos – Ruggiero Leoncavallo „Pajacai“ – koncertinis atlikimas. Taip pat pristatomos dar dvi programos Kauno valstybinėje…",
+   "title": "Savaitė Kaune: muzika, teatras ir parodos prieš Kalėdas (renginiai gruodžio 21–24 d.)",
+   "url": "https://kaunaspilnas.lt/savaite-kaune-muzika-teatras-ir-parodos-pries-kaledas-renginiai-gruodzio-21-24-d/",
+   "dek": "PIRMADIENIS, 12 21 🎸 „Roko baladės“, 18:30Kauno valstybinė filharmonija, L. Sapiegos g. 5 Lietuvos valstybinis simfoninis orkestras, dirigentas Gintaras Rinkevičius ir roko scenos žvaigždės…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-18",
+   "date": "2026-12-20",
    "lane": "culture"
   },
   {
@@ -2253,20 +2273,36 @@
    "lane": "culture"
   },
   {
-   "title": "Lietuvoje dirbtinį intelektą naudoja daugiau įmonių nei vidutiniškai ES",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/lietuvoje-dirbtini-intelekta-naudoja-daugiau-imoniu-nei-vidutiniskai-es-56-2832680?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Lietuvoje dirbtinį intelektą (DI) naudoja šiek tiek daugiau įmonių, turinčių bent 10 darbuotojų, nei vidutiniškai Europos Sąjungoje (ES), šeštadienį rašo „Verslo žinios“.",
+   "title": "Daugpilyje aptikta narkotikų laboratorija, per kratas rasta apie 100 kilogramų kvaišalų",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/daugpilyje-aptikta-narkotiku-laboratorija-per-kratas-rasta-apie-100-kilogramu-kvaisalu-59-2832192?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Latvijos policija Daugpilyje aptiko įrengtą sintetinių narkotikų gamybos laboratoriją ir konfiskavo apie 100 kilogramų kristalinės medžiagos, kuri, kaip įtariama, yra psichotropinė medžiaga…",
    "source": "15min Kultūra",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lane": "culture"
   },
   {
-   "title": "Patricija Tilvikaitė. Knygų dovanų gidas išrankiems skaitytojams: 5 rekomendacijos",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3147126/patricija-tilvikaite-knygu-dovanu-gidas-isrankiems-skaitytojams-5-rekomendacijos",
-   "dek": "Turbūt sunkiausia knygą padovanoti tam, kuris tikrai daug skaito. Tačiau jei jau tokiam iššūkiui vis dėlto esate pakankamai drąsus, turiu keletą pasiūlymų, kurie gali tikti net ir išrankiam…",
+   "title": "Arno Balčiūno debiutas Kanų kino festivalyje: vis dėlto ten patekti įmanoma",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3148162/arno-balciuno-debiutas-kanu-kino-festivalyje-vis-delto-ten-patekti-imanoma",
+   "dek": "Kol 2026-ieji dar čia, smagu grįžti prie vieno reikšmingo įvykio, kuriam dėl darbų virtinės gegužę dėmesio skirti negalėjau (o norėjau): Lietuvos muzikos ir teatro akademijos (LMTA)…",
    "source": "LRT Kultūra",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lane": "culture"
+  },
+  {
+   "title": "Advento viltis",
+   "url": "https://www.bernardinai.lt/advento-viltis/",
+   "dek": "„O visa, kas kitados parašyta, mums pamokyti parašyta, kad ištverme ir Raštų paguoda turėtume vilties“ (Rom 15, 4). Kad turėtume vilties. Apie kokią viltį mums kalba Paulius? Kas yra ši…",
+   "source": "Bernardinai",
+   "date": "2026-12-20",
+   "lane": "news"
+  },
+  {
+   "title": "Kauno RATC atidarė naują edukacinę erdvę: aplinkosaugines programas papildys daiktų taisymo ir kūrybinės dirbtuvės",
+   "url": "https://mokslolietuva.lt/2026/12/kauno-ratc-atidare-nauja-edukacine-erdve-aplinkosaugines-programas-papildys-daiktu-taisymo-ir-kurybines-dirbtuves/",
+   "dek": "Gruodžio 16 d. Kauno regiono atliekų tvarkymo centras ( toliau – Kauno RATC) atvėrė naująją edukacinę erdvę, kurioje po vienu …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-18",
+   "lane": "research"
   },
   {
    "title": "Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu",
@@ -2277,11 +2313,11 @@
    "lane": "animals"
   },
   {
-   "title": "Pirmoji „Kaunas Jazz 2027” žvaigždė – JAV trimitininkas Marquisas Hillas",
-   "url": "https://kaunaspilnas.lt/pirmoji-festivalio-kaunas-jazz-2027-zvaigzde-dramos-teatre-garsus-jav-trimitininkas-marquisas-hillas/",
-   "dek": "Tarptautinis festivalis „Kaunas Jazz“ skelbia dar vieną savo 2027-ųjų sezono koncertą. Balandžio 23-ąją, penktadienį, Nacionaliniame Kauno dramos teatre pasirodymą surengs vienas ryškiausių…",
+   "title": "32-ojo Pažaislio festivalio baigiamajame koncerte – opera „Pajacai“",
+   "url": "https://kaunaspilnas.lt/32-ojo-pazaislio-festivalio-baigiamajame-koncerte-opera-pajacai/",
+   "dek": "Festivalio baigiamajame koncerte skambės vienos garsiausių italų operos – Ruggiero Leoncavallo „Pajacai“ – koncertinis atlikimas. Taip pat pristatomos dar dvi programos Kauno valstybinėje…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "lane": "culture"
   },
   {
@@ -2291,31 +2327,15 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-12-10",
    "lane": "culture"
-  },
-  {
-   "title": "AP: Kramatorskas virto žmonių medžioklės zona – kaip jiems vis dar pavyksta čia išgyventi",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/ap-kramatorskas-virto-zmoniu-medziokles-zona-kaip-jiems-vis-dar-pavyksta-cia-isgyventi-57-2832614?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Rusijos pajėgos Kramatorską Donecko srityje pavertė didele dronų atakų zona, kurioje taikiniu tampa viskas, kas juda. Dėl nuolatinių smūgių miestas pamažu tuštėja: iš maždaug 150 tūkst…",
-   "source": "15min Kultūra",
-   "date": "2026-12-19",
-   "lane": "culture"
-  },
-  {
-   "title": "Šilalėje – atidaryta paroda, atskleidžianti šilališkių sumanumą, kruopštumą ir taupumą",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3148451/silaleje-atidaryta-paroda-atskleidzianti-silaliskiu-sumanuma-kruopstuma-ir-taupuma",
-   "dek": "Šilalėje, Vlado Statkevičiaus muziejuje, veikia paroda, atskleidžianti šilališkių sumanumą, kruopštumą ir taupumą – greta archeologinių radinių, perdarytų į buityje pravertusius daiktus ir…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-18",
-   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
-   "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
-   "dek": "December is prime time at Debrigarh Wildlife Sanctuary. Winter brings more than 110 migratory bird species to the Hirakud wetland beside it, where a 2-km birding trail was opened during…",
+   "title": "Non-Actors & 2 Villages Built From Scratch: How a Nagaland Film Won a Top Prize in Toronto",
+   "url": "https://thebetterindia.com/culture/theja-rio-angh-konyak-film-tiff-platform-prize-12922213",
+   "dek": "“In Nagaland, you could have a former headhunter with traditional facial tattoos in one generation of a family, and a lead guitarist in a rock band two generations later,” says filmmaker…",
    "source": "The Better India",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lane": "news"
   },
   {
@@ -2327,11 +2347,11 @@
    "lane": "news"
   },
   {
-   "title": "Dentist explains ozempic teeth: How GLP-1 drugs affect oral health",
-   "url": "https://www.hindustantimes.com/lifestyle/health/dentist-explains-ozempic-teeth-how-glp-1-drugs-affect-oral-health-101797673712899.html",
-   "dek": "The effect of GLP-1 drugs on oral health is indirect, in the form of side effects, shares Dr Ankit Mashru.",
+   "title": "Doctor explains how frequent use of antacids can affect kidney health and who should be more cautious",
+   "url": "https://www.hindustantimes.com/lifestyle/health/doctor-explains-how-frequent-use-of-antacids-can-affect-kidney-health-and-who-should-be-more-cautious-101797768358867.html",
+   "dek": "Excessive consumption of antacids can lead to an accumulation of certain minerals and electrolytes in the body, which can affect kidney function, shares Dr Roy.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lane": "running"
   },
   {
@@ -2359,9 +2379,9 @@
    "lane": "culture"
   },
   {
-   "title": "This Plant With Bright Red Christmas Leaves Can Live for Years: How to Grow & Care for It at Home",
-   "url": "https://thebetterindia.com/gardening/poinsettia-care-christmas-plant-growing-guide-12922615",
-   "dek": "Walk into a nursery in December, and you are likely to spot a plant that looks as though it has dressed up for Christmas. With bright red, star-shaped leaves nestled among green foliage…",
+   "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
+   "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
+   "dek": "December is prime time at Debrigarh Wildlife Sanctuary. Winter brings more than 110 migratory bird species to the Hirakud wetland beside it, where a 2-km birding trail was opened during…",
    "source": "The Better India",
    "date": "2026-12-19",
    "lane": "news"
@@ -2375,11 +2395,11 @@
    "lane": "news"
   },
   {
-   "title": "HT Rewind 2026: From Ozempic and Mounjaro to muscle preservation, 7 weight loss trends that reshaped how we approach obesity",
-   "url": "https://www.hindustantimes.com/lifestyle/health/ht-rewind-2026-from-ozempic-and-mounjaro-to-muscle-preservation-7-weight-loss-trends-that-reshaped-how-we-approach-obesity-101797670783248.html",
-   "dek": "Weight management in 2026 went beyond fad diets and calorie counting, with GLP-1 drugs, muscle preservation and metabolic health taking centre stage.",
+   "title": "Physician explains subtle signs of blood cancer that deserve a check-up: From fatigue to unexplained bruises",
+   "url": "https://www.hindustantimes.com/lifestyle/health/physician-explains-subtle-signs-of-blood-cancer-that-deserve-a-check-up-from-fatigue-to-unexplained-bruises-101797758544063.html",
+   "dek": "The early symptoms of blood cancer present as everyday health issues, which can delay diagnosis and treatment, shares Dr Sandip Shah.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lane": "running"
   }
  ],
@@ -2390,6 +2410,14 @@
    "dek": "DHARAMSHALA, Dec. 11: Tibetan scholar and human rights advocate Dr. Gyal Lo received the 21st Asia Democracy and Human Rights Award from Taiwanese President Lai Ching-te in Taipei on…",
    "source": "Phayul",
    "date": "2026-12-11",
+   "lane": "news"
+  },
+  {
+   "title": "Cyclones devastate crops of Tibetan settlement in Odisha’s Gajapati district",
+   "url": "https://www.tibetanreview.net/cyclones-devastate-crops-of-tibetan-settlement-in-odishas-gajapati-district/",
+   "dek": "(TibetanReview.net, Dec16’26) – Two successive cyclones have devastated maize crops across the Indian state of Odisha’s Gajapati district, leaving over 500 Tibetan farmers in Mohana and R…",
+   "source": "Tibetan Review",
+   "date": "2026-12-16",
    "lane": "news"
   },
   {
