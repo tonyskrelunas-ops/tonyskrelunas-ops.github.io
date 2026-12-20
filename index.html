@@ -835,6 +835,8 @@
 </footer>
 
 <script>window.__render = location.hash === '#render'; window.__flat = location.hash === '#flat';</script>
+<!-- 12/20: the sign-up forms join the welcome list the moment the page opens, before the heavier scripts (a sign-up on a slow phone had gone only to the backup notice) -->
+<script src="/js/capture.js?v=8"></script>
 <script src="/assets/home-v2/engine/vendor/gsap.min.js"></script>
 <script src="/assets/home-v2/engine/vendor/ScrollTrigger.min.js"></script>
 <script src="/assets/home-v2/engine/vendor/lenis.min.js"></script>
@@ -862,6 +864,5 @@
   </div>
 </div>
 <script src="/assets/home-v2/media-guard.js?v=2" defer></script>
-<script src="/js/capture.js?v=7" defer></script>
 </body>
 </html>
