@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T17:13:50",
+ "generated": "2026-12-21T13:42:09",
  "lead": null,
  "mine": [
   {
@@ -1380,7 +1380,27 @@
    "pillar": "Food Systems & Agriculture",
    "dek": "The blueprint for a sustainable future is not a new invention waiting to be engineered. It is an ancient inheritance waiting to be remembered.",
    "img": "/assets/img/journal/seeds-of-the-ancestors/0.jpg",
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/japan-enso.svg",
+   "tr": {
+    "es": {
+     "href": "/es/semillas-de-los-ancestros/",
+     "title": "Semillas de los ancestros",
+     "dek": "El plano de un futuro sostenible no es un invento nuevo que espera ser ingeniado. Es una herencia antigua que espera ser recordada, codificada en semillas de herencia, rebaños resilientes, grano fermentado y las historias de nuestros mayores.",
+     "pillar": "Alimentación y agricultura"
+    },
+    "ja": {
+     "href": "/ja/senzo-no-tane/",
+     "title": "祖先の種子",
+     "dek": "持続可能な未来の設計図は、設計されるのを待つ新しい発明ではない。思い出されるのを待つ古い遺産であり、在来の種子、しぶとい家畜の群れ、発酵させた穀物、そして年長者たちの物語のなかに符号化されている。",
+     "pillar": "食と農"
+    },
+    "lt": {
+     "href": "/lt/protevju-seklos/",
+     "title": "Protėvių sėklos",
+     "dek": "Tvarios ateities brėžinys nėra nauja išradimo laukianti išmonė. Tai senovinis paveldas, laukiantis, kad jį prisimintume, užkoduotas paveldimose sėklose, atspariose bandose, raugintuose grūduose ir mūsų vyresniųjų pasakojimuose.",
+     "pillar": "Maisto sistemos ir žemdirbystė"
+    }
+   }
   },
   {
    "slug": "walking-in-lightness-eating-in-balance",
@@ -1915,11 +1935,11 @@
  ],
  "found": [
   {
-   "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
-   "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
-   "dek": "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research. The American engineer who developed the system says…",
+   "title": "Eating Walnuts Can Lower Cholesterol, Alzheimer’s Risk, Heart Stress – And Now Diabetes",
+   "url": "https://www.goodnewsnetwork.org/eating-walnuts-can-lower-cholesterol-and-now-diabetes/",
+   "dek": "Walnuts have been linked to lowering cholesterol, boosting heart health, and may could even prevent Alzheimer’s disease. Now, a new study shows that eating the tree nut can lower the risk…",
    "source": "Good News Network",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lane": "news"
   },
   {
@@ -1955,9 +1975,9 @@
    "lane": "running"
   },
   {
-   "title": "Upper-Body Training for Runners",
+   "title": "Upper-body training for runners",
    "url": "https://runningmagazine.ca/sections/training/upper-body-training-for-runners/",
-   "dek": "Runners: don’t neglect upper-body strength! The post Upper-Body Training for Runners appeared first on Canadian Running Magazine.",
+   "dek": "Runners: don’t neglect upper-body strength! The post Upper-body training for runners appeared first on Canadian Running Magazine.",
    "source": "Canadian Running",
    "date": "2026-12-20",
    "lane": "running"
@@ -1987,19 +2007,19 @@
    "lane": "land"
   },
   {
-   "title": "Celebrating Another Year of Conservation Impact",
-   "url": "https://www.audubon.org/southwest/news/celebrating-another-year-of-conservation-impact",
-   "dek": "Our Audubon Southwest team is proud to celebrate another year of conservation impact. Read on to learn how our work made things better for birds and people in the Southwest in 2026…",
+   "title": "This Little Owl's Golden-Eyed Gaze Sparks Unforgettable Connections",
+   "url": "https://www.audubon.org/southwest/news/little-owls-golden-eyed-gaze-sparks-unforgettable-connections",
+   "dek": "“Woooaahhh...” “Awwwww...” “Looook!” All at once, a group of about a dozen volunteers gasped in awe as the cutest, wide-eyed little bird was carefully taken out of a carrier to be placed...",
    "source": "Audubon",
-   "date": "2026-12-19",
+   "date": "2026-12-21",
    "lane": "animals"
   },
   {
-   "title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
-   "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
-   "dek": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are…",
+   "title": "Taiwan’s ‘Forest Grandma,’ 83, runs for office to save an urban woodland",
+   "url": "https://news.mongabay.com/short-article/2026/12/taiwans-forest-grandma-83-runs-for-office-to-save-an-urban-woodland/",
+   "dek": "In southwestern Taiwan’s Ciaotou district, an 83-year-old former factory worker is running for office to save a 154-hectare (380-acre) urban forest from destruction, reports contributor…",
    "source": "Mongabay",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "lane": "animals"
   },
   {
@@ -2011,9 +2031,9 @@
    "lane": "culture"
   },
   {
-   "title": "Good News in History, December 19",
-   "url": "https://www.goodnewsnetwork.org/events061219/",
-   "dek": "250 years ago today, Thomas Paine published his first essay under the pseudonym, Common Sense, to inspire American colonists in a language that the common man could understand. Paine knew…",
+   "title": "Hearing Test May Detect Deadly Diseases Like Cancer Before Other Symptoms Show",
+   "url": "https://www.goodnewsnetwork.org/hearing-test-may-detect-deadly-diseases-like-cancer/",
+   "dek": "A hearing test may help detect potentially deadly diseases – including cancer – before other symptoms show, according to new research. The American engineer who developed the system says…",
    "source": "Good News Network",
    "date": "2026-12-19",
    "lane": "news"
@@ -2061,19 +2081,11 @@
  ],
  "found_es": [
   {
-   "title": "Eduardo Stein: la firma de la paz abre la posibilidad de una participación plena de las juventudes en el futuro del país",
-   "url": "https://www.agenciaocote.com/blog/2026/12/18/entrevista-eduardo-stein-acuerdos-paz/",
-   "dek": "Eduardo Stein Barillas es un diplomático y académico, reconocido por sus cargos como canciller en el gobierno de Álvaro Arzú (1996-2000) y vicepresidente en la administración de Óscar…",
+   "title": "Rosalina Tuyuc: la firma de la paz permitió crear instituciones para combatir el racismo contra pueblos indígenas",
+   "url": "https://www.agenciaocote.com/blog/2026/12/21/entrevista-rosalina-tuyuc-acuerdos-paz/",
+   "dek": "Rosalina Tuyuc Velásquez es una lideresa indígena maya Kaqchikel, trabajadora social y defensora de los derechos humanos en Guatemala. A raíz de la detención y desaparición forzada de su…",
    "source": "Agencia Ocote",
-   "date": "2026-12-18",
-   "lane": "news"
-  },
-  {
-   "title": "¿Muchas comidas de Navidad? ¡Vente a la tapa climática!",
-   "url": "https://climatica.coop/tapa-climatica/",
-   "dek": "Esfera Climática organiza, junto al Col·legi de Periodistes de Catalunya, Climática y Covering Climate Now, una nueva edición de La Tapa Climàtica, un evento para periodistas en el que tres…",
-   "source": "Climática",
-   "date": "2026-12-04",
+   "date": "2026-12-21",
    "lane": "news"
   },
   {
@@ -2109,11 +2121,11 @@
    "lane": "animals"
   },
   {
-   "title": "¿Puedes escapar de tu entorno, tu vida, tu historia? Una plática íntima con Omar Rodríguez",
-   "url": "https://www.local.mx/cultura/omar-rodriguez-graham-oscar-rodriguez-apariciones/",
-   "dek": "Omar Rodríguez Graham habla sobre el legado de Óscar Rodríguez, la recuperación de su archivo y la exposición Apariciones en Ciudad de México. The post ¿Puedes escapar de tu entorno, tu…",
+   "title": "El mejor remedio para la cruda y el frío (secretos de cantineros)",
+   "url": "https://www.local.mx/ciudad-de-mexico/tutorial-piedra/",
+   "dek": "En la cantina El Tío Pepe nos enseñaron a preparar un coctel especial para quitar el frío y curar la resaca, se llama piedra. Acá les dejamos la receta. The post El mejor remedio para la…",
    "source": "Local.mx",
-   "date": "2026-12-17",
+   "date": "2026-12-21",
    "lane": "culture"
   },
   {
@@ -2125,19 +2137,19 @@
    "lane": "culture"
   },
   {
-   "title": "Noche de Navidad, un cuento de Guillermo Buendía Navas",
-   "url": "https://www.zendalibros.com/noche-de-navidad-un-cuento-de-guillermo-buendia-navas/",
-   "dek": "Imagen de portada: ‘Christmas Eve in Siberia’, de Jacek Malczewski (1892). Se acercan fechas señaladas para celebrar con nuestros seres queridos y la Escuela de Imaginadores llega justo a…",
+   "title": "El regalo de invierno. Especial Liana, de Anna Manso",
+   "url": "https://www.zendalibros.com/el-regalo-de-invierno-especial-liana-de-anna-manso/",
+   "dek": "El invierno ha congelado el lago del Bosque Misterioso, y Liana y sus amigos han quedado atrapados bajo el agua. Para escapar deberán encontrar la Primera Fuente, superar diversos peligros…",
    "source": "Zenda Libros",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "lane": "culture"
   },
   {
-   "title": "XXX aniversario de la firma de la paz",
-   "url": "https://www.agenciaocote.com/blog/2026/12/14/acuerdos-de-paz-2/",
-   "dek": "Este año se cumplen tres décadas de aquel histórico momento en que se firmó el acuerdo definitivo que permitió la construcción de una paz duradera. The post XXX aniversario de la firma de…",
+   "title": "Eduardo Stein: la firma de la paz abre la posibilidad de una participación plena de las juventudes en el futuro del país",
+   "url": "https://www.agenciaocote.com/blog/2026/12/18/entrevista-eduardo-stein-acuerdos-paz/",
+   "dek": "Eduardo Stein Barillas es un diplomático y académico, reconocido por sus cargos como canciller en el gobierno de Álvaro Arzú (1996-2000) y vicepresidente en la administración de Óscar…",
    "source": "Agencia Ocote",
-   "date": "2026-12-14",
+   "date": "2026-12-18",
    "lane": "news"
   },
   {
@@ -2155,6 +2167,14 @@
    "source": "México Desconocido",
    "date": "2026-12-18",
    "lane": "land"
+  },
+  {
+   "title": "Cómo Mongabay se convirtió en mucho más de lo que imaginé",
+   "url": "https://es.mongabay.com/2026/12/mongabay-historia-evolucion-periodismo-ambiental/",
+   "dek": "Crecí en una familia que le daba prioridad a viajar. Nada raro: mi madre era agente de viajes y eso nos ofrecía oportunidades que de otro modo no habríamos tenido. Mis lugares favoritos…",
+   "source": "Mongabay Latam",
+   "date": "",
+   "lane": "animals"
   }
  ],
  "found_ja": [
@@ -2233,19 +2253,19 @@
  ],
  "found_lt": [
   {
-   "title": "Vilnius patvirtino pirmąjį benamystės mažinimo planą: sieks, kad mažiau žmonių nakvotų gatvėje",
-   "url": "https://www.bernardinai.lt/vilnius-patvirtino-pirmaji-benamystes-mazinimo-plana-sieks-kad-maziau-zmoniu-nakvotu-gatveje/",
-   "dek": "Vilniaus miesto savivaldybės taryba šią savaitę bendru sutarimu patvirtino pirmąjį Benamystės mažinimo strateginį veiksmų planą. Juo iki 2029 metų siekiama sumažinti ilgalaikę benamystę…",
+   "title": "Disponavimu vaikų pornografija kaltinamas kunigas R. Peciunas: teismo procesas vyksta labai sparčiai",
+   "url": "https://www.bernardinai.lt/disponavimu-vaiku-pornografija-kaltinamas-kunigas-r-peciunas-teismo-procesas-vyksta-labai-sparciai/",
+   "dek": "Vilniaus miesto apylinkės teisme nagrinėjamoje kunigo Ryšardo Peciuno byloje pirmadienį buvo apklaustas kompiuterinių technologijų ekspertas. Po teismo posėdžio kaltinamasis tvirtino, jog…",
    "source": "Bernardinai",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "lane": "news"
   },
   {
-   "title": "Nuo medicinos prie vadybos: kodėl Santaros klinikų profesionalai vėl tapo studentais?",
-   "url": "https://mokslolietuva.lt/2026/12/nuo-medicinos-prie-vadybos-kodel-santaros-kliniku-profesionalai-vel-tapo-studentais/",
-   "dek": "Ko mokosi tie, kurie patys dėsto universitete? Profesoriai, docentai, medicinos mokslų daktarai, ilgametę profesinę ir vadovavimo patirtį sukaupę gydytojai bei …",
+   "title": "Robotiką vietoje filologijos pasirinkusi Ugnė džiaugiasi savo sprendimu: kuria jutiklius, galinčius pasitarnauti medicinoje",
+   "url": "https://mokslolietuva.lt/2026/12/robotika-vietoje-filologijos-pasirinkusi-ugne-dziaugiasi-savo-sprendimu-kuria-jutiklius-galincius-pasitarnauti-medicinoje/",
+   "dek": "Kartais dar mokykloje suplanuotas profesinis kelias pasisuka visai netikėta linkme. Taip nutiko ir jaunajai tyrėjai Ugnei Piliukaitytei, ilgą laiką ketinusiai …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "lane": "research"
   },
   {
@@ -2257,7 +2277,63 @@
    "lane": "animals"
   },
   {
-   "title": "Savaitė Kaune: muzika, teatras ir parodos prieš Kalėdas (renginiai gruodžio 21–24 d.)",
+   "title": "Nacionalinio Kauno dramos teatro kūrėjai apdovanoti „Auksinėmis teatro rūtos šakelėmis“",
+   "url": "https://kaunaspilnas.lt/nacionalinio-kauno-dramos-teatro-kurejai-apdovanoti-auksinemis-teatro-rutos-sakelemis/",
+   "dek": "Gruodžio 19 d. Nacionalinis Kauno dramos teatras paminėjo 106-ąjį gimtadienį pagerbdamas žmones, kurių kūryba, profesionalumas ir atsidavimas pildo teatro istoriją. Tradicinėje šventėje…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-21",
+   "lane": "culture"
+  },
+  {
+   "title": "Šventės tęsis muziejuose: dovanų – nemokamas lankymas ir prasmingas sulėtėjimas",
+   "url": "https://lnm.lt/aktualijos/sventes-tesis-muziejuose-dovanu-nemokamas-lankymas-ir-prasmingas-suletejimas/",
+   "dek": "Šį šventinį sezoną Lietuvos nacionalinis muziejus (LNM) kvies sulėtinti tempą, kurti prasmingus prisiminimus su artimaisiais ir skirti laiko ramiems apmąstymams prieš metų virsmą. Muziejaus…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-21",
+   "lane": "culture"
+  },
+  {
+   "title": "Dėl vaikų pornografijos kaltinamas kunigas Peciunas jaučiasi išmušęs iš vėžių prokurorą",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/rysardo-peciuno-byloje-apklausus-it-specialista-kaltinamasis-teigia-sustiprines-gynybos-pozicija-56-2833706?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Vilniaus miesto apylinkės teisme pirmadienį apklausus dar vieną informacinių technologijų (IT) specialistą, kunigas Ryšardas Peciunas ir kitos kaltinamosios advokatas teigia, kad jo…",
+   "source": "15min Kultūra",
+   "date": "2026-12-21",
+   "lane": "culture"
+  },
+  {
+   "title": "Nacionalinio Kauno dramos teatro kūrėjai apdovanoti „Auksinėmis teatro rūtos šakelėmis“",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3151168/nacionalinio-kauno-dramos-teatro-kurejai-apdovanoti-auksinemis-teatro-rutos-sakelemis",
+   "dek": "Gruodžio 19 d. Nacionalinis Kauno dramos teatras paminėjo 106-ąjį gimtadienį, pagerbdamas žmones, kurių kūryba, profesionalumas ir atsidavimas pildo teatro istoriją. Tradicinėje šventėje…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-21",
+   "lane": "culture"
+  },
+  {
+   "title": "G. Petkevičaitės-Bitės atminimo medalio laureatė V. Aleknavičienė: „Žmogus žmogui yra išbandymas ir užduotis“",
+   "url": "https://www.bernardinai.lt/g-petkevicaites-bites-atminimo-medalio-laureate-v-aleknaviciene-zmogus-zmogui-yra-isbandymas-ir-uzduotis/",
+   "dek": "Priešgaisrinės apsaugos ir gelbėjimo departamento specialistė VIKTORIJA ALEKNAVIČIENĖ yra viena iš Gabrielės Petkevičaitės-Bitės atminimo medalio „Tarnaukite Lietuvai“ laureačių. Pokalbis…",
+   "source": "Bernardinai",
+   "date": "2026-12-21",
+   "lane": "news"
+  },
+  {
+   "title": "Nuo tarptautinių laboratorijų iki galutinės stotelės Kaune: KTU mokslininko istorija – apie drąsą pradėti iš naujo",
+   "url": "https://mokslolietuva.lt/2026/12/nuo-tarptautiniu-laboratoriju-iki-galutines-stoteles-kaune-ktu-mokslininko-istorija-apie-drasa-pradeti-is-naujo/",
+   "dek": "Neapginta doktorantūra Lietuvoje, nauja pradžia Suomijoje, moksliniai tyrimai Brazilijoje ir Italijoje, o galiausiai – sugrįžimas į Kauną. Kauno technologijos universiteto …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-21",
+   "lane": "research"
+  },
+  {
+   "title": "Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu",
+   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/",
+   "dek": "Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pasiekimus ir…",
+   "source": "Gamtos tyrimai",
+   "date": "2026-12-16",
+   "lane": "animals"
+  },
+  {
+   "title": "Savaitė Kaune: muzika, kinas ir parodos prieš Kalėdas (renginiai gruodžio 21–24 d.)",
    "url": "https://kaunaspilnas.lt/savaite-kaune-muzika-teatras-ir-parodos-pries-kaledas-renginiai-gruodzio-21-24-d/",
    "dek": "PIRMADIENIS, 12 21 🎸 „Roko baladės“, 18:30Kauno valstybinė filharmonija, L. Sapiegos g. 5 Lietuvos valstybinis simfoninis orkestras, dirigentas Gintaras Rinkevičius ir roko scenos žvaigždės…",
    "source": "Kaunas pilnas kultūros",
@@ -2271,71 +2347,15 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-12-11",
    "lane": "culture"
-  },
-  {
-   "title": "Daugpilyje aptikta narkotikų laboratorija, per kratas rasta apie 100 kilogramų kvaišalų",
-   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/daugpilyje-aptikta-narkotiku-laboratorija-per-kratas-rasta-apie-100-kilogramu-kvaisalu-59-2832192?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Latvijos policija Daugpilyje aptiko įrengtą sintetinių narkotikų gamybos laboratoriją ir konfiskavo apie 100 kilogramų kristalinės medžiagos, kuri, kaip įtariama, yra psichotropinė medžiaga…",
-   "source": "15min Kultūra",
-   "date": "2026-12-20",
-   "lane": "culture"
-  },
-  {
-   "title": "Arno Balčiūno debiutas Kanų kino festivalyje: vis dėlto ten patekti įmanoma",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3148162/arno-balciuno-debiutas-kanu-kino-festivalyje-vis-delto-ten-patekti-imanoma",
-   "dek": "Kol 2026-ieji dar čia, smagu grįžti prie vieno reikšmingo įvykio, kuriam dėl darbų virtinės gegužę dėmesio skirti negalėjau (o norėjau): Lietuvos muzikos ir teatro akademijos (LMTA)…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-20",
-   "lane": "culture"
-  },
-  {
-   "title": "Advento viltis",
-   "url": "https://www.bernardinai.lt/advento-viltis/",
-   "dek": "„O visa, kas kitados parašyta, mums pamokyti parašyta, kad ištverme ir Raštų paguoda turėtume vilties“ (Rom 15, 4). Kad turėtume vilties. Apie kokią viltį mums kalba Paulius? Kas yra ši…",
-   "source": "Bernardinai",
-   "date": "2026-12-20",
-   "lane": "news"
-  },
-  {
-   "title": "Kauno RATC atidarė naują edukacinę erdvę: aplinkosaugines programas papildys daiktų taisymo ir kūrybinės dirbtuvės",
-   "url": "https://mokslolietuva.lt/2026/12/kauno-ratc-atidare-nauja-edukacine-erdve-aplinkosaugines-programas-papildys-daiktu-taisymo-ir-kurybines-dirbtuves/",
-   "dek": "Gruodžio 16 d. Kauno regiono atliekų tvarkymo centras ( toliau – Kauno RATC) atvėrė naująją edukacinę erdvę, kurioje po vienu …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-18",
-   "lane": "research"
-  },
-  {
-   "title": "Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu",
-   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/",
-   "dek": "Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pasiekimus ir…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-12-16",
-   "lane": "animals"
-  },
-  {
-   "title": "32-ojo Pažaislio festivalio baigiamajame koncerte – opera „Pajacai“",
-   "url": "https://kaunaspilnas.lt/32-ojo-pazaislio-festivalio-baigiamajame-koncerte-opera-pajacai/",
-   "dek": "Festivalio baigiamajame koncerte skambės vienos garsiausių italų operos – Ruggiero Leoncavallo „Pajacai“ – koncertinis atlikimas. Taip pat pristatomos dar dvi programos Kauno valstybinėje…",
-   "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-18",
-   "lane": "culture"
-  },
-  {
-   "title": "Kazio Morkūno vitražų projektų atgimimas: restauravimo darbai ir tarptautinis įvertinimas",
-   "url": "https://lnm.lt/aktualijos/kazio-morkuno-vitrazu-projektu-atgimimas-restauravimo-darbai-ir-tarptautinis-ivertinimas/",
-   "dek": "Lietuvos nacionalinis muziejus (LNM), bendradarbiaudamas su LNDM Prano Gudyno restauravimo centru tęsia vieno iškiliausių Lietuvos vitražo meistrų Kazio Morkūno kūrybinio palikimo…",
-   "source": "Nacionalinis muziejus",
-   "date": "2026-12-10",
-   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "Non-Actors & 2 Villages Built From Scratch: How a Nagaland Film Won a Top Prize in Toronto",
-   "url": "https://thebetterindia.com/culture/theja-rio-angh-konyak-film-tiff-platform-prize-12922213",
-   "dek": "“In Nagaland, you could have a former headhunter with traditional facial tattoos in one generation of a family, and a lead guitarist in a rock band two generations later,” says filmmaker…",
+   "title": "Busting Myths Around Ghosts & Curses, 150 Village Women Take Mental Healthcare to 4,000+ Doorsteps",
+   "url": "https://thebetterindia.com/health-care/parivartan-trust-rural-mental-health-volunteers-12922451",
+   "dek": "In some Indian villages, a person experiencing hallucinations, severe emotional distress or unusual behaviour may not immediately be recognised as someone who needs medical attention…",
    "source": "The Better India",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "lane": "news"
   },
   {
@@ -2347,11 +2367,11 @@
    "lane": "news"
   },
   {
-   "title": "Doctor explains how frequent use of antacids can affect kidney health and who should be more cautious",
-   "url": "https://www.hindustantimes.com/lifestyle/health/doctor-explains-how-frequent-use-of-antacids-can-affect-kidney-health-and-who-should-be-more-cautious-101797768358867.html",
-   "dek": "Excessive consumption of antacids can lead to an accumulation of certain minerals and electrolytes in the body, which can affect kidney function, shares Dr Roy.",
+   "title": "Not everyone needs supplements: Doctors explain when vitamins are actually necessary",
+   "url": "https://www.hindustantimes.com/lifestyle/health/not-everyone-needs-supplements-doctors-explain-when-vitamins-are-actually-necessary-101797855224345.html",
+   "dek": "Most healthy people do not need daily vitamins or supplements, but some may have specific nutritional needs. Doctors explain who needs them.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "lane": "running"
   },
   {
@@ -2379,11 +2399,11 @@
    "lane": "culture"
   },
   {
-   "title": "In Odisha’s Debrigarh, Tribal Women Are Turning Wildlife Tourism Into a Source of Livelihood",
-   "url": "https://thebetterindia.com/travel/odisha-debrigarh-dhodrokusum-tribal-women-homestays-12922445",
-   "dek": "December is prime time at Debrigarh Wildlife Sanctuary. Winter brings more than 110 migratory bird species to the Hirakud wetland beside it, where a 2-km birding trail was opened during…",
+   "title": "Non-Actors & 2 Villages Built From Scratch: How a Nagaland Film Won a Top Prize in Toronto",
+   "url": "https://thebetterindia.com/culture/theja-rio-angh-konyak-film-tiff-platform-prize-12922213",
+   "dek": "“In Nagaland, you could have a former headhunter with traditional facial tattoos in one generation of a family, and a lead guitarist in a rock band two generations later,” says filmmaker…",
    "source": "The Better India",
-   "date": "2026-12-19",
+   "date": "2026-12-20",
    "lane": "news"
   },
   {
@@ -2395,11 +2415,11 @@
    "lane": "news"
   },
   {
-   "title": "Physician explains subtle signs of blood cancer that deserve a check-up: From fatigue to unexplained bruises",
-   "url": "https://www.hindustantimes.com/lifestyle/health/physician-explains-subtle-signs-of-blood-cancer-that-deserve-a-check-up-from-fatigue-to-unexplained-bruises-101797758544063.html",
-   "dek": "The early symptoms of blood cancer present as everyday health issues, which can delay diagnosis and treatment, shares Dr Sandip Shah.",
+   "title": "What to eat during 4 phases of your menstrual cycle: Gynaecologist debunks common period food myths",
+   "url": "https://www.hindustantimes.com/lifestyle/health/what-to-eat-during-4-phases-of-your-menstrual-cycle-gynaecologist-debunks-common-period-food-myths-101797845045914.html",
+   "dek": "Dr Pranidhi recommends a balanced diet, with attention to iron during heavy periods and nutrients such as calcium and magnesium that may help ease PMS.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-20",
+   "date": "2026-12-21",
    "lane": "running"
   }
  ],
@@ -2421,11 +2441,11 @@
    "lane": "news"
   },
   {
-   "title": "Tibetan Institute of Performing Arts Announces Recruitment for New Trainees",
-   "url": "https://tibet.net/tibetan-institute-of-performing-arts-announces-recruitment-for-new-trainees/",
-   "dek": "The Tibetan Institute of Performing Arts and Culture announces recruitment for new trainees who will have the opportunity to work towards the preservation and promotion of traditional…",
+   "title": "Tibet Policy Institute Convenes International Conference in Prague on China’s 2026 Ethnic Unity Law",
+   "url": "https://tibet.net/tibet-policy-institute-convenes-international-conference-in-prague-on-chinas-2026-ethnic-unity-law/",
+   "dek": "Prague, Czech Republic: The Tibet Policy Institute in collaboration with the Oriental Institute of the Czech Academy of Sciences and Sinopsis, successfully convened a two-day international…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "lane": "news"
   },
   {
@@ -2437,11 +2457,11 @@
    "lane": "culture"
   },
   {
-   "title": "Compliance Cell Organises Three-Day Legal Compliance Training for Tibetan Organisations in North & North-East India",
-   "url": "https://tibet.net/compliance-cell-organises-three-day-legal-compliance-training-for-tibetan-organisations-in-north-north-east-india/",
-   "dek": "Dharamshala: The Compliance Cell under the Department of Finance, Central Tibetan Administration (CTA), successfully organised a three-day legal compliance training programme for Tibetan…",
+   "title": "Tibetan Institute of Performing Arts Announces Recruitment for New Trainees",
+   "url": "https://tibet.net/tibetan-institute-of-performing-arts-announces-recruitment-for-new-trainees/",
+   "dek": "The Tibetan Institute of Performing Arts and Culture announces recruitment for new trainees who will have the opportunity to work towards the preservation and promotion of traditional…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "lane": "news"
   },
   {
