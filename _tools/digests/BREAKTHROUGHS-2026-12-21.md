@@ -14,9 +14,9 @@ El estado brasileño de Mato Grosso creó dos nuevos refugios de vida silvestre 
 循環経済で小売はどう変わるのか。地域とともに衣・食・森の循環に取り組むエイチ・ツー・オー リテイリングの西田哲也氏を迎え、小売と生活者の新しい関係性と、循環型商業の未来を探ります。12/17（木）オンライン開催。 The post 【12/17オンライン開催】Refuturing: サーキュラーエコノミーは「小売」をどう変える？エイチ・ツ  
 <https://ideasforgood.jp/2026/12/11/refuturing-11/>
 
-**Globalios Lietuvos lyderių apdovanojimas už viso gyvenimo nuopelnus – Danutei ir Antanui Mažeikoms** — 15min Kultūra · LT  
-Vilniuje pirmadienį išdalinti Globalios Lietuvos lyderių apdovanojimai, šių metų apdovanojimas „Už viso gyvenimo nuopelnus“ skirtas JAV lietuviams Danutei ir Antanui Maže  
-<https://www.15min.lt/naujiena/aktualu/lietuva/globalios-lietuvos-lyderiu-apdovanojimas-uz-viso-gyvenimo-nuopelnus-danutei-ir-antanui-mazeikoms-56-2834010?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed>
+**Paveldo tyrinėtojas R. Laužikas: mūsų tradicijoje Kūčios netgi nustelbia Kalėdas** — Bernardinai · LT  
+Gruodžio 1-ąją į UNESCO Reprezentatyvųjį žmonijos nematerialaus kultūros paveldo sąrašą įtrauktos Vilniaus verbų rišimo tradicija ir Kūčių šventė. Kūčių šventimo tradicij  
+<https://www.bernardinai.lt/paveldo-tyrinetojas-r-lauzikas-musu-tradicijoje-kucios-netgi-nustelbia-kaledas/>
 
 **Doctor lists 5 essential habits to maintain reproductive health in winter: From eating healthy to exercising regularly** — Hindustan Times Health · INDIA  
 Winter often brings changes to everyday routines, but consistent healthy lifestyle choices are key to maintaining reproductive health, shares Dr Monika Gupta.  
@@ -38,9 +38,9 @@ PASCO. El Servicio Nacional de Áreas Naturales Protegidas por el Estado (Sernan
 2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]  
 <https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8>
 
-**Paveldo tyrinėtojas R. Laužikas: mūsų tradicijoje Kūčios netgi nustelbia Kalėdas** — Bernardinai · LT  
-Gruodžio 1-ąją į UNESCO Reprezentatyvųjį žmonijos nematerialaus kultūros paveldo sąrašą įtrauktos Vilniaus verbų rišimo tradicija ir Kūčių šventė. Kūčių šventimo tradicij  
-<https://www.bernardinai.lt/paveldo-tyrinetojas-r-lauzikas-musu-tradicijoje-kucios-netgi-nustelbia-kaledas/>
+**Šventės tęsis muziejuose: dovanų – nemokamas lankymas ir prasmingas sulėtėjimas** — Nacionalinis muziejus · LT  
+Šį šventinį sezoną Lietuvos nacionalinis muziejus (LNM) kvies sulėtinti tempą, kurti prasmingus prisiminimus su artimaisiais ir skirti laiko ramiems apmąstymams prieš met  
+<https://lnm.lt/aktualijos/sventes-tesis-muziejuose-dovanu-nemokamas-lankymas-ir-prasmingas-suletejimas/>
 
 **Trekking with awe and respect** — Village Square · INDIA  
 Imagine walking through one of the most beautiful valleys in the Himalayas. Snow-covered peaks rise in the distance, mountain streams wind through forests and open meadow  
