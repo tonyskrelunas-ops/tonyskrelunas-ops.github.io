@@ -918,5 +918,25 @@
    "dek": "Kai kurias dienas, kai kuriuos metus jis nejudėjo. Bet dabar jam suteikta palaima būti jūsų delnuose.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "seeds-of-the-ancestors": {
+  "es": {
+   "href": "/es/semillas-de-los-ancestros/",
+   "title": "Semillas de los ancestros",
+   "dek": "El plano de un futuro sostenible no es un invento nuevo que espera ser ingeniado. Es una herencia antigua que espera ser recordada, codificada en semillas de herencia, rebaños resilientes, grano fermentado y las historias de nuestros mayores.",
+   "pillar": "Alimentación y agricultura"
+  },
+  "ja": {
+   "href": "/ja/senzo-no-tane/",
+   "title": "祖先の種子",
+   "dek": "持続可能な未来の設計図は、設計されるのを待つ新しい発明ではない。思い出されるのを待つ古い遺産であり、在来の種子、しぶとい家畜の群れ、発酵させた穀物、そして年長者たちの物語のなかに符号化されている。",
+   "pillar": "食と農"
+  },
+  "lt": {
+   "href": "/lt/protevju-seklos/",
+   "title": "Protėvių sėklos",
+   "dek": "Tvarios ateities brėžinys nėra nauja išradimo laukianti išmonė. Tai senovinis paveldas, laukiantis, kad jį prisimintume, užkoduotas paveldimose sėklose, atspariose bandose, raugintuose grūduose ir mūsų vyresniųjų pasakojimuose.",
+   "pillar": "Maisto sistemos ir žemdirbystė"
+  }
  }
 }
