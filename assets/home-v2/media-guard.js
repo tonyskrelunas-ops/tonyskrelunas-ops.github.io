@@ -13,7 +13,7 @@
         }
       } else {
         var s = v.getAttribute('src');
-        if (s && !v.controls) { v.pause(); v.dataset.guardSrc = s; v.removeAttribute('src'); v.load(); }
+        if (s && !v.controls && (v.paused || v.muted)) { v.pause(); v.dataset.guardSrc = s; v.removeAttribute('src'); v.load(); }   /* 12/21: never a film playing with sound */
       }
     });
   }, { rootMargin: document.documentElement.classList.contains('lite') ? '60% 0px 60% 0px' : '120% 0px 120% 0px' });   /* 11/20: phones hand film memory back sooner */

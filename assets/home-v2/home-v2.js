@@ -380,8 +380,24 @@ window.seek = async t => { await AP.seekPage(t, { hold: 8, end: 48 }); return tr
   }));
   const f = document.getElementById('cfFilm'); if (!f) return;
   const v = f.querySelector('video'), b = f.querySelector('.cf-play');
-  b.addEventListener('click', () => { f.classList.add('is-playing'); v.controls = true; v.play(); });
-  v.addEventListener('ended', () => { f.classList.remove('is-playing'); v.controls = false; });
+  /* 12/21/2026 (Tony: "I was watching the councik fire film on tribeawaken and it shut down"). On a phone the film plays in the
+     phone's own full-screen player, and while it plays the page's silent loops rest and hand back their memory, so the phone has
+     no reason to close the page under it. The sign-up box waits for it too (see the gate below). */
+  const phone = matchMedia('(max-width: 980px), (pointer: coarse)').matches;
+  let rested = [];
+  const rest = () => { if (rested.length) return; document.querySelectorAll('video').forEach(o => { if (o !== v && !o.paused && o.muted) { o.pause(); rested.push(o); } }); };
+  const wake = () => { rested.forEach(o => { const p = o.play(); if (p && p.catch) p.catch(() => {}); }); rested = []; };
+  b.addEventListener('click', () => {
+    f.classList.add('is-playing'); v.controls = true;
+    if (phone) { v.playsInline = false; v.removeAttribute('playsinline'); v.removeAttribute('webkit-playsinline'); }  // iPhone: its own player
+    const p = v.play(); if (p && p.catch) p.catch(() => {});
+    if (phone && !/iPhone|iPod/.test(navigator.userAgent)) {                                                    // Android and the rest
+      const fs = v.requestFullscreen || v.webkitRequestFullscreen; if (fs) { try { const q = fs.call(v); if (q && q.catch) q.catch(() => {}); } catch (e) {} }
+    }
+  });
+  v.addEventListener('play', rest);
+  v.addEventListener('pause', wake);
+  v.addEventListener('ended', () => { f.classList.remove('is-playing'); v.controls = false; wake(); });
 })();
 
 /* the Global language strip rides above the bar at the top, and tucks away once the reader scrolls */
@@ -420,10 +436,12 @@ window.seek = async t => { await AP.seekPage(t, { hold: 8, end: 48 }); return tr
     const e = (g.querySelector('input[type=email]') || {}).value || '';
     if (/.+@.+\..+/.test(e)) setTimeout(close, 2200);     // the thank-you shows, then the site opens
   });
-  if (seen >= LIMIT) { open(); return; }
+  // 12/21/2026: never over a film or a song with sound. While one plays, the count rests; once it ends or is paused, the box may come.
+  const playing = () => Array.prototype.some.call(document.querySelectorAll('video, audio'), m => !m.paused && !m.ended && !m.muted && m.volume > 0);
+  if (seen >= LIMIT && !playing()) { open(); return; }
   const tick = setInterval(() => {
-    if (document.visibilityState !== 'visible') return;
-    seen += 5; set('ta-seen-s', String(seen));
+    if (document.visibilityState !== 'visible' || playing()) return;
+    if (seen < LIMIT) { seen += 5; set('ta-seen-s', String(seen)); }
     if (seen >= LIMIT) { clearInterval(tick); open(); }
   }, 5000);
 })();
