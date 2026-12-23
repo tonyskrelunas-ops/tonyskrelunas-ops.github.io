@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-22T19:13:16",
+ "generated": "2026-12-23T13:41:52",
  "lead": null,
  "mine": [
   {
@@ -20,7 +20,27 @@
    "pillar": "Human Resilience",
    "dek": "I had come for clarity, and the first clear thing arrived before anybody struck a bowl.",
    "img": "/assets/img/journal-1222/the-session-was-mine-too-1600.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/la-sesion-tambien-era-mia/",
+     "title": "La sesión también era mía",
+     "dek": "Había ido por claridad, y lo primero claro llegó antes de que nadie golpeara un cuenco.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/sesshon-wa-watashi-no-mono-demo-atta/",
+     "title": "あのセッションは、私のものでもあった",
+     "dek": "私は明晰さを求めて来たのに、最初の明晰な出来事は、誰かがボウルを鳴らすより前にやって来た。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/seansas-buvo-ir-mano/",
+     "title": "Seansas buvo ir mano",
+     "dek": "Buvau atėjęs aiškumo, o pirmas aiškus dalykas atėjo dar niekam nesudavus į dubenį.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-company-that-cannot-leave",
@@ -1995,11 +2015,11 @@
  ],
  "found": [
   {
-   "title": "A Faint Cry Led Rescuers to Lost Boy Who Survived a Freezing Arizona Mountain Night",
-   "url": "https://www.goodnewsnetwork.org/6-yo-found-alive-after-spending-a-freezing-night-alone-lost-in-the-arizona-high-desert/",
-   "dek": "A 6-year-old boy who spent a freezing night alone in the rugged Arizona mountains was found alive and smiling by rescuers, after more than 50 people joined an extensive search Genghis Ahmed…",
+   "title": "Largest Wind Farm in the World Starts Powering 1 Million UK Homes",
+   "url": "https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/",
+   "dek": "The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium of energy…",
    "source": "Good News Network",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "news"
   },
   {
@@ -2019,19 +2039,27 @@
    "lane": "research"
   },
   {
-   "title": "‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film",
-   "url": "https://www.irunfar.com/racing-mind-film-review-tara-dower",
-   "dek": "The post ‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film appeared first on iRunFar. Every athlete has a racing mind, but Tara Dower shares her openly in this new film…",
+   "title": "Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races",
+   "url": "https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races",
+   "dek": "The post Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races appeared first on iRunFar. Your questions, our coach's answers. This is our Ask the Pro monthly column…",
    "source": "iRunFar",
-   "date": "2026-12-21",
+   "date": "2026-12-23",
    "lane": "running"
   },
   {
-   "title": "What the Ikea Marathon Gets Right About Running",
-   "url": "https://www.trailrunnermag.com/races/ikea-marathon-2026/",
-   "dek": "As trail running grapples with the weight of its own success, a growing subculture of delightfully absurd events is optimizing for something else entirely.",
+   "title": "4 Trail Running Shoes We’re Psyched to Test in January",
+   "url": "https://www.trailrunnermag.com/gear/shoes/trail-running-shoe-drops-in-january-2027/",
+   "dek": "Winter may be unfolding, covering the trails in snow. And the holidays may be slowing some things down. One of those things is not, however, trail shoe releases. At The Running Event in…",
    "source": "Trail Runner",
-   "date": "2026-12-18",
+   "date": "2026-12-22",
+   "lane": "running"
+  },
+  {
+   "title": "Top running picks for Boxing Day",
+   "url": "https://runningmagazine.ca/buyers-guide/top-running-picks-for-boxing-day/",
+   "dek": "Our favourite finds to help you gear up for the year ahead The post Top running picks for Boxing Day appeared first on Canadian Running Magazine.",
+   "source": "Canadian Running",
+   "date": "2026-12-23",
    "lane": "running"
   },
   {
@@ -2043,27 +2071,35 @@
    "lane": "land"
   },
   {
-   "title": "7 Animals That Help Protect Your Homestead From Predators",
-   "url": "https://modernfarmer.com/2026/12/homestead-guardian-animals/",
-   "dek": "Adding a homestead guardian to your pack of animals is almost always a smart choice. But the question is, what animal should you pick? Depending on what you are protecting from, there are a…",
+   "title": "11 Fruit Tree Pruning Secrets That Will Increase Your Yield",
+   "url": "https://modernfarmer.com/2026/12/fruit-tree-pruning/",
+   "dek": "Having the right tools is essential to an abundant fruit harvest. Having the right techniques will help ensure you get there. Read on to learn about 11 fruit tree pruning secrets that will…",
    "source": "Modern Farmer",
-   "date": "2026-12-16",
+   "date": "2026-12-22",
    "lane": "land"
   },
   {
-   "title": "10 Big Bird Stories and Discoveries From 2026",
-   "url": "https://www.audubon.org/magazine/big-bird-stories-discoveries-2026",
-   "dek": "1. We might finally know how the world’s first birds took flightOne hundred and fifty million years ago, Archaeopteryxes—Earth’s first birds—took flight, changing the world forever. But…",
+   "title": "First Person: A Year of Indigenous Foodways Storytelling",
+   "url": "https://civileats.com/2026/12/22/first-person-a-year-of-indigenous-foodways-storytelling/",
+   "dek": "By The Civil Eats Editors • December 22, 2026This year, Indigenous farmers, leaders, and activists told their own stories about how they are protecting their foodways and strengthening…",
+   "source": "Civil Eats",
+   "date": "2026-12-22",
+   "lane": "land"
+  },
+  {
+   "title": "2026 Recap: Top Wins for Birds and Conservation in South Carolina",
+   "url": "https://www.audubon.org/south-carolina/news/2026-recap-top-wins-birds-and-conservation-south-carolina",
+   "dek": "It’s been a big year for birds and conservation in South Carolina. Over the past 12 months, Audubon advanced ambitious coastal resilience planning, helped pass important conservation…",
    "source": "Audubon",
    "date": "2026-12-22",
    "lane": "animals"
   },
   {
-   "title": "Cashew boom puts sacred forests under pressure",
-   "url": "https://news.mongabay.com/short-article/2026/12/cashew-boom-puts-sacred-forests-under-pressure/",
-   "dek": "As Cambodia’s cashew industry expands rapidly to satisfy a rising global demand, Indigenous Kuy communities say that new plantations are encroaching on forests that contain sacred sites and…",
+   "title": "Former shark hunters turn frontline guardians in eastern Indonesia: Interview with Rafid Shidqi",
+   "url": "https://news.mongabay.com/2026/12/former-shark-hunters-turn-frontline-guardians-in-eastern-indonesia-interview-with-rafid-shidqi/",
+   "dek": "COLOMBO – In the deep, current-swept straits of eastern Indonesia, protecting an elusive ocean predator begins on the shoreline. For marine conservationist Rafid Shidqi, co-founder and…",
    "source": "Mongabay",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "animals"
   },
   {
@@ -2075,19 +2111,19 @@
    "lane": "culture"
   },
   {
-   "title": "The Ten Most Significant Science Stories of 2026",
-   "url": "https://www.smithsonianmag.com/science-nature/the-ten-most-significant-science-stories-of-2026-180990079/",
-   "dek": "From intense weather wrought by a “super El Niño” to a rare new species of wild cat, these were some of the moments that shaped the year in health, research, exploration and discovery",
+   "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleansed",
+   "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
+   "dek": "Restorers at the Vatican are working to determine if the spots are caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls",
    "source": "Smithsonian",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "culture"
   },
   {
-   "title": "Three Fifth Graders Raise More Than $4,500 for Their Teacher After Her Husband’s Brain Cancer Diagnosis",
-   "url": "https://www.goodnewsnetwork.org/utah-fifth-graders-hot-chocolate-stand-teacher/",
-   "dek": "Three fifth graders raised more than $4,500 for their teacher’s family with a hot chocolate stand. On the first day of school at Polk Elementary School in Ogden, Utah, teacher Melissa Port…",
+   "title": "Good News in History, December 23",
+   "url": "https://www.goodnewsnetwork.org/events061223/",
+   "dek": "40 years ago today, The Voyager landed after 9 days, becoming the first airplane to fly non-stop around the world without refueling—setting a world record that remains unchallenged today…",
    "source": "Good News Network",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "news"
   },
   {
@@ -2107,45 +2143,37 @@
    "lane": "research"
   },
   {
-   "title": "Committing to the Consistency",
-   "url": "https://www.irunfar.com/committing-to-the-consistency",
-   "dek": "The post Committing to the Consistency appeared first on iRunFar. Zach Miller writes about the value of consistency — in running and life. Committing to the Consistency by Zach Miller.",
+   "title": "‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film",
+   "url": "https://www.irunfar.com/racing-mind-film-review-tara-dower",
+   "dek": "The post ‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film appeared first on iRunFar. Every athlete has a racing mind, but Tara Dower shares her openly in this new film…",
    "source": "iRunFar",
-   "date": "2026-12-18",
+   "date": "2026-12-21",
    "lane": "running"
   },
   {
-   "title": "You Don’t Know Ohio Hills Until You’ve Run Mohican",
-   "url": "https://www.trailrunnermag.com/races/you-dont-know-ohio-hills-until-youve-run-mohican/",
-   "dek": "Nearly 40 years in, one of the country's oldest 100-milers is still humbling fast runners and welcoming first-timers.",
+   "title": "What the Ikea Marathon Gets Right About Running",
+   "url": "https://www.trailrunnermag.com/races/ikea-marathon-2026/",
+   "dek": "As trail running grapples with the weight of its own success, a growing subculture of delightfully absurd events is optimizing for something else entirely.",
    "source": "Trail Runner",
-   "date": "2026-12-16",
-   "lane": "running"
-  },
-  {
-   "title": "The Parsley Worm: A Love-Hate Relationship",
-   "url": "https://www.hobbyfarms.com/the-parsley-worm-a-love-hate-relationship/",
-   "dek": "You may be conflicted about finding this caterpillar in your garden—whatever you do, handle the situation with care. The post The Parsley Worm: A Love-Hate Relationship appeared first on…",
-   "source": "Hobby Farms",
    "date": "2026-12-18",
-   "lane": "land"
-  },
-  {
-   "title": "How to Store Your Root Crops in Winter",
-   "url": "https://modernfarmer.com/2026/12/winter-root-crop-storage/",
-   "dek": "Just because it's cold in your basement, or storage area, it may still be too warm to keep carrots until spring. Find out how to store root vegetables, depending on the type. The post How…",
-   "source": "Modern Farmer",
-   "date": "2026-12-16",
-   "lane": "land"
+   "lane": "running"
   }
  ],
  "found_es": [
   {
-   "title": "La paz llegó, pero el dolor no se fue",
-   "url": "https://www.agenciaocote.com/blog/2026/12/22/la-paz-llego-pero-el-dolor-no-se-fue/",
-   "dek": "Antes de comenzar esta newsletter —la última de 2026— quisiera desearte, de parte de todo el equipo de Agencia Ocote, un final de año tranquilo y sereno; y que logres... The post La paz…",
+   "title": "Mujeres Kaqchikeles siembran pinabete para proteger los bosques y generar ingresos durante la Navidad",
+   "url": "https://www.agenciaocote.com/blog/2026/12/23/mujeres-kaqchikeles-siembran-pinabete-para-proteger-los-bosques-y-generar-ingresos-durante-la-navidad/",
+   "dek": "Con ayuda de un azadón, María Consuelo Saquic abre un hoyo en la tierra, un poco más grande que el diámetro de su mano. Adentro, coloca un árbol de pinabete... The post Mujeres Kaqchikeles…",
    "source": "Agencia Ocote",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
+   "lane": "news"
+  },
+  {
+   "title": "El papel del agua para la dignidad humana",
+   "url": "https://ethic.es/el-papel-del-agua-para-la-dignidad-humana/",
+   "dek": "El cuidado del agua y de su infraestructura también es una cuestión de justicia social y derechos fundamentales. La entrada El papel del agua para la dignidad humana se publicó primero en…",
+   "source": "Ethic",
+   "date": "2026-12-23",
    "lane": "news"
   },
   {
@@ -2173,9 +2201,9 @@
    "lane": "land"
   },
   {
-   "title": "Protegen especies, restauran ecosistemas y defienden territorios: las mujeres que marcaron la conservación en Latinoamérica en 2026",
-   "url": "https://es.mongabay.com/2026/12/mujeres-protegen-biodiversidad-defienden-territorios-latinoamerica-2026/",
-   "dek": "Desde los arrecifes del Caribe mexicano hasta los bosques de la Amazonía y los Andes, mujeres indígenas, científicas, campesinas y defensoras ambientales protagonizaron importantes…",
+   "title": "Mongabay gana el premio ARI/Banrisul con su serie sobre el mercurio en la Amazonía",
+   "url": "https://es.mongabay.com/short-article/2026/12/mongabay-premio-ari-banrisul-serie-mercurio-amazonia/",
+   "dek": "Una investigación de Mongabay que cartografió la contaminación por mercurio en tres ríos amazónicos interconectados —el Madeira (Brasil), el Madre de Dios (Perú) y el Beni (Bolivia)— ganó…",
    "source": "Mongabay Latam",
    "date": "",
    "lane": "animals"
@@ -2189,6 +2217,14 @@
    "lane": "culture"
   },
   {
+   "title": "Muere un poeta del lunfardo, Enrique Santos Discépolo",
+   "url": "https://www.zendalibros.com/muere-un-poeta-del-lunfardo-enrique-santos-discepolo/",
+   "dek": "De haber sido así, “Esta noche me emborracho”, su tango de 1928 —que curiosamente fue interpretado por primera vez por una mujer, Azucena Maizani, el veintidós de marzo de aquel año en el…",
+   "source": "Zenda Libros",
+   "date": "2026-12-23",
+   "lane": "culture"
+  },
+  {
    "title": "“Después de Dios está Bukele”",
    "url": "https://www.revistaanfibia.com/bukele-en-haiti/",
    "dek": "Las cuadrillas municipales levantan la basura acumulada y cortan la maleza que había invadido las calles de Puerto Príncipe, mientras las fuerzas de seguridad recuperan parte del centro de…",
@@ -2197,11 +2233,11 @@
    "lane": "culture"
   },
   {
-   "title": "Rosalina Tuyuc: la firma de la paz permitió crear instituciones para combatir el racismo contra pueblos indígenas",
-   "url": "https://www.agenciaocote.com/blog/2026/12/21/entrevista-rosalina-tuyuc-acuerdos-paz/",
-   "dek": "Rosalina Tuyuc Velásquez es una lideresa indígena maya Kaqchikel, trabajadora social y defensora de los derechos humanos en Guatemala. A raíz de la detención y desaparición forzada de su…",
+   "title": "La paz llegó, pero el dolor no se fue",
+   "url": "https://www.agenciaocote.com/blog/2026/12/22/la-paz-llego-pero-el-dolor-no-se-fue/",
+   "dek": "Antes de comenzar esta newsletter —la última de 2026— quisiera desearte, de parte de todo el equipo de Agencia Ocote, un final de año tranquilo y sereno; y que logres... The post La paz…",
    "source": "Agencia Ocote",
-   "date": "2026-12-21",
+   "date": "2026-12-22",
    "lane": "news"
   },
   {
@@ -2219,31 +2255,15 @@
    "source": "México Desconocido",
    "date": "2026-12-18",
    "lane": "land"
-  },
-  {
-   "title": "Acuaponía: una alternativa para producir alimentos con menos agua y fertilizantes",
-   "url": "https://www.agronegocios.co/agricultura/acuaponia-la-practica-que-permite-criar-peces-y-cultivar-plantas-con-la-misma-agua-4551614",
-   "dek": "La idea de juntar agua, peces y cultivos tiene antecedentes antiguos. Algunos consideran una forma temprana de acuaponía a las chinampas aztecas, islas artificiales de cultivo construidas…",
-   "source": "Agronegocios",
-   "date": "2026-12-21",
-   "lane": "land"
-  },
-  {
-   "title": "Brasil protege otras 44 mil hectáreas para conservar al jaguar en el Pantanal, el humedal con la mayor densidad de estos felinos en el mundo",
-   "url": "https://es.mongabay.com/short-article/2026/12/brasil-protege-mas-de-44-mil-hectareas-conservar-jaguar-el-pantanal/",
-   "dek": "El estado brasileño de Mato Grosso creó dos nuevos refugios de vida silvestre para proteger al jaguar (Panthera onca) en el Pantanal, el humedal que alberga la mayor densidad de estos…",
-   "source": "Mongabay Latam",
-   "date": "",
-   "lane": "animals"
   }
  ],
  "found_ja": [
   {
-   "title": "「経済合理性」で選ばれない畳を、なぜ作り続けるのか。いぐさをつなぐ人々の循環という合理性",
-   "url": "https://ideasforgood.jp/2026/12/22/igusa-1/",
-   "dek": "ふわっと、青い香りがする。素足で踏むと、ひんやりとして気持ちいい。思わず仰向けになって、寝転がりたくなる。 畳の上で過ごした記憶は、あるだろうか。家の居間、旅先の宿、飲食店の座敷──あまりに身近で、その一枚がどこから来た […] The post 「経済合理性」で選ばれない畳を、なぜ作り続けるのか。いぐさをつなぐ人々の循環という合理性 first appeared on…",
+   "title": "地域の課題解決を「続く事業」にするには？環境省×自治体×民間の官民共創プログラム始動【KANTO Sustainable Business Network】",
+   "url": "https://ideasforgood.jp/2026/12/23/ksbn_2026/",
+   "dek": "地域の脱炭素を進めたい。捨てられていた資源を活かして、新たな事業をつくりたい。地域の自然環境を守りながら、産業や暮らしを次の世代へとつなぎたい。 こうした思いを持ち、サステナビリティに取り組む企業や自治体は少なくない。一 […] The post 地域の課題解決を「続く事業」にするには？環境省×自治体×民間の官民共創プログラム始動【KANTO Sustainable…",
    "source": "IDEAS FOR GOOD",
-   "date": "2026-12-21",
+   "date": "2026-12-23",
    "lane": "news"
   },
   {
@@ -2255,9 +2275,17 @@
    "lane": "news"
   },
   {
-   "title": "自然農8年目の畑の養分はどうなっている？ 土壌分析のススメ",
-   "url": "https://agri.mynavi.jp/2026_12_22_633696/",
-   "dek": "こんにちは、暮らしの畑屋そーやんです。自然農というと化学的な話とは無縁だと思われがちなのですが、僕はどんな農法であれ土壌分析をしてみることをオススメしています。なぜかというと、特に以前他の人が使っていた畑は土壌の養分バランスが崩れていて、それによって野菜がうまく生育しないことが割とよくあるからです。実際に5年前に僕の畑で土壌分析をしたところ、養分バランスが大きく崩れていることが…",
+   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
+   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
+   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
+   "source": "ソトコト",
+   "date": "2026-12-08",
+   "lane": "news"
+  },
+  {
+   "title": "乾田直播が難しい圃場の救世主！？ 既存農機OK、種子コーティング不要の湛水直播技術「かん湛」とは",
+   "url": "https://agri.mynavi.jp/2026_12_23_635180/",
+   "dek": "水稲栽培の省力化や規模拡大を支える技術として、農研機構（NARO）が開発した「NARO方式乾田直播」が注目されている。しかし、春先に圃場が乾きにくい積雪地帯や小区画圃場などでは、乾田直播は導入しにくい。そこで普及が進められているのが、農研機構が開発した湛水直播技術「かん湛」（水稲無コーティング種子の代かき同時浅層土中播種栽培）。既存のトラクターや代かきハローを活用でき、苗立ち促…",
    "source": "マイナビ農業",
    "date": "2026-12-22",
    "lane": "land"
@@ -2271,19 +2299,19 @@
    "lane": "culture"
   },
   {
-   "title": "建築家・田根剛の設計で、パリの邸宅が隠れ家ギャラリーに再生。",
-   "url": "https://casabrutus.com/categories/art/497898",
-   "dek": "パリ、マレ地区に、17世紀の邸宅建築を改築したレジデンス付きの現代アート展示スペース〈LXVIII RUE DES ARCHIVES／スワッソン・ユイット・リュ・デ・ザルシヴ〉が密やかにオープン。建築家、田根剛が改修を手がけ、さらに自ら製作したアート作品を名だたるアーティストたちとともに初展示した。繊細な光が巡る建築とともに、パリの最新アートシーンをレポートします。",
+   "title": "フランク・ロイド・ライトの名建築を次世代へ。《帝国ホテル中央玄関》修理のクラウドファンディングが開催中。",
+   "url": "https://casabrutus.com/categories/architecture/498115",
+   "dek": "愛知県犬山市の〈博物館 明治村〉が、フランク・ロイド・ライト設計の《帝国ホテル中央玄関》の修理に向け、2026年12月8日より、目標2,000万円のクラウドファンディングを開始した。建築の保存と現代のクリエイションを未来へと結びつける、新たな取り組みだ。",
    "source": "Casa Brutus",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "culture"
   },
   {
-   "title": "【1/22@東京】「売った先」までデザインする。“使われ方”から描く、サーキュラーなものづくり｜Climate Creative Cafe ワークショップ",
-   "url": "https://ideasforgood.jp/2026/12/16/climate-creative-ws-scope3/",
-   "dek": "世に送り出された製品が、暮らしのなかでどのように使われ、どれほどのCO2を排出しているか、考えたことはあるでしょうか。資源循環と、“使用時の”排出削減の両立が、今企業に求められています。そんな両立を目指して商品開発を考えるワークショップを1月22日（金）に開催します！ The post…",
+   "title": "「経済合理性」で選ばれない畳を、なぜ作り続けるのか。いぐさをつなぐ人々の循環という合理性",
+   "url": "https://ideasforgood.jp/2026/12/22/igusa-1/",
+   "dek": "ふわっと、青い香りがする。素足で踏むと、ひんやりとして気持ちいい。思わず仰向けになって、寝転がりたくなる。 畳の上で過ごした記憶は、あるだろうか。家の居間、旅先の宿、飲食店の座敷──あまりに身近で、その一枚がどこから来た […] The post 「経済合理性」で選ばれない畳を、なぜ作り続けるのか。いぐさをつなぐ人々の循環という合理性 first appeared on…",
    "source": "IDEAS FOR GOOD",
-   "date": "2026-12-15",
+   "date": "2026-12-21",
    "lane": "news"
   },
   {
@@ -2295,30 +2323,22 @@
    "lane": "news"
   },
   {
-   "title": "田舎への移住を実現するには？ 仕事・家族・物件探し、私が考えたこと、やったこと【DIY的半農生活Vol.63】",
-   "url": "https://agri.mynavi.jp/2026_12_19_633694/",
-   "dek": "茨城県筑波山のふもとでセルフビルドした住まいに暮らし、約3.5反（35アール）の田畑でコメや野菜を栽培するフリーライターの和田義弥（わだ・よしひろ）が、実践と経験をもとに教える自給自足的暮らしのノウハウ。 この土地に暮らし始めてまもなく17年。今回は、都会から田舎へ移り住むまでの道のりと、仕事、家族、物件探しなど、移住を実現するために考えたこと、実践してきたことをご紹介。",
+   "title": "自然農8年目の畑の養分はどうなっている？ 土壌分析のススメ",
+   "url": "https://agri.mynavi.jp/2026_12_22_633696/",
+   "dek": "こんにちは、暮らしの畑屋そーやんです。自然農というと化学的な話とは無縁だと思われがちなのですが、僕はどんな農法であれ土壌分析をしてみることをオススメしています。なぜかというと、特に以前他の人が使っていた畑は土壌の養分バランスが崩れていて、それによって野菜がうまく生育しないことが割とよくあるからです。実際に5年前に僕の畑で土壌分析をしたところ、養分バランスが大きく崩れていることが…",
    "source": "マイナビ農業",
-   "date": "2026-12-19",
+   "date": "2026-12-22",
    "lane": "land"
-  },
-  {
-   "title": "日本人の英語力、非英語圏で86位に：前年より順位を10上げる―スイス教育機関の26年版調査",
-   "url": "https://www.nippon.com/ja/articles/-/58603",
-   "dek": "非英語圏の117カ国・地域の中で、日本人の英語力は86位という調査結果が出た。前年より10も順位を上げたが、依然アジア諸国の下位グループにいる。",
-   "source": "Nippon.com",
-   "date": "2026-12-19",
-   "lane": "culture"
   }
  ],
  "found_lt": [
   {
-   "title": "Arkivyskupas G. Grušas: „Mes statome gailestingumo miestą savo gailestingumo darbais“",
-   "url": "https://www.bernardinai.lt/arkivyskupas-g-grusas-mes-statome-gailestingumo-miesta-savo-gailestingumo-darbais/",
-   "dek": "Šventinis laikotarpis kviečia stabtelėti ir įprasminti prabėgusius metus – ne tik skaičiuojant pasiekimus, bet ir įsiklausant, kuo iš tiesų gyvena žmonės. Laukdami Kalėdų ypač jautriai…",
-   "source": "Bernardinai",
-   "date": "2026-12-22",
-   "lane": "news"
+   "title": "KTU matematikė: matematiniai modeliai jau padeda prognozuoti mėsos rinkos pokyčius",
+   "url": "https://mokslolietuva.lt/2026/12/ktu-matematike-matematiniai-modeliai-jau-padeda-prognozuoti-mesos-rinkos-pokycius/",
+   "dek": "KTU mokslininkė dr. Irma Jankauskienė kartu su Žemės ūkio duomenų centru įgyvendino projektą, kurio metu sukurta interaktyvi sistema, skirta kiaulienos …",
+   "source": "Mokslo Lietuva",
+   "date": "2026-12-23",
+   "lane": "research"
   },
   {
    "title": "Nacionalinis gamtos atkūrimo planas – svarbus sprendimas Lietuvos gamtai",
@@ -2329,17 +2349,33 @@
    "lane": "animals"
   },
   {
-   "title": "Kunigas Linas Šipavičius: stebuklui reikia kito žmogaus",
-   "url": "https://kaunaspilnas.lt/kunigas-linas-sipavicius-stebuklui-reikia-kito-zmogaus/",
-   "dek": "Į Vilkiją atvažiuoju pasikalbėti apie stebuklus, bet pirmiausia kalbamės apie žodžius. Kunigo Lino Šipavičiaus darbo kambaryje: trys ekranai, žodynai ir gramatikos. Jau dešimtmetį jis…",
+   "title": "Stebuklingi paveikslai Kaune: ne teptuke, ne spalvose jėga",
+   "url": "https://kaunaspilnas.lt/stebuklingi-paveikslai-kaune-ne-teptuke-ne-spalvose-jega/",
+   "dek": "„Nėra žinoma, kas juos tapė, kada tapė, jie visi dingsta iš savo pirmos vietos, dažniausiai ne vieną kartą klaidžioja, bet jie visi grįžta į savo vietas“, – taip apie stebuklais…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "culture"
   },
   {
-   "title": "Tūkstančiai žmonių prie Stounhendžo akmenų šventė žiemos saulėgrįžą",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3152380/tukstanciai-zmoniu-prie-stounhendzo-akmenu-svente-ziemos-saulegriza",
-   "dek": "Antradienį tūkstančiai žmonių susirinko prie Stounhendžo priešistorinių akmenų stebėti saulėtekio. Taip jie atsisveikino su ilgiausia metų naktimi ir pasidžiaugė artėjančiomis ilgesnėmis…",
+   "title": "Palangos burmistro Jono Šliūpo muziejuje prasidėjo naujos nuolatinės ekspozicijos įrengimo darbai",
+   "url": "https://lnm.lt/projektai/palangos-burmistro-jono-sliupo-muziejuje-prasidejo-naujos-nuolatines-ekspozicijos-irengimo-darbai/",
+   "dek": "Palangos burmistro Jono Šliūpo muziejuje intensyviai vyksta naujos Lietuvos nacionalinio muziejaus ekspozicijos įrengimo darbai. Jau 2027 m. vasarį atsiversiančioje ekspozicijoje lankytojai…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-23",
+   "lane": "culture"
+  },
+  {
+   "title": "Be kelnių ir dar miegantis: gėdingas Rusijos pareigūno „supakavimas“ traukinyje",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/be-kelniu-ir-dar-miegantis-gedingas-rusijos-pareiguno-supakavimas-traukinyje-57-2835646?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Antradienį paviešintas buvusio Komijos vyriausybės pirmininko pavaduotojo Antono Vinogradovo sulaikymo įrašas žaibišku greičiu išplito socialiniuose tinkluose. Vyras buvo sulaikytas…",
+   "source": "15min Kultūra",
+   "date": "2026-12-23",
+   "lane": "culture"
+  },
+  {
+   "title": "Seniausio Vilniaus teatro istorija: scenoje – ne tik menas, bet ir istorijos lūžiai",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3152472/seniausio-vilniaus-teatro-istorija-scenoje-ne-tik-menas-bet-ir-istorijos-luziai",
+   "dek": "Lietuvos teatro, muzikos ir kino muziejuje atidaryta paroda „Per negandas ir spindesį“, skirta pirmojo ir seniausio Vilniaus miesto teatro 240-osioms metinėms.",
    "source": "LRT Kultūra",
    "date": "2026-12-22",
    "lane": "culture"
@@ -2353,19 +2389,27 @@
    "lane": "animals"
   },
   {
-   "title": "Festivalyje „Kaunas Jazz“ į sceną žengs legendinis džiazo bosistas Johnas Patitucci",
-   "url": "https://kaunaspilnas.lt/festivalyje-kaunas-jazz-i-scena-zengs-legendinis-dziazo-bosistas-johnas-patitucci/",
-   "dek": "Didžiausias Lietuvoje džiazo festivalis „Kaunas Jazz“ skelbia dar vieną įspūdingą naujieną melomanams. Balandžio 24 d., šeštadienį, Nacionaliniame Kauno dramos teatre koncertus surengs JAV…",
+   "title": "„Kaunas Blues 2027“ įvyks naujoje erdvėje: skelbia programą",
+   "url": "https://kaunaspilnas.lt/kaunas-blues-2027-ivyks-naujoje-erdveje-skelbia-programa/",
+   "dek": "Penkeri metai bliuzo, muzikos atradimų ir nepamirštamų koncertų – „Kaunas Blues“ skelbia programą! Šiemet festivalis keičia namus – spalio 8-9 d. bliuzą šoksime atnaujintoje arenoje…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "culture"
   },
   {
-   "title": "Nacionalinio Kauno dramos teatro kūrėjai apdovanoti „Auksinėmis teatro rūtos šakelėmis“",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3151168/nacionalinio-kauno-dramos-teatro-kurejai-apdovanoti-auksinemis-teatro-rutos-sakelemis",
-   "dek": "Gruodžio 19 d. Nacionalinis Kauno dramos teatras paminėjo 106-ąjį gimtadienį, pagerbdamas žmones, kurių kūryba, profesionalumas ir atsidavimas pildo teatro istoriją. Tradicinėje šventėje…",
-   "source": "LRT Kultūra",
+   "title": "Šventės tęsis muziejuose: dovanų – nemokamas lankymas ir prasmingas sulėtėjimas",
+   "url": "https://lnm.lt/aktualijos/sventes-tesis-muziejuose-dovanu-nemokamas-lankymas-ir-prasmingas-suletejimas/",
+   "dek": "Šį šventinį sezoną Lietuvos nacionalinis muziejus (LNM) kvies sulėtinti tempą, kurti prasmingus prisiminimus su artimaisiais ir skirti laiko ramiems apmąstymams prieš metų virsmą. Muziejaus…",
+   "source": "Nacionalinis muziejus",
    "date": "2026-12-21",
+   "lane": "culture"
+  },
+  {
+   "title": "Tūkstančiai žmonių prie Stounhendžo akmenų šventė žiemos saulėgrįžą",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3152380/tukstanciai-zmoniu-prie-stounhendzo-akmenu-svente-ziemos-saulegriza",
+   "dek": "Antradienį tūkstančiai žmonių susirinko prie Stounhendžo priešistorinių akmenų stebėti saulėtekio. Taip jie atsisveikino su ilgiausia metų naktimi ir pasidžiaugė artėjančiomis ilgesnėmis…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-22",
    "lane": "culture"
   },
   {
@@ -2377,45 +2421,21 @@
    "lane": "animals"
   },
   {
-   "title": "Nacionalinio Kauno dramos teatro kūrėjai apdovanoti „Auksinėmis teatro rūtos šakelėmis“",
-   "url": "https://kaunaspilnas.lt/nacionalinio-kauno-dramos-teatro-kurejai-apdovanoti-auksinemis-teatro-rutos-sakelemis/",
-   "dek": "Gruodžio 19 d. Nacionalinis Kauno dramos teatras paminėjo 106-ąjį gimtadienį pagerbdamas žmones, kurių kūryba, profesionalumas ir atsidavimas pildo teatro istoriją. Tradicinėje šventėje…",
+   "title": "„Kalėdos visiems“: šventinis nemokamas koncertas Kauno katedroje",
+   "url": "https://kaunaspilnas.lt/kaledos-visiems-sventinis-nemokamas-koncertas-kauno-katedroje/",
+   "dek": "Antrąją Kalėdų dieną, gruodžio 26-ąją, Kauno šv. apaštalų Petro ir Povilo arkikatedroje bazilikoje skambės šventinis koncertas „Kalėdos visiems“. Kauno miesto savivaldybės ir koncertinės…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-21",
-   "lane": "culture"
-  },
-  {
-   "title": "Baleto artisto karjerą užbaigęs Mantas Daraškevičius: širdis pilna džiaugsmo ir dėkingumo",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3151142/baleto-artisto-karjera-uzbaiges-mantas-daraskevicius-sirdis-pilna-dziaugsmo-ir-dekingumo",
-   "dek": "„Pakitos“ spektakliais su scena atsisveikino Lietuvos nacionalinio operos ir baleto teatro (LNOBT) baleto solistas Mantas Daraškevičius. Per du dešimtmečius LNOBT publika jam plojo daugiau…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-21",
-   "lane": "culture"
-  },
-  {
-   "title": "Savaitė Kaune: muzika, kinas ir parodos prieš Kalėdas (renginiai gruodžio 21–24 d.)",
-   "url": "https://kaunaspilnas.lt/savaite-kaune-muzika-teatras-ir-parodos-pries-kaledas-renginiai-gruodzio-21-24-d/",
-   "dek": "PIRMADIENIS, 12 21 🎸 „Roko baladės“, 18:30Kauno valstybinė filharmonija, L. Sapiegos g. 5 Lietuvos valstybinis simfoninis orkestras, dirigentas Gintaras Rinkevičius ir roko scenos žvaigždės…",
-   "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-20",
-   "lane": "culture"
-  },
-  {
-   "title": "Kultūros renginiai gruodžio 21–27 dienomis: ko nepraleisti?",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3147235/kulturos-renginiai-gruodzio-21-27-dienomis-ko-nepraleisti",
-   "dek": "Artėjant šv. Kalėdoms, portalas LRT.lt rekomenduoja jaukumu alsuojančius kultūros renginius, vyksiančius gruodžio 21–27 dienomis. Į ką verta atkreipti dėmesį šventiniame šurmulyje?",
-   "source": "LRT Kultūra",
-   "date": "2026-12-21",
+   "date": "2026-12-23",
    "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "17-YO Maharashtra Boy Builds Scrap Robot to Make Farming Easier",
-   "url": "https://thebetterindia.com/web-stories/young-achievers/krushibot-farming-robot-teen-innovator-aditiya-pingalemaharastra-kisan-diwas-12936282",
-   "dek": "",
+   "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
+   "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
+   "dek": "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species. 52 stories. 52 reasons to protect India’s wildlife. One species at a time, the series explores…",
    "source": "The Better India",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "news"
   },
   {
@@ -2427,19 +2447,19 @@
    "lane": "news"
   },
   {
-   "title": "Surgeon shares 7 gut-friendly habits people adopted in 2026 for better health",
-   "url": "https://www.hindustantimes.com/lifestyle/health/surgeon-shares-7-gut-friendly-habits-people-adopted-in-2026-for-better-health-101797922790957.html",
-   "dek": "People are increasingly asking what their gut needs, rather than only what to avoid. An expert recommends a holistic approach.",
+   "title": "From cross-training to run clubs: 7 fitness trends that shaped 2026 and how to incorporate them into your 2027 workout routine",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-cross-training-to-run-clubs-7-fitness-trends-that-shaped-2026-and-how-to-incorporate-them-into-your-2027-workout-routine-101798022254431.html",
+   "dek": "Know which fitness trends worked this year and what you can carry to the next year. Check the complete guide to 2026 trends.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "running"
   },
   {
-   "title": "The prickly grassland defender",
-   "url": "https://india.mongabay.com/short-article/2026/12/the-prickly-grassland-defender/",
-   "dek": "Species File: Exploring India’s biodiversity, one species at a time. A new species of hedgehog, the Brandt’s hedgehog (Paraechinus hypomelas) has been described for the first time. It was…",
+   "title": "The amphibians hiding under our feet",
+   "url": "https://india.mongabay.com/short-article/2026/12/the-amphibians-hiding-under-our-feet/",
+   "dek": "Species File: Exploring India’s biodiversity, one species at a time. A new caecilian species has been discovered in Maharashtra. It’s named Gegeneophis chandgadi, after the local Chandgadi…",
    "source": "Mongabay India",
-   "date": "2026-12-16",
+   "date": "2026-12-23",
    "lane": "land"
   },
   {
@@ -2451,19 +2471,19 @@
    "lane": "animals"
   },
   {
-   "title": "Inside Goa’s vaddos: How food and Christmas keep communities together",
-   "url": "https://www.thehindu.com/life-and-style/inside-goas-vaddos-how-food-and-christmas-keep-communities-together/article71840445.ece",
-   "dek": "From communal pig-rearing to Christmas sweets exchanged between homes, Goa’s traditional neighbourhoods are held together by food, memory and a shared sense of belonging. But as villages…",
+   "title": "The joy of singing: how pop-up choirs and flash jams are bringing Indians together in 2026",
+   "url": "https://www.thehindu.com/entertainment/music/joy-of-singing-2026-pop-up-choirs-flash-jams-bringing-indians-together/article71844114.ece",
+   "dek": "Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
    "source": "The Hindu Society",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "culture"
   },
   {
-   "title": "Instead of Burning Dry Leaves, This Scientist Turns Them Into Fuel for Cooking",
-   "url": "https://thebetterindia.com/innovation/pune-scientist-dr-priyadarshini-karve-farm-waste-cooking-fuel-indian-innovation-12935635",
-   "dek": "Growing up in Phaltan, a small town about 100 km from Pune, Dr Priyadarshini Karve had a familiar sight on her way to school: fields of sugarcane stretching across the landscape. But there…",
+   "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
+   "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
+   "dek": "In Paschim Gaon, a village in Uttar Pradesh, girls are doing something that was once difficult to imagine: going to school, growing crops and learning to become the next generation of…",
    "source": "The Better India",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "news"
   },
   {
@@ -2475,22 +2495,38 @@
    "lane": "news"
   },
   {
-   "title": "Is your protein habit harming your kidneys? A nephrologist reveals the truth every gym-goer needs to know",
-   "url": "https://www.hindustantimes.com/lifestyle/health/gym-enthusiasts-beware-can-excessive-protein-supplements-stress-your-kidneys-101797925835613.html",
-   "dek": "Excessive protein intake can stress your kidneys, especially if you already have health issues. How to consume protein responsibly for better health?",
+   "title": "From mattress to sleeping position: Orthopaedic expert shares what could be causing back pain when you wake up",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-mattress-to-sleeping-position-orthopaedic-expert-shares-what-could-be-causing-back-pain-when-you-wake-up-101798013920861.html",
+   "dek": "An orthopaedic expert explains the causes, including sleeping posture, mattress support, and muscle stiffness that may contribute to morning discomfort.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "running"
   }
  ],
  "found_tibet": [
   {
-   "title": "Health Kalon Pema Tso Undertakes Official Visits to Tibetan Settlements in Arunachal Pradesh",
-   "url": "https://tibet.net/health-kalon-pema-tso-undertakes-official-visits-to-tibetan-settlements-in-arunachal-pradesh/",
-   "dek": "Tezu: Health Kalon Pema Tso began her official visit to Tezu Dhargyaling, Miao Choepheling, Tenzingang, and Bomdila in Arunachal Pradesh, scheduled from 16 to 27 December 2026. Upon her…",
-   "source": "Central Tibetan Administration",
+   "title": "China’s so-called poverty alleviation measures in Tibet based on forced labour transfer",
+   "url": "https://www.tibetanreview.net/chinas-so-called-poverty-alleviation-measures-in-tibet-based-on-forced-labour-transfer/",
+   "dek": "(TibetanReview.net, Dec22’26) – China claims that more than 60 years of sustained development had profoundly transformed Tibet’s economy and society, according to an article published Dec…",
+   "source": "Tibetan Review",
    "date": "2026-12-22",
    "lane": "news"
+  },
+  {
+   "title": "Public Service Commission Announces Vacancies for the Post of Deputy Secretary and Under Secretary at Central Tibetan Administration",
+   "url": "https://tibet.net/public-service-commission-announces-vacancies-for-the-post-of-deputy-secretary-and-under-secretary-at-central-tibetan-administration/",
+   "dek": "Dharamshala: The Public Service Commission announces vacancies for three Deputy Secretary positions and two Under Secretary positions, open only to qualified current staff of the Central…",
+   "source": "Central Tibetan Administration",
+   "date": "2026-12-23",
+   "lane": "news"
+  },
+  {
+   "title": "Tibet Policy Institute Convenes International Conference in Prague on China’s 2026 Ethnic Unity Law",
+   "url": "https://tibetpolicy.net/tibet-policy-institute-convenes-international-conference-in-prague-on-chinas-2026-ethnic-unity-law/?utm_source=rss&utm_medium=rss&utm_campaign=tibet-policy-institute-convenes-international-conference-in-prague-on-chinas-2026-ethnic-unity-law",
+   "dek": "Prague, Czech Republic: The Tibet Policy Institute in collaboration with the Oriental Institute of the Czech Academy of Sciences and Sinopsis, successfully convened a two-day international…",
+   "source": "Tibet Policy Institute",
+   "date": "2026-12-23",
+   "lane": "research"
   },
   {
    "title": "The Tibet Museum Inaugurates “The Courage of the Snow Lion: Human Rights in Tibet” Temporary Exhibition on International Human Rights Day",
@@ -2501,9 +2537,9 @@
    "lane": "culture"
   },
   {
-   "title": "Tibetans in London Commemorate the 37th Anniversary of Nobel Peace Prize Conferment Upon His Holiness the Dalai Lama",
-   "url": "https://tibet.net/tibetans-in-london-commemorate-the-37th-anniversary-of-nobel-peace-prize-conferment-upon-his-holiness-the-dalai-lama/",
-   "dek": "London: On 20 December 2026, the Tibetan Community in Britain (TCB) organised an event to commemorate the 37th anniversary of the conferment of the world-renowned Nobel Peace Prize upon His…",
+   "title": "Health Kalon Pema Tso Undertakes Official Visits to Tibetan Settlements in Arunachal Pradesh",
+   "url": "https://tibet.net/health-kalon-pema-tso-undertakes-official-visits-to-tibetan-settlements-in-arunachal-pradesh/",
+   "dek": "Tezu: Health Kalon Pema Tso began her official visit to Tezu Dhargyaling, Miao Choepheling, Tenzingang, and Bomdila in Arunachal Pradesh, scheduled from 16 to 27 December 2026. Upon her…",
    "source": "Central Tibetan Administration",
    "date": "2026-12-22",
    "lane": "news"
