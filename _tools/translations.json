@@ -958,5 +958,25 @@
    "dek": "Saulėgrįžos rytą, kai atidarėme Ancestral Peaks, pirmą šviesą sutikau rytmetine malda. Visame pasaulyje žmonės kartu sutinka tą patį posūkį.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "the-session-was-mine-too": {
+  "es": {
+   "href": "/es/la-sesion-tambien-era-mia/",
+   "title": "La sesión también era mía",
+   "dek": "Había ido por claridad, y lo primero claro llegó antes de que nadie golpeara un cuenco.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/sesshon-wa-watashi-no-mono-demo-atta/",
+   "title": "あのセッションは、私のものでもあった",
+   "dek": "私は明晰さを求めて来たのに、最初の明晰な出来事は、誰かがボウルを鳴らすより前にやって来た。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/seansas-buvo-ir-mano/",
+   "title": "Seansas buvo ir mano",
+   "dek": "Buvau atėjęs aiškumo, o pirmas aiškus dalykas atėjo dar niekam nesudavus į dubenį.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
