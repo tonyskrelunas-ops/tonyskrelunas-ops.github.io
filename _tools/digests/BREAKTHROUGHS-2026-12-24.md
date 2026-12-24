@@ -60,4 +60,6 @@ list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
 - **en** · land · Western Horseman — unreachable
+- **lt** · news · Bernardinai — unreachable
 - **lt** · news · Kauno diena — unreachable
+- **lt** · news · — — nothing cleared the gates
