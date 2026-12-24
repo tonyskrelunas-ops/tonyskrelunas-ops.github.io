@@ -1,6 +1,6 @@
 #!/bin/sh
 # Has anything in the books changed since the canon was last read?
-# The canon is Dropbox/For-Claude/THE-BOOKS-CANON.md — read it before writing
+# The canon is THE-BOOKS-CANON.md in Dropbox — read it before writing
 # anything about the books. This says whether it can still be trusted.
 python3 - <<'PY'
 import os, hashlib, datetime

@@ -17,11 +17,23 @@ Run:  python3 _tools/pull-enquiries.py
 """
 import os, json, datetime, urllib.request
 
+def _archive_roots():
+    """The Dropbox folder(s) that keep the member and enquiry archives. The paths live on
+    this Mac, outside the public site: one per line in ~/.config/tribeawaken/archive-root
+    (or TA_ARCHIVE_ROOT). 12/24/2026."""
+    p = os.environ.get("TA_ARCHIVE_ROOT")
+    cfg = os.path.join(os.path.expanduser("~"), ".config", "tribeawaken", "archive-root")
+    lines = [p] if p else (open(cfg).read().split() if os.path.exists(cfg) else [])
+    if not lines:
+        raise SystemExit("Set the archive folder in ~/.config/tribeawaken/archive-root")
+    return [os.path.expanduser(x) for x in lines]
+
+
 HOME  = os.path.expanduser("~")
 TOKEN = open(os.path.join(HOME, ".aw_netlify_token")).read().strip()
 SITE  = "f41ce288-9755-4f2e-ad20-13e099810be6"
 DESK  = os.path.join(HOME, "Desktop", "ENQUIRIES-THIS-WEEK.md")
-ARCH  = os.path.join(HOME, "Library/CloudStorage/Dropbox/For-Claude/enquiries")
+ARCH  = os.path.join(_archive_roots()[0], "enquiries")
 
 def api(path):
     r = urllib.request.Request("https://api.netlify.com/api/v1" + path,

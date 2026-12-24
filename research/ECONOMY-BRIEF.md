@@ -59,7 +59,7 @@ All paths relative to `/Users/tonyskrelunas/Library/CloudStorage/Dropbox/`.
 | S7 | `2023 Just Transition/Transitioning Hopi and Navajo 3 Projexts.docx` | 2023 funder proposal. Village inn, grocery, tourist railway. | Substance publishable |
 | S8 | `TribeAwaken 2026/2026 web/Articles for Tribal prestige/TribePrestige_Sustainable_Economy.docx` | **"From Extraction to Reciprocity."** Already universalized, four-principle just-transition framework + investment framework. | **Publishable nearly as-is** |
 | S9 | `2025 to 2026 Prescott College/spring 2026/ssir article by Tony Skrelunas.md` | SSIR submission. **Canonical Ancestral Economics: 3 protocols + 4 capitals.** | Publishable; check SSIR exclusivity first |
-| S10 | `For-Claude/TribeAwaken-Articles/Regenerative-Development-&-New-Economy/thesilenttheft.md` | Published site article. Wasted human potential; 3 audits; 4 pillars of regenerative enterprise. | Already public |
+| S10 | `TribeAwaken-Articles/Regenerative-Development-&-New-Economy/thesilenttheft.md` | Published site article. Wasted human potential; 3 audits; 4 pillars of regenerative enterprise. | Already public |
 | S11 | `.../Regenerative-Development-&-New-Economy/creatingtraditionalintergenerationalwealth.md` | Published site article. Sheep camp; wealth that isn't money. | Already public |
 | S12 | `.../Regenerative-Development-&-New-Economy/honorabletradeoldesteconomiesplanetintransition.md` | Published site article. Ten-thousand-year trade web; honorable trade. | Already public |
 | S13 | `2026 regenerative world book/THE-COUNCIL-FIRE-GLOBAL-FULL.md` | Book manuscript. Appendix I is the canonical framework reference. | **GATED — book product** |

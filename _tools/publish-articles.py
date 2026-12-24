@@ -143,7 +143,7 @@ def main():
     if dry:
         print("DRY RUN: built", titles, "— nothing committed"); return
     sh("git", "add", "journal", "assets/img", "feed.xml")
-    sh("git", "commit", "-q", "-m", "Journal: %s, published automatically with their photographs (Tony 11/14: articles publish themselves)\n\nCo-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>" % titles)
+    sh("git", "commit", "-q", "-m", "Journal: %s, published automatically with their photographs (Tony 11/14: articles publish themselves)" % titles)
     for attempt in range(4):
         if subprocess.run(["git", "push", "-q", "origin", "HEAD:main"], cwd=ROOT).returncode == 0:
             break

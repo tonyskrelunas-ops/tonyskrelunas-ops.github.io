@@ -11,21 +11,33 @@ never more than a morning old.
 
 Writes:
   ~/Desktop/MEMBERS-LIST-CURRENT.csv            the one to send to
-  Dropbox/For-Claude/members/members-<date>.csv an archive, never overwritten
+  the Dropbox archive members/members-<date>.csv an archive, never overwritten
 
 Run:  python3 _tools/pull-subscribers.py
 """
 import os, csv, json, glob, datetime, urllib.request
 
+def _archive_roots():
+    """The Dropbox folder(s) that keep the member and enquiry archives. The paths live on
+    this Mac, outside the public site: one per line in ~/.config/tribeawaken/archive-root
+    (or TA_ARCHIVE_ROOT). 12/24/2026."""
+    p = os.environ.get("TA_ARCHIVE_ROOT")
+    cfg = os.path.join(os.path.expanduser("~"), ".config", "tribeawaken", "archive-root")
+    lines = [p] if p else (open(cfg).read().split() if os.path.exists(cfg) else [])
+    if not lines:
+        raise SystemExit("Set the archive folder in ~/.config/tribeawaken/archive-root")
+    return [os.path.expanduser(x) for x in lines]
+
+
 HERE  = os.path.dirname(os.path.abspath(__file__))
 HOME  = os.path.expanduser("~")
 SITE  = "f41ce288-9755-4f2e-ad20-13e099810be6"      # tribeawaken-capture
 DESK  = os.path.join(HOME, "Desktop", "MEMBERS-LIST-CURRENT.csv")
-ARCH  = os.path.join(HOME, "Library/CloudStorage/Dropbox/For-Claude/members")
+ARCH  = os.path.join(_archive_roots()[0], "members")
 
 # the hand-made exports this replaces; whichever is newest seeds the list
 SEEDS = [os.path.join(HOME, "Desktop", "IMPORT-THIS-LIST-70-subscribers-*.csv"),
-         os.path.join(HOME, "Library/CloudStorage/Dropbox/For-Claude/tribeawaken-list-CLEAN-*.csv")]
+         os.path.join(_archive_roots()[0], "tribeawaken-list-CLEAN-*.csv")]
 
 FIELDS = ["email", "first_name", "last_name", "signup_date", "site", "source", "edition", "page", "consent"]
 

@@ -25,9 +25,21 @@ import time
 import urllib.error
 import urllib.request
 
+
+def _archive_roots():
+    """The Dropbox folder(s) that keep the member and enquiry archives. The paths live on
+    this Mac, outside the public site: one per line in ~/.config/tribeawaken/archive-root
+    (or TA_ARCHIVE_ROOT). 12/24/2026."""
+    p = os.environ.get("TA_ARCHIVE_ROOT")
+    cfg = os.path.join(os.path.expanduser("~"), ".config", "tribeawaken", "archive-root")
+    lines = [p] if p else (open(cfg).read().split() if os.path.exists(cfg) else [])
+    if not lines:
+        raise SystemExit("Set the archive folder in ~/.config/tribeawaken/archive-root")
+    return [os.path.expanduser(x) for x in lines]
+
 HOME = os.path.expanduser("~")
-MEMBERS = os.path.join(HOME, "Library/CloudStorage/Dropbox/For-Claude/members")
-FALLBACK = os.path.join(HOME, "Dropbox/For-Claude/members")
+MEMBERS = os.path.join(_archive_roots()[0], "members")
+FALLBACK = os.path.join(_archive_roots()[-1], "members")
 TAG_MEMBERS = 24346919          # the "Members" tag in his account
 API = "https://api.convertkit.com/v3"
 

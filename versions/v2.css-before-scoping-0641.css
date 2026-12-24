@@ -978,7 +978,7 @@ body{background:var(--bg) !important}
 .listen h2,.listen .sec__intro p,.listen .head{color:#FAFAF7 !important}
 .listen .eyebrow{color:#E8C491 !important}
 
-/* ═══ ACCENT SHIFT 10/3 — kill the last Claude-amber accents.
+/* ═══ ACCENT SHIFT 10/3 — kill the last amber accents.
    Labels: turquoise. Action: crimson. Heads: sky. Amber only inside firelight. ═══ */
 .eyebrow,.globebar__lbl,.four__label,.gal__label,.shelf__label,.amm__label,
 .row__meta b,.jc__kick,.jrow__k,.feat__kick,.ap__kick,.pill__n,.trad__n,
