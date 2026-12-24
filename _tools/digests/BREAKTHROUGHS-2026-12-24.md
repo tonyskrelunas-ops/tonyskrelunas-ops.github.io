@@ -2,9 +2,9 @@
 
 Everything I read this morning that was worth keeping. Every one is live and shareable.
 
-**Largest Wind Farm in the World Starts Powering 1 Million UK Homes** — Good News Network  
-The East Anglia Three wind project off the coast of the UK is beginning to power on its 85 wind turbines totaling 1.2 gigawatts of energy generation. Costing a consortium  
-<https://www.goodnewsnetwork.org/largest-wind-farm-in-the-world-starts-powering-1-million-uk-homes/>
+**Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races** — iRunFar  
+The post Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races appeared first on iRunFar. Your questions, our coach's answers. This is our Ask the Pro  
+<https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races>
 
 **Mujeres Kaqchikeles siembran pinabete para proteger los bosques y generar ingresos durante la Navidad** — Agencia Ocote · ES  
 Con ayuda de un azadón, María Consuelo Saquic abre un hoyo en la tierra, un poco más grande que el diámetro de su mano. Adentro, coloca un árbol de pinabete... The post M  
@@ -26,9 +26,9 @@ Imagine walking through one of the most beautiful valleys in the Himalayas. Snow
 Tenzingang: On 21 December, the second day of her official visit to Tezu Dhargyaling Tibetan Settlement, Health Kalon Pema Tso commenced her engagements at 8:30 a.m. with  
 <https://tibet.net/health-kalon-pema-tso-concludes-tezu-visit-begins-official-visit-at-tenzingang-tibetan-settlement/>
 
-**Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races** — iRunFar  
-The post Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races appeared first on iRunFar. Your questions, our coach's answers. This is our Ask the Pro  
-<https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races>
+**‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film** — iRunFar  
+The post ‘Racing Mind:’ Tara Dower’s 2026 Western States-Hardrock Double Film appeared first on iRunFar. Every athlete has a racing mind, but Tara Dower shares her openly  
+<https://www.irunfar.com/racing-mind-film-review-tara-dower>
 
 **Protegen especies, restauran ecosistemas y defienden territorios: las mujeres que marcaron la conservación en Latinoamérica en 2026** — Mongabay Latam · ES  
 Desde los arrecifes del Caribe mexicano hasta los bosques de la Amazonía y los Andes, mujeres indígenas, científicas, campesinas y defensoras ambientales protagonizaron i  
@@ -42,9 +42,9 @@ AIの普及に伴い、需要が拡大するデータセンター。その稼働
 Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pas  
 <https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/>
 
-**From squats to weighted walks, fitness expert reveals 8 exercises that deserve a spot in your 2027 routine** — Hindustan Times Health · INDIA  
-If you are planning to get fitter in 2027 then add these simple exercises to build muscle, improve balance and boost endurance.  
-<https://www.hindustantimes.com/lifestyle/health/from-squats-to-weighted-walks-fitness-expert-reveals-8-exercises-that-deserve-a-spot-in-your-2027-routine-101798107757192.html>
+**From brushing too hard to using the wrong technique: Everyday habits that can affect your oral health** — Hindustan Times Health · INDIA  
+From timing to technique, these everyday toothbrushing mistakes could be taking a toll on your oral health.  
+<https://www.hindustantimes.com/lifestyle/health/from-brushing-too-hard-to-using-the-wrong-technique-everyday-habits-that-can-affect-your-oral-health-101798110119317.html>
 
 **The Tibet Museum Inaugurates “The Courage of the Snow Lion: Human Rights in Tibet” Temporary Exhibition on International Human Rights Day** — Tibet Museum · TIBET  
 Dharamshala, December 10, 2026 — The Tibet Museum, under the Department of Information and International Relations (DIIR) of … The post The Tibet Museum Inaugurates “The   
@@ -60,7 +60,4 @@ list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
 - **en** · land · Western Horseman — unreachable
-- **es** · animals · Servindi — empty
 - **lt** · news · Kauno diena — unreachable
-- **lt** · news · — — nothing cleared the gates
-- **tibet** · news · Tibetan Review — empty
