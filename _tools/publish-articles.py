@@ -88,7 +88,7 @@ def main():
     items = []
     for path in args:
         meta, body = read(path)
-        slug = slugify(meta["title"])
+        slug = meta.get("slug") or slugify(meta["title"])   # 12/24: a set, findable address when the frontmatter gives one
         if os.path.exists(os.path.join(ROOT, "journal", slug)):
             sys.exit("journal/%s/ already exists" % slug)
         folder = "assets/img/journal-%s" % meta["date"][5:].replace("-", "")
