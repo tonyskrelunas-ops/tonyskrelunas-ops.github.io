@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T18:57:23",
+ "generated": "2026-12-24T13:41:41",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "The breath in my family was never a soft thing, it was a runner's tool, and it came down to me through men who raced.",
    "img": "/assets/img/journal-1222/how-i-get-the-men-to-breathe-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/como-hago-que-los-hombres-respiren/",
+     "title": "Cómo hago que los hombres respiren",
+     "dek": "En mi familia la respiración nunca fue algo blando: era una herramienta de corredor, y me llegó a través de hombres que corrieron.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/otokotachi-ni-kokyuu-saseru-hoho/",
+     "title": "男たちに呼吸をさせる方法",
+     "dek": "私の家族にとって、呼吸は決して柔らかいものではなかった。それはランナーの道具であり、走った男たちを通して私のもとへ降りてきた。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/kaip-priverciu-vyrus-kvepuoti/",
+     "title": "Kaip priverčiu vyrus kvėpuoti",
+     "dek": "Mano šeimoje kvėpavimas niekada nebuvo kažkas švelnaus: tai buvo bėgiko įrankis, ir jis atėjo man per vyrus, kurie bėgo.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-session-was-mine-too",
@@ -2031,9 +2051,9 @@
    "lane": "news"
   },
   {
-   "title": "Our Favorite Parenting Books of 2026",
-   "url": "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026",
-   "dek": "In 2026, families and people who support families are grappling with important questions, including how we can support child, teen, and parent mental health, and how we can navigate…",
+   "title": "Can You Get Happier and More Resilient in One Month?",
+   "url": "https://greatergood.berkeley.edu/article/item/can_you_get_happier_and_more_resilient_in_one_month",
+   "dek": "At the start of a new year, many people—myself included—think about setting goals and making resolutions to guide and motivate the year. To help people work toward their New Year’s…",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -2047,17 +2067,17 @@
    "lane": "running"
   },
   {
-   "title": "4 Trail Running Shoes We’re Psyched to Test in January",
-   "url": "https://www.trailrunnermag.com/gear/shoes/trail-running-shoe-drops-in-january-2027/",
-   "dek": "Winter may be unfolding, covering the trails in snow. And the holidays may be slowing some things down. One of those things is not, however, trail shoe releases. At The Running Event in…",
+   "title": "The Best Trail and Ultrarunning Performances of 2026",
+   "url": "https://www.trailrunnermag.com/races/the-best-trail-and-ultrarunning-performances-of-2026/",
+   "dek": "Historic course records fell across the board, backyard ultras rose into relevance, and Rachel Entrekin became a household name.",
    "source": "Trail Runner",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "running"
   },
   {
-   "title": "Late Ciara Mageean honoured as race renamed in her memory",
-   "url": "https://runningmagazine.ca/the-scene/late-ciara-mageean-honoured-as-race-renamed-in-her-memory/",
-   "dek": "Women’s 1,500m race at the New Balance Indoor Grand Prix is paying tribute to the former European Champion The post Late Ciara Mageean honoured as race renamed in her memory appeared first…",
+   "title": "Best Canadian running moments of 2026",
+   "url": "https://runningmagazine.ca/the-scene/best-canadian-running-moments-of-2026/",
+   "dek": "It was a year of national records, world leads, World Championship qualification and more for Canadian stars, making it no easy task to narrow down our favourite performances The post Best…",
    "source": "Canadian Running",
    "date": "2026-12-23",
    "lane": "running"
@@ -2071,11 +2091,11 @@
    "lane": "land"
   },
   {
-   "title": "11 Fruit Tree Pruning Secrets That Will Increase Your Yield",
-   "url": "https://modernfarmer.com/2026/12/fruit-tree-pruning/",
-   "dek": "Having the right tools is essential to an abundant fruit harvest. Having the right techniques will help ensure you get there. Read on to learn about 11 fruit tree pruning secrets that will…",
+   "title": "9 Ways to Attract Pollinators to Your Homestead This Spring",
+   "url": "https://modernfarmer.com/2026/12/attract-pollinators/",
+   "dek": "We all love a plentiful harvest. But it doesn't happen without pollinators. Here are nine ways you can help attract pollinators to your homestead this season. The post 9 Ways to Attract…",
    "source": "Modern Farmer",
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "lane": "land"
   },
   {
@@ -2095,11 +2115,11 @@
    "lane": "animals"
   },
   {
-   "title": "Young people take on the challenges of protecting the natural world in 2026",
-   "url": "https://news.mongabay.com/short-article/2026/12/young-people-take-on-the-challenges-of-protecting-the-natural-world-in-2026/",
-   "dek": "Mongabay explored several youth conservation initiatives in 2026, highlighting the inspiring ways young people globally are helping conserve nature. Mongabay Kids launches Wild Guardians: A…",
+   "title": "Human-made noise changes 80% of species studied, analysis finds",
+   "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+   "dek": "Traffic, jets, ship propellers and construction now reach almost every corner of the planet. A new global analysis shows this noise is changing how wild animals grow, behave and survive…",
    "source": "Mongabay",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "animals"
   },
   {
@@ -2111,9 +2131,9 @@
    "lane": "culture"
   },
   {
-   "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleansed",
+   "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
    "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
-   "dek": "Restorers at the Vatican are working to determine if the spots are caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls",
+   "dek": "Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls",
    "source": "Smithsonian",
    "date": "2026-12-23",
    "lane": "culture"
@@ -2135,9 +2155,9 @@
    "lane": "news"
   },
   {
-   "title": "What Does Flourishing Mean to Educators?",
-   "url": "https://greatergood.berkeley.edu/article/item/what_does_flourishing_mean_to_educators",
-   "dek": "What does flourishing mean in the context of education, and how do we create school climates that promote flourishing for adults and students alike? According to scientists, flourishing is…",
+   "title": "Our Favorite Parenting Books of 2026",
+   "url": "https://greatergood.berkeley.edu/article/item/our_favorite_parenting_books_of_2026",
+   "dek": "In 2026, families and people who support families are grappling with important questions, including how we can support child, teen, and parent mental health, and how we can navigate…",
    "source": "Greater Good",
    "date": "",
    "lane": "research"
@@ -2151,11 +2171,11 @@
    "lane": "running"
   },
   {
-   "title": "What the Ikea Marathon Gets Right About Running",
-   "url": "https://www.trailrunnermag.com/races/ikea-marathon-2026/",
-   "dek": "As trail running grapples with the weight of its own success, a growing subculture of delightfully absurd events is optimizing for something else entirely.",
+   "title": "4 Trail Running Shoes We’re Psyched to Test in January",
+   "url": "https://www.trailrunnermag.com/gear/shoes/trail-running-shoe-drops-in-january-2027/",
+   "dek": "Winter may be unfolding, covering the trails in snow. And the holidays may be slowing some things down. One of those things is not, however, trail shoe releases. At The Running Event in…",
    "source": "Trail Runner",
-   "date": "2026-12-18",
+   "date": "2026-12-22",
    "lane": "running"
   }
  ],
@@ -2177,19 +2197,11 @@
    "lane": "news"
   },
   {
-   "title": "Aprueban la habilitación de la primera área turística del Bosque de Protección San Matías San Carlos",
-   "url": "https://inforegion.pe/aprueban-la-habilitacion-de-la-primera-area-turistica-del-bosque-de-proteccion-san-matias-san-carlos/",
-   "dek": "PASCO. El Servicio Nacional de Áreas Naturales Protegidas por el Estado (Sernanp... La entrada Aprueban la habilitación de la primera área turística del Bosque de Protección San Matías San…",
-   "source": "Inforegión",
-   "date": "2026-12-21",
-   "lane": "news"
-  },
-  {
-   "title": "México ingresa al Foro de las Antiguas Civilizaciones por invitación de Italia",
-   "url": "https://www.mexicodesconocido.com.mx/mexico-ingresa-al-foro-de-las-antiguas-civilizaciones.html",
-   "dek": "¡Nuestro país ya es parte de esta prestigiosa organización que protege el patrimonio histórico! The post México ingresa al Foro de las Antiguas Civilizaciones por invitación de Italia…",
+   "title": "Isla Cerralvo, un refugio que puedes visitar en Baja California Sur",
+   "url": "https://www.mexicodesconocido.com.mx/isla-cerralvo-baja-california-sur.html",
+   "dek": "Sin multitudes, aquí la naturaleza gobierna. Se trata de un área natural protegida hoy llamada isla Jacques Cousteau en honor al oceanógrafo y explorador francés que dedicó muchos años de…",
    "source": "México Desconocido",
-   "date": "2026-12-18",
+   "date": "2026-12-23",
    "lane": "land"
   },
   {
@@ -2217,11 +2229,11 @@
    "lane": "culture"
   },
   {
-   "title": "Muere un poeta del lunfardo, Enrique Santos Discépolo",
-   "url": "https://www.zendalibros.com/muere-un-poeta-del-lunfardo-enrique-santos-discepolo/",
-   "dek": "De haber sido así, “Esta noche me emborracho”, su tango de 1928 —que curiosamente fue interpretado por primera vez por una mujer, Azucena Maizani, el veintidós de marzo de aquel año en el…",
+   "title": "Clint siempre disparó primero",
+   "url": "https://www.zendalibros.com/clint-siempre-disparo-primero/",
+   "dek": "Consagró una verdad incómoda para ese star system edulcorado de cartón piedra: el Oeste es barro, polvo, supervivencia, tugurios y caries. Y añadió que las calles de cualquier ciudad pueden…",
    "source": "Zenda Libros",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "culture"
   },
   {
@@ -2241,27 +2253,35 @@
    "lane": "news"
   },
   {
-   "title": "Sendero del Espinazo, donde antes pasaba el tren, hoy se cruza la sierra a pie",
-   "url": "https://www.mexicodesconocido.com.mx/sendero-del-espinazo-en-durango.html",
-   "dek": "Un antiguo terraplén ferroviario fue convertido en uno de los mejores senderos del país. ¡Está en Mexiquillo, en la sierra de Durango! The post Sendero del Espinazo, donde antes pasaba el…",
-   "source": "México Desconocido",
-   "date": "2026-12-18",
-   "lane": "land"
-  },
-  {
    "title": "ICA lidera su primer ejercicio internacional para medir residuos de plaguicidas en café verde",
    "url": "https://www.agronegocios.co/agricultura/ica-lidera-su-primer-ejercicio-internacional-para-medir-residuos-de-plaguicidas-en-cafe-verde-4552296",
    "dek": "Doce laboratorios de América Latina y el Caribe analizaron una misma muestra preparada en Colombia. La experiencia servirá de base para un nuevo ensayo de aptitud en 2027",
    "source": "Agronegocios",
    "date": "2026-12-22",
    "lane": "land"
+  },
+  {
+   "title": "Mongabay gana el premio ARI/Banrisul con su serie sobre el mercurio en la Amazonía",
+   "url": "https://es.mongabay.com/short-article/2026/12/mongabay-premio-ari-banrisul-serie-mercurio-amazonia/",
+   "dek": "Una investigación de Mongabay que cartografió la contaminación por mercurio en tres ríos amazónicos interconectados —el Madeira (Brasil), el Madre de Dios (Perú) y el Beni (Bolivia)— ganó…",
+   "source": "Mongabay Latam",
+   "date": "",
+   "lane": "animals"
+  },
+  {
+   "title": "¿Puedes escapar de tu entorno, tu vida, tu historia? Una plática íntima con Omar Rodríguez",
+   "url": "https://www.local.mx/cultura/omar-rodriguez-graham-oscar-rodriguez-apariciones/",
+   "dek": "Omar Rodríguez Graham habla sobre el legado de Óscar Rodríguez, la recuperación de su archivo y la exposición Apariciones en Ciudad de México. The post ¿Puedes escapar de tu entorno, tu…",
+   "source": "Local.mx",
+   "date": "2026-12-17",
+   "lane": "culture"
   }
  ],
  "found_ja": [
   {
-   "title": "地域の課題解決を「続く事業」にするには？環境省×自治体×民間の官民共創プログラム始動【KANTO Sustainable Business Network】",
-   "url": "https://ideasforgood.jp/2026/12/23/ksbn_2026/",
-   "dek": "地域の脱炭素を進めたい。捨てられていた資源を活かして、新たな事業をつくりたい。地域の自然環境を守りながら、産業や暮らしを次の世代へとつなぎたい。 こうした思いを持ち、サステナビリティに取り組む企業や自治体は少なくない。一 […] The post 地域の課題解決を「続く事業」にするには？環境省×自治体×民間の官民共創プログラム始動【KANTO Sustainable…",
+   "title": "製品に「記憶」を持たせたその先へ。オランダのDPPフェスで見えた、データが行き交うインフラづくり",
+   "url": "https://ideasforgood.jp/2026/12/24/digital-product-passport-festival-2026/",
+   "dek": "デジタル製品パスポート（DPP）は、企業活動や資源循環のあり方をどう変えるのか。オランダで開催されたDPP Festivalを現地取材。小売、製造、EC、リサイクル、税関の事例から、欧州における制度の実装と、その課題をひもとく。 The post 製品に「記憶」を持たせたその先へ。オランダのDPPフェスで見えた、データが行き交うインフラづくり first appeared…",
    "source": "IDEAS FOR GOOD",
    "date": "2026-12-23",
    "lane": "news"
@@ -2283,19 +2303,19 @@
    "lane": "news"
   },
   {
-   "title": "乾田直播が難しい圃場の救世主！？ 既存農機OK、種子コーティング不要の湛水直播技術「かん湛」とは",
-   "url": "https://agri.mynavi.jp/2026_12_23_635180/",
-   "dek": "水稲栽培の省力化や規模拡大を支える技術として、農研機構（NARO）が開発した「NARO方式乾田直播」が注目されている。しかし、春先に圃場が乾きにくい積雪地帯や小区画圃場などでは、乾田直播は導入しにくい。そこで普及が進められているのが、農研機構が開発した湛水直播技術「かん湛」（水稲無コーティング種子の代かき同時浅層土中播種栽培）。既存のトラクターや代かきハローを活用でき、苗立ち促…",
+   "title": "AIデータセンターの排熱を農業の力に 福井県高浜町で始まる新たな挑戦",
+   "url": "https://agri.mynavi.jp/2026_12_24_639789/",
+   "dek": "AIの普及に伴い、需要が拡大するデータセンター。その稼働に伴って発生する大量の熱を、農業に活用する新たな取り組みが福井県高浜町で始まろうとしています。株式会社NIN（東京都港区、以下NIN）と株式会社福井和郷（福井県高浜町、以下福井和郷）が共同で進めるのは、AIデータセンターの排熱をトマト栽培施設の暖房や農産物の加工に利用する事業です。暖房用重油の使用量削減と農産物の付加価値向…",
    "source": "マイナビ農業",
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "lane": "land"
   },
   {
-   "title": "商業捕鯨、頭数半減でも「食文化」として残す道:IWC脱退7年の現在地",
-   "url": "https://www.nippon.com/ja/articles/-/57650",
-   "dek": "2026年は国際捕鯨取締条約の署名から80年、国際捕鯨委員会（IWC）の商業捕鯨モラトリアム（一時停止）発効から40年の節目に当たる。IWCを脱退した日本の捕獲頭数は脱退前の半分ほどに減り、鯨肉の国内生産量も年2000トンほどと最盛期の100分の1にとどまる。政府は捕鯨の意義を食料確保より地域の食文化を守ることに置き、細くとも長く継続する道を探っている。",
+   "title": "“怪獣王” から『ゴジラ-0.0』へ―ゴジラ映画が映し出す戦後の核と日米関係",
+   "url": "https://www.nippon.com/ja/articles/-/58856",
+   "dek": "山崎貴監督の『ゴジラ-0.0』は、日米で前作をしのぐ大ヒットを記録している。ゴジラ映画は70年以上続く世界最長のロングラン・シリーズだ。最新作はシリーズの中でどのような意味を持つのか。ゴジラ映画変遷の軌跡をたどり、その本質に迫る。",
    "source": "Nippon.com",
-   "date": "2026-12-22",
+   "date": "2026-12-24",
    "lane": "culture"
   },
   {
@@ -2307,11 +2327,11 @@
    "lane": "culture"
   },
   {
-   "title": "「経済合理性」で選ばれない畳を、なぜ作り続けるのか。いぐさをつなぐ人々の循環という合理性",
-   "url": "https://ideasforgood.jp/2026/12/22/igusa-1/",
-   "dek": "ふわっと、青い香りがする。素足で踏むと、ひんやりとして気持ちいい。思わず仰向けになって、寝転がりたくなる。 畳の上で過ごした記憶は、あるだろうか。家の居間、旅先の宿、飲食店の座敷──あまりに身近で、その一枚がどこから来た […] The post 「経済合理性」で選ばれない畳を、なぜ作り続けるのか。いぐさをつなぐ人々の循環という合理性 first appeared on…",
+   "title": "地域の課題解決を「続く事業」にするには？環境省×自治体×民間の官民共創プログラム始動【KANTO Sustainable Business Network】",
+   "url": "https://ideasforgood.jp/2026/12/23/ksbn_2026/",
+   "dek": "地域の脱炭素を進めたい。捨てられていた資源を活かして、新たな事業をつくりたい。地域の自然環境を守りながら、産業や暮らしを次の世代へとつなぎたい。 こうした思いを持ち、サステナビリティに取り組む企業や自治体は少なくない。一 […] The post 地域の課題解決を「続く事業」にするには？環境省×自治体×民間の官民共創プログラム始動【KANTO Sustainable…",
    "source": "IDEAS FOR GOOD",
-   "date": "2026-12-21",
+   "date": "2026-12-23",
    "lane": "news"
   },
   {
@@ -2323,9 +2343,9 @@
    "lane": "news"
   },
   {
-   "title": "自然農8年目の畑の養分はどうなっている？ 土壌分析のススメ",
-   "url": "https://agri.mynavi.jp/2026_12_22_633696/",
-   "dek": "こんにちは、暮らしの畑屋そーやんです。自然農というと化学的な話とは無縁だと思われがちなのですが、僕はどんな農法であれ土壌分析をしてみることをオススメしています。なぜかというと、特に以前他の人が使っていた畑は土壌の養分バランスが崩れていて、それによって野菜がうまく生育しないことが割とよくあるからです。実際に5年前に僕の畑で土壌分析をしたところ、養分バランスが大きく崩れていることが…",
+   "title": "乾田直播が難しい圃場の救世主！？ 既存農機OK、種子コーティング不要の湛水直播技術「かん湛」とは",
+   "url": "https://agri.mynavi.jp/2026_12_23_635180/",
+   "dek": "水稲栽培の省力化や規模拡大を支える技術として、農研機構（NARO）が開発した「NARO方式乾田直播」が注目されている。しかし、春先に圃場が乾きにくい積雪地帯や小区画圃場などでは、乾田直播は導入しにくい。そこで普及が進められているのが、農研機構が開発した湛水直播技術「かん湛」（水稲無コーティング種子の代かき同時浅層土中播種栽培）。既存のトラクターや代かきハローを活用でき、苗立ち促…",
    "source": "マイナビ農業",
    "date": "2026-12-22",
    "lane": "land"
@@ -2333,19 +2353,11 @@
  ],
  "found_lt": [
   {
-   "title": "Valstybės finansavimo negavęs „Pirmosios knygos“ konkursas įvyks: rašytojai surinko paramą",
-   "url": "https://www.bernardinai.lt/valstybes-finansavimo-negaves-pirmosios-knygos-konkursas-ivyks-rasytojai-surinko-parama/",
-   "dek": "Lietuvos kultūros tarybos finansavimo negavęs tradicinis „Pirmosios knygos“ konkursas kitąmet vis dėlto įvyks – šalies rašytojai ir kiti iniciatyvą palaikantys žmonės per savaitę surinko 2…",
-   "source": "Bernardinai",
-   "date": "2026-12-23",
-   "lane": "news"
-  },
-  {
-   "title": "„Šnipai“ po Kalėdų eglute: ką apie mus gali sužinoti išmaniosios dovanos?",
-   "url": "https://mokslolietuva.lt/2026/12/snipai-po-kaledu-eglute-ka-apie-mus-gali-suzinoti-ismaniosios-dovanos/",
-   "dek": "Robotas dulkių siurblys, išmanusis laikrodis ar su vaiku gebantis kalbėtis pliušinis meškiukas – po Kalėdų eglute vis dažniau atsiduria dovanos, …",
+   "title": "Klaipėdos universitetas žengia į 2027-uosius: miestelio plėtra, naujos studijos ir auganti bendruomenė",
+   "url": "https://mokslolietuva.lt/2026/12/klaipedos-universitetas-zengia-i-2027-uosius-miestelio-pletra-naujos-studijos-ir-auganti-bendruomene/",
+   "dek": "Augantis studentų skaičius, tarptautiniai mokslo renginiai ir Universiteto miestelio plėtra – tokiais pokyčiais Klaipėdos universitetas pasitinka 2027-uosius. Tačiau už kiekvieno …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "research"
   },
   {
@@ -2373,25 +2385,25 @@
    "lane": "culture"
   },
   {
-   "title": "Tragiškas incidentas Naujojoje Vilnioje: iš šulinio ištrauktas vyro kūnas",
-   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/tragiskas-incidentas-naujojoje-vilnioje-is-sulinio-istrauktas-vyro-kunas-59-2835940?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Trečiadienį iš šulinio Vilniaus miesto Naujojoje Vilnioje ištrauktas žmogaus kūnas. Į įvykio vietą skubėjo tarnybos.",
+   "title": "Sutriko „Yahoo“ pašto veikla – tūkstančiai vartotojų negali prisijungti",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/sutriko-yahoo-pasto-veikla-tukstanciai-vartotoju-negali-prisijungti-57-2836126?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Populiarios elektroninio pašto paslaugos „Yahoo Mail“ vartotojai Kūčių dieną susidūrė su veiklos sutrikimais – dalis jų negali prisijungti prie savo paskyrų ir naudotis elektroniniu paštu.",
    "source": "15min Kultūra",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "culture"
   },
   {
-   "title": "LKI skyrė iki 10 tūkst. eurų Ukrainos menininkams žiemą gyventi ir kurti Lietuvoje",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3153402/lki-skyre-iki-10-tukst-euru-ukrainos-menininkams-ziema-gyventi-ir-kurti-lietuvoje",
-   "dek": "Rusijai tęsiant išpuolius prieš Ukrainos energetikos infrastruktūrą, Lietuvos kultūros institutas (LKI) inicijavo pagalbos ukrainiečių menininkams programą, kuria siekiama sudaryti sąlygas…",
+   "title": "Seniausio Vilniaus teatro istorija: scenoje – ne tik menas, bet ir istorijos lūžiai",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3152472/seniausio-vilniaus-teatro-istorija-scenoje-ne-tik-menas-bet-ir-istorijos-luziai",
+   "dek": "Lietuvos teatro, muzikos ir kino muziejuje atidaryta paroda „Per negandas ir spindesį“, skirta pirmojo ir seniausio Vilniaus miesto teatro 240-osioms metinėms.",
    "source": "LRT Kultūra",
-   "date": "2026-12-23",
+   "date": "2026-12-22",
    "lane": "culture"
   },
   {
-   "title": "KTU matematikė: matematiniai modeliai jau padeda prognozuoti mėsos rinkos pokyčius",
-   "url": "https://mokslolietuva.lt/2026/12/ktu-matematike-matematiniai-modeliai-jau-padeda-prognozuoti-mesos-rinkos-pokycius/",
-   "dek": "KTU mokslininkė dr. Irma Jankauskienė kartu su Žemės ūkio duomenų centru įgyvendino projektą, kurio metu sukurta interaktyvi sistema, skirta kiaulienos …",
+   "title": "„Šnipai“ po Kalėdų eglute: ką apie mus gali sužinoti išmaniosios dovanos?",
+   "url": "https://mokslolietuva.lt/2026/12/snipai-po-kaledu-eglute-ka-apie-mus-gali-suzinoti-ismaniosios-dovanos/",
+   "dek": "Robotas dulkių siurblys, išmanusis laikrodis ar su vaiku gebantis kalbėtis pliušinis meškiukas – po Kalėdų eglute vis dažniau atsiduria dovanos, …",
    "source": "Mokslo Lietuva",
    "date": "2026-12-23",
    "lane": "research"
@@ -2421,21 +2433,29 @@
    "lane": "culture"
   },
   {
-   "title": "Ieškote muzikinės šventės antrąją Kalėdų dieną? Kauno arkikatedroje laukia nemokamas koncertas",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/ieskote-muzikines-sventes-antraja-kaledu-diena-kauno-arkikatedroje-laukia-nemokamas-koncertas-56-2835900?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Antrąją Kalėdų dieną Kauno šv. apaštalų Petro ir Povilo arkikatedroje bazilikoje skambės šventinis koncertas „Kalėdos visiems“. Kauno miesto savivaldybės ir koncertinės įstaigos „Kauno…",
+   "title": "Prieš aušrą kylanti 86-erių „Rūpestėlių“ savanorė Vita Petrauskaitė: išskirtinės labdaros valgyklos istorija",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/pries-ausra-kylanti-85-eriu-rupesteliu-savanore-vita-petrauskaite-isskirtines-labdaros-valgyklos-istorija-56-2834496?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "„Na, berniukai, kur jūsų indai? Palaukit, nepabėkit, įduosiu jums ir pasiskaninimui prie arbatos“, – taip į varguolius, besibūriuojančius Kretingos vienuolyno kieme, kreipiasi labdaros…",
    "source": "15min Kultūra",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
+   "lane": "culture"
+  },
+  {
+   "title": "Tūkstančiai žmonių prie Stounhendžo akmenų šventė žiemos saulėgrįžą",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3152380/tukstanciai-zmoniu-prie-stounhendzo-akmenu-svente-ziemos-saulegriza",
+   "dek": "Antradienį tūkstančiai žmonių susirinko prie Stounhendžo priešistorinių akmenų stebėti saulėtekio. Taip jie atsisveikino su ilgiausia metų naktimi ir pasidžiaugė artėjančiomis ilgesnėmis…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-22",
    "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
-   "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
-   "dek": "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species. 52 stories. 52 reasons to protect India’s wildlife. One species at a time, the series explores…",
+   "title": "Farming Beyond the Border Fence: How BSF Helps Punjab’s Farmers Reach Their Land",
+   "url": "https://thebetterindia.com/governance/bsf-jawans-help-punjab-farmers-border-fence-12911539",
+   "dek": "A tractor heading towards a field is an ordinary sight in Punjab. But along India's border with Pakistan, the journey sometimes begins at a security gate, where a farmer must show an…",
    "source": "The Better India",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "news"
   },
   {
@@ -2447,11 +2467,11 @@
    "lane": "news"
   },
   {
-   "title": "From cross-training to run clubs: 7 fitness trends that shaped 2026 and how to incorporate them into your 2027 workout routine",
-   "url": "https://www.hindustantimes.com/lifestyle/health/from-cross-training-to-run-clubs-7-fitness-trends-that-shaped-2026-and-how-to-incorporate-them-into-your-2027-workout-routine-101798022254431.html",
-   "dek": "Know which fitness trends worked this year and what you can carry to the next year. Check the complete guide to 2026 trends.",
+   "title": "From squats to weighted walks, fitness expert reveals 8 exercises that deserve a spot in your 2027 routine",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-squats-to-weighted-walks-fitness-expert-reveals-8-exercises-that-deserve-a-spot-in-your-2027-routine-101798107757192.html",
+   "dek": "If you are planning to get fitter in 2027 then add these simple exercises to build muscle, improve balance and boost endurance.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "running"
   },
   {
@@ -2475,13 +2495,21 @@
    "url": "https://www.thehindu.com/entertainment/music/joy-of-singing-2026-pop-up-choirs-flash-jams-bringing-indians-together/article71844114.ece",
    "dek": "Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
    "source": "The Hindu Society",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "culture"
   },
   {
-   "title": "From Seed Banks to Poultry: This UP School Is Teaching 75 Girls to Farm",
-   "url": "https://thebetterindia.com/videos/kisan-diwas-kids-farming-school-learning-india-uttar-pradesh-12936915",
-   "dek": "In Paschim Gaon, a village in Uttar Pradesh, girls are doing something that was once difficult to imagine: going to school, growing crops and learning to become the next generation of…",
+   "title": "Digital Biology: Boon Or Bane?",
+   "url": "https://madrascourier.com/environment/digital-biology-boon-or-bane/?utm_source=rss&utm_medium=rss&utm_campaign=digital-biology-boon-or-bane",
+   "dek": "AI and big data are reshaping medicine and agriculture, but innovation brings ethical, safety and privacy challenges. The post Digital Biology: Boon Or Bane? first appeared on Madras…",
+   "source": "Madras Courier",
+   "date": "2026-12-24",
+   "lane": "culture"
+  },
+  {
+   "title": "How Fishermen and Women Along Bihar’s Gandak River Became Guardians of Gharials",
+   "url": "https://thebetterindia.com/wildlife/gandak-gharial-conservation-bihar-villagers-women-observers-12940335",
+   "dek": "This story is part of The Better India’s new wildlife series, Species in Focus: 52 species. 52 stories. 52 reasons to protect India’s wildlife. One species at a time, the series explores…",
    "source": "The Better India",
    "date": "2026-12-23",
    "lane": "news"
@@ -2493,31 +2521,15 @@
    "source": "Village Square",
    "date": "2026-12-07",
    "lane": "news"
-  },
-  {
-   "title": "From mattress to sleeping position: Orthopaedic expert shares what could be causing back pain when you wake up",
-   "url": "https://www.hindustantimes.com/lifestyle/health/from-mattress-to-sleeping-position-orthopaedic-expert-shares-what-could-be-causing-back-pain-when-you-wake-up-101798013920861.html",
-   "dek": "An orthopaedic expert explains the causes, including sleeping posture, mattress support, and muscle stiffness that may contribute to morning discomfort.",
-   "source": "Hindustan Times Health",
-   "date": "2026-12-23",
-   "lane": "running"
   }
  ],
  "found_tibet": [
   {
-   "title": "China’s so-called poverty alleviation measures in Tibet based on forced labour transfer",
-   "url": "https://www.tibetanreview.net/chinas-so-called-poverty-alleviation-measures-in-tibet-based-on-forced-labour-transfer/",
-   "dek": "(TibetanReview.net, Dec22’26) – China claims that more than 60 years of sustained development had profoundly transformed Tibet’s economy and society, according to an article published Dec…",
-   "source": "Tibetan Review",
-   "date": "2026-12-22",
-   "lane": "news"
-  },
-  {
-   "title": "Public Service Commission Announces Vacancies for the Post of Deputy Secretary and Under Secretary at Central Tibetan Administration",
-   "url": "https://tibet.net/public-service-commission-announces-vacancies-for-the-post-of-deputy-secretary-and-under-secretary-at-central-tibetan-administration/",
-   "dek": "Dharamshala: The Public Service Commission announces vacancies for three Deputy Secretary positions and two Under Secretary positions, open only to qualified current staff of the Central…",
+   "title": "Health Kalon Pema Tso Concludes Tezu Visit, Begins Official Visit at Tenzingang Tibetan Settlement",
+   "url": "https://tibet.net/health-kalon-pema-tso-concludes-tezu-visit-begins-official-visit-at-tenzingang-tibetan-settlement/",
+   "dek": "Tenzingang: On 21 December, the second day of her official visit to Tezu Dhargyaling Tibetan Settlement, Health Kalon Pema Tso commenced her engagements at 8:30 a.m. with door-to-door…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "news"
   },
   {
@@ -2537,11 +2549,11 @@
    "lane": "culture"
   },
   {
-   "title": "Health Kalon Pema Tso Undertakes Official Visits to Tibetan Settlements in Arunachal Pradesh",
-   "url": "https://tibet.net/health-kalon-pema-tso-undertakes-official-visits-to-tibetan-settlements-in-arunachal-pradesh/",
-   "dek": "Tezu: Health Kalon Pema Tso began her official visit to Tezu Dhargyaling, Miao Choepheling, Tenzingang, and Bomdila in Arunachal Pradesh, scheduled from 16 to 27 December 2026. Upon her…",
+   "title": "Public Service Commission Announces Vacancies for the Post of Deputy Secretary and Under Secretary at Central Tibetan Administration",
+   "url": "https://tibet.net/public-service-commission-announces-vacancies-for-the-post-of-deputy-secretary-and-under-secretary-at-central-tibetan-administration/",
+   "dek": "Dharamshala: The Public Service Commission announces vacancies for three Deputy Secretary positions (open only to qualified current staff of the Central Tibetan Administration) and two…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-22",
+   "date": "2026-12-23",
    "lane": "news"
   },
   {
