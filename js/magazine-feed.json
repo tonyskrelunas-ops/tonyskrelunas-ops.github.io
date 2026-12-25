@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T13:26:13",
+ "generated": "2026-12-25T18:40:52",
  "lead": null,
  "mine": [
   {
@@ -2085,11 +2085,11 @@
  ],
  "found": [
   {
-   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
-   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
-   "dek": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises. Over the past decade, Seoul scientists have recorded the…",
+   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
+   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
+   "dek": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country…",
    "source": "Good News Network",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lane": "news"
   },
   {
@@ -2165,11 +2165,11 @@
    "lane": "animals"
   },
   {
-   "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
-   "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
-   "dek": "Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two valleys in the south…",
+   "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+   "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
+   "dek": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need…",
    "source": "Mongabay",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lane": "animals"
   },
   {
@@ -2189,9 +2189,9 @@
    "lane": "culture"
   },
   {
-   "title": "Three Inmates Rush Into Burning Home to Rescue 2 Children and Their Grandmother",
-   "url": "https://www.goodnewsnetwork.org/kentucky-inmates-rescue-children-grandmother-burning-home/",
-   "dek": "Three inmates on their morning commute to work spotted smoke pouring from a house and ran inside. They brought out a 2-year-old, a 4-year-old and the children’s grandmother, then gave the…",
+   "title": "Seoul Sees Return of Eurasian Otters After 30 Years of Absence in the Han River",
+   "url": "https://www.goodnewsnetwork.org/seoul-sees-return-of-eurasian-otters-after-30-years-of-absence-in-the-han-river/",
+   "dek": "An apex predator has reclaimed its spot at the top of the food chain in a crowded river in one of the world’s largest metropolises. Over the past decade, Seoul scientists have recorded the…",
    "source": "Good News Network",
    "date": "2026-12-24",
    "lane": "news"
@@ -2403,14 +2403,6 @@
  ],
  "found_lt": [
   {
-   "title": "Kūjai, sprogmenys ir 180 mln. eurų žala: kaip Europoje siaučiant vagystėms saugomas Vilniaus katedros lobynas?",
-   "url": "https://www.bernardinai.lt/kujai-sprogmenys-ir-180-mln-euru-zala-kaip-europoje-siauciant-vagystems-saugomas-vilniaus-katedros-lobynas/",
-   "dek": "Pastaraisiais metais Europos muziejus purto vis įžūlesni apiplėšimai. Vagys atsisako tylių naktinių įsilaužimų – veikia vidury dienos, pasitelkia sprogmenis, kūjus, kirvius, šaunamuosius…",
-   "source": "Bernardinai",
-   "date": "2026-12-25",
-   "lane": "news"
-  },
-  {
    "title": "Klaipėdos universitetas žengia į 2027-uosius: miestelio plėtra, naujos studijos ir auganti bendruomenė",
    "url": "https://mokslolietuva.lt/2026/12/klaipedos-universitetas-zengia-i-2027-uosius-miestelio-pletra-naujos-studijos-ir-auganti-bendruomene/",
    "dek": "Augantis studentų skaičius, tarptautiniai mokslo renginiai ir Universiteto miestelio plėtra – tokiais pokyčiais Klaipėdos universitetas pasitinka 2027-uosius. Tačiau už kiekvieno …",
@@ -2443,19 +2435,19 @@
    "lane": "culture"
   },
   {
-   "title": "Po skaudžios avarijos Kėdainių rajone sutriko eismas, žmones teko vaduoti ugniagesiams",
-   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/po-skaudzios-avarijos-kedainiu-rajone-sutriko-eismas-zmones-teko-vaduoti-ugniagesiams-59-2836316?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Kelionės pirmą Kalėdų dieną dviejų mašinų ekipažams baigėsi liūdnai. Kėdainių rajone susidūrus dviem automobiliams, tris juose buvusius žmones teko vaduoti gelbėtojams.",
+   "title": "Šventes apkartino kišenvagis – pirkėjo piniginę pasiėmė iš lengvai prieinamos vietos",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/sventes-apkartino-kisenvagis-pirkejo-pinigine-pasieme-is-lengvai-prieinamos-vietos-59-2836412?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Neatsargumas vienam pirkėjui Marijampolėje kainavo daugiau nei 400 eurų. Jis parduotuvėje prarado piniginę su dokumentais, pažymėjimais ir nemaža grynųjų suma, kurią iki tol laikė galinėje…",
    "source": "15min Kultūra",
    "date": "2026-12-25",
    "lane": "culture"
   },
   {
-   "title": "2026 metai knygose: skaityti negalima praleisti. Kur dėti kablelį?",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3147249/2026-metai-knygose-skaityti-negalima-praleisti-kur-deti-kableli",
-   "dek": "Metų pabaiga dažniausiai patvinsta sąrašais: profesinių pasiekimų, perklausytų dainų ir, žinoma, perskaitytų knygų. Tiesa, išsyk kloju ant stalo kortas: neturiu skaitymo tikslų, o…",
+   "title": "Jūratė Čerškutė. Nuo pašėlusių tekstų iki detektyvų – geriausios 2026-ųjų knygos",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3152274/jurate-cerskute-nuo-paselusiu-tekstu-iki-detektyvu-geriausios-2026-uju-knygos",
+   "dek": "Metų pabaigos chaosas ir tas šventiškas nerimas įsuka kaip ir kasmet, nors ir kasmet pasižadi kitąmet pasiduoti jam mažiau. Vienu ypu užplūstančios reikiamų užpildyti ataskaitų bangos…",
    "source": "LRT Kultūra",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lane": "culture"
   },
   {
@@ -2491,11 +2483,19 @@
    "lane": "culture"
   },
   {
-   "title": "Pasitinkant Kalėdas – penki renginiai, kuriuose netrūks šventinės magijos",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3151127/pasitinkant-kaledas-penki-renginiai-kuriuose-netruks-sventines-magijos",
-   "dek": "Lietuvos miestai ir miesteliai jau pasipuošę, o kalėdinių renginių netrūksta. Artėjant didžiosioms metų šventėms, portalas LRT.lt kviečia atrasti, kokius renginius artimiausiomis dienomis…",
+   "title": "Jungtinėse Valstijose – chaosas: galinga audra sujaukė šventinius planus",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/prasti-orai-jungtinese-valstijose-svenciu-laikotarpiu-kelia-chaosa-transporto-sistemoje-57-2836480?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Galinga žiemos audra Jungtinėse Valstijose penktadienį gali sujaukti milijonų žmonių Kalėdų šventes, liūtims, sniegui ir smarkiam vėjui šalyje sukėlus daugybę skrydžių sutrikimų.",
+   "source": "15min Kultūra",
+   "date": "2026-12-25",
+   "lane": "culture"
+  },
+  {
+   "title": "2000-ųjų sentimentai atgimsta audimo staklėse – menininkė vaizdajuostes verčia audiniais",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3144220/2000-uju-sentimentai-atgimsta-audimo-staklese-menininke-vaizdajuostes-vercia-audiniais",
+   "dek": "Vaikystėje mėgstamus animacinius filmus iš vaizdo kasečių žiūrėjusi jaunosios kartos menininkė Deva Bartninkaitė šiandien iš kasdienybės jau išnykusioms vaizdajuostėms suteikia naują…",
    "source": "LRT Kultūra",
-   "date": "2026-12-24",
+   "date": "2026-12-25",
    "lane": "culture"
   }
  ],

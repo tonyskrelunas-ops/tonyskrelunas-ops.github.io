@@ -2,9 +2,9 @@
 
 Everything I read this morning that was worth keeping. Every one is live and shareable.
 
-**Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains** — Mongabay  
-Botanists have discovered a new species of orchid in Tanzania, with magenta flowers and a single broad leaf, growing within the spray zone of rushing water in just two va  
-<https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/>
+**Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races** — iRunFar  
+The post Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races appeared first on iRunFar. Your questions, our coach's answers. This is our Ask the Pro  
+<https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races>
 
 **Mujeres Kaqchikeles siembran pinabete para proteger los bosques y generar ingresos durante la Navidad** — Agencia Ocote · ES  
 Con ayuda de un azadón, María Consuelo Saquic abre un hoyo en la tierra, un poco más grande que el diámetro de su mano. Adentro, coloca un árbol de pinabete... The post M  
@@ -26,9 +26,9 @@ Imagine walking through one of the most beautiful valleys in the Himalayas. Snow
 Tenzingang: Health Kalon Pema Tso concluded her official visit to Tenzingang Tibetan Settlement on 24 December 2026, reviewing local healthcare facilities, community proj  
 <https://tibet.net/health-kalon-pema-tso-concludes-official-visit-to-tenzingang-tibetan-settlement/>
 
-**Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races** — iRunFar  
-The post Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races appeared first on iRunFar. Your questions, our coach's answers. This is our Ask the Pro  
-<https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races>
+**First Person: A Year of Indigenous Foodways Storytelling** — Civil Eats  
+By The Civil Eats Editors • December 22, 2026This year, Indigenous farmers, leaders, and activists told their own stories about how they are protecting their foodways and  
+<https://civileats.com/2026/12/22/first-person-a-year-of-indigenous-foodways-storytelling/>
 
 **Protegen especies, restauran ecosistemas y defienden territorios: las mujeres que marcaron la conservación en Latinoamérica en 2026** — Mongabay Latam · ES  
 Desde los arrecifes del Caribe mexicano hasta los bosques de la Amazonía y los Andes, mujeres indígenas, científicas, campesinas y defensoras ambientales protagonizaron i  
@@ -61,3 +61,4 @@ list for a few days has moved or died and wants replacing.
 - **en** · news · Positive News — unreachable
 - **en** · land · Western Horseman — unreachable
 - **lt** · news · Kauno diena — unreachable
+- **lt** · news · — — nothing cleared the gates
