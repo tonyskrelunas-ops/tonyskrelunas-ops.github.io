@@ -998,5 +998,25 @@
    "dek": "Mano šeimoje kvėpavimas niekada nebuvo kažkas švelnaus: tai buvo bėgiko įrankis, ir jis atėjo man per vyrus, kurie bėgo.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "the-company-that-cannot-leave": {
+  "es": {
+   "href": "/es/la-empresa-que-no-puede-irse/",
+   "title": "La empresa que no puede irse",
+   "dek": "Cómo es una economía construida para seguir aquí cuando lleguen los bisnietos, y dos maneras de probarla en casa.",
+   "pillar": "Resiliencia comunitaria"
+  },
+  "ja": {
+   "href": "/ja/saru-koto-no-dekinai-kaisha/",
+   "title": "去ることのできない会社",
+   "dek": "曾孫たちの時代にもまだそこにあるように築かれた経済がどんな姿をしているか。そして、家で試せる二つの方法。",
+   "pillar": "共同体のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/bendrove-kuri-negali-iseiti/",
+   "title": "Bendrovė, kuri negali išeiti",
+   "dek": "Kaip atrodo ekonomika, sukurta taip, kad dar būtų čia, kai gims proanūkiai, ir du būdai ją išbandyti namuose.",
+   "pillar": "Bendruomenės atsparumas"
+  }
  }
 }
