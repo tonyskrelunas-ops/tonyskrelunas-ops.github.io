@@ -1018,5 +1018,25 @@
    "dek": "Kaip atrodo ekonomika, sukurta taip, kad dar būtų čia, kai gims proanūkiai, ir du būdai ją išbandyti namuose.",
    "pillar": "Bendruomenės atsparumas"
   }
+ },
+ "the-handshake-i-was-raised-with": {
+  "es": {
+   "href": "/es/el-saludo-con-el-que-me-crie/",
+   "title": "El saludo con el que me crié",
+   "dek": "Dos personas dejan que un poco de su energía se encuentre, como se encuentran dos arroyos, y nada en ello le pide a ninguna de las dos que se ponga en guardia.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/sodaterareta-akushu/",
+   "title": "私が育てられた握手",
+   "dek": "二人が、二本の小川が出会うように、ほんの少しだけ互いのエネルギーを触れ合わせ、そのどこにも、どちらかに身構えることを求めるものはない。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/rankos-paspaudimas-su-kuriuo-uzaugau/",
+   "title": "Rankos paspaudimas, su kuriuo užaugau",
+   "dek": "Du žmonės leidžia truputį savo energijos susitikti, kaip susitinka du upeliai, ir niekas čia neprašo nė vieno susitraukti.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
