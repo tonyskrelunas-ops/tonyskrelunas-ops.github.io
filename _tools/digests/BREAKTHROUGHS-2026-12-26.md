@@ -10,13 +10,13 @@ The post Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Rac
 Con ayuda de un azadón, María Consuelo Saquic abre un hoyo en la tierra, un poco más grande que el diámetro de su mano. Adentro, coloca un árbol de pinabete... The post M  
 <https://www.agenciaocote.com/blog/2026/12/23/mujeres-kaqchikeles-siembran-pinabete-para-proteger-los-bosques-y-generar-ingresos-durante-la-navidad/>
 
-**漫画家自らが展示の一部に!? 『魚豊十周年展 UO10.』が〈YURAKUCHO MUSEUM〉で開催中。** — Casa Brutus · JA  
-アニメ化もされ話題となった漫画『ひゃくえむ。』『チ。―地球の運動について―』などを手がけた漫画家の魚豊さんのデビュー10周年を記念した展覧会『魚豊十周年展 UO10.』が〈YURAKUCHO MUSEUM〉で開催中だ。代表作の世界に没入できる空間から、本人が新連載を執筆する作業部屋、そして作品を支える「外＝インフラ」まで意識した展示で、産  
-<https://casabrutus.com/categories/culture/498414>
+**「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】** — ソトコト · JA  
+2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]  
+<https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8>
 
-**Kalėdos: kai šventės tampa emocijų mišraine** — Bernardinai · LT  
-Būna, kad ruošdamiesi šventėms, norėdami sukurti jas jaukias, prarandame išorinę ir vidinę ramybę, daugelis būna pavargę ir nusivylę, kad namuose vėl nei advento, nei Kal  
-<https://www.bernardinai.lt/kaledos-kai-sventes-tampa-emociju-misraine/>
+**Klaipėdos universitetas žengia į 2027-uosius: miestelio plėtra, naujos studijos ir auganti bendruomenė** — Mokslo Lietuva · LT  
+Augantis studentų skaičius, tarptautiniai mokslo renginiai ir Universiteto miestelio plėtra – tokiais pokyčiais Klaipėdos universitetas pasitinka 2027-uosius. Tačiau už k  
+<https://mokslolietuva.lt/2026/12/klaipedos-universitetas-zengia-i-2027-uosius-miestelio-pletra-naujos-studijos-ir-auganti-bendruomene/>
 
 **Trekking with awe and respect** — Village Square · INDIA  
 Imagine walking through one of the most beautiful valleys in the Himalayas. Snow-covered peaks rise in the distance, mountain streams wind through forests and open meadow  
@@ -26,29 +26,29 @@ Imagine walking through one of the most beautiful valleys in the Himalayas. Snow
 Tenzingang: Health Kalon Pema Tso concluded her official visit to Tenzingang Tibetan Settlement on 24 December 2026, reviewing local healthcare facilities, community proj  
 <https://tibet.net/health-kalon-pema-tso-concludes-official-visit-to-tenzingang-tibetan-settlement/>
 
-**Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)** — Good News Network  
-A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver C  
-<https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/>
+**First Person: A Year of Indigenous Foodways Storytelling** — Civil Eats  
+By The Civil Eats Editors • December 22, 2026This year, Indigenous farmers, leaders, and activists told their own stories about how they are protecting their foodways and  
+<https://civileats.com/2026/12/22/first-person-a-year-of-indigenous-foodways-storytelling/>
 
 **Protegen especies, restauran ecosistemas y defienden territorios: las mujeres que marcaron la conservación en Latinoamérica en 2026** — Mongabay Latam · ES  
 Desde los arrecifes del Caribe mexicano hasta los bosques de la Amazonía y los Andes, mujeres indígenas, científicas, campesinas y defensoras ambientales protagonizaron i  
 <https://es.mongabay.com/2026/12/mujeres-protegen-biodiversidad-defienden-territorios-latinoamerica-2026/>
 
-**タイの奥深い森から届く、一杯のコーヒー。水を守り、森を守るカレン民族の知恵に根付いた「TOKI COFFEE」が教えてくれる、自然とともに生きること** — greenz.jp · JA  
-この記事はgreenz peopleからのギフト（寄付）で届けられています。あなたもgreenz peopleになって、すてきな記事を誰かに届けてみませんか？ ミーティング続きで疲れたとき、「コーヒーを一杯入れて、もうひと仕事がんばろう……！」というのは、私が取るリフレッシュ方法のひとつ。朝や仕事の合間など、日常でよく親しまれているコーヒ  
-<https://greenz.jp/2026/12/16/toki-coffee/>
+**漫画家自らが展示の一部に!? 『魚豊十周年展 UO10.』が〈YURAKUCHO MUSEUM〉で開催中。** — Casa Brutus · JA  
+アニメ化もされ話題となった漫画『ひゃくえむ。』『チ。―地球の運動について―』などを手がけた漫画家の魚豊さんのデビュー10周年を記念した展覧会『魚豊十周年展 UO10.』が〈YURAKUCHO MUSEUM〉で開催中だ。代表作の世界に没入できる空間から、本人が新連載を執筆する作業部屋、そして作品を支える「外＝インフラ」まで意識した展示で、産  
+<https://casabrutus.com/categories/culture/498414>
 
-**Arkivyskupas L. Virbalas SJ: Dievas – tvirtas pamatas, ant kurio laikosi visas mūsų gyvenimas** — Bernardinai · LT  
-Brangūs broliai ir seserys Kristuje, sveikinu su šv. Kalėdomis – Kristaus Gimimo švente. Ji pradžiugina visus, sukviečia šeimas, leidžia patirti daug džiaugsmo. Švenčiame  
-<https://www.bernardinai.lt/arkivyskupas-l-virbalas-dievas-tvirtas-pamatas-ant-kurio-laikosi-visas-musu-gyvenimas/>
+**Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu** — Gamtos tyrimai · LT  
+Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pas  
+<https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/>
 
-**From protein intake to kidney function, what you should know before switching to a plant-based diet** — Hindustan Times Health · INDIA  
-From protein intake to kidney function, understanding how plant-based sources influence renal health can help you make informed dietary choices.  
-<https://www.hindustantimes.com/lifestyle/health/from-protein-intake-to-kidney-function-what-you-should-know-before-switching-to-a-plant-based-diet-101798278355064.html>
+**From brisk walking to strength training, which exercises are most effective for healthy weight loss** — Hindustan Times Health · INDIA  
+From burning calories to building muscle, here’s how different workouts can support your weight loss journey.  
+<https://www.hindustantimes.com/lifestyle/health/from-brisk-walking-to-strength-training-which-exercises-are-most-effective-for-healthy-weight-loss-101798280704979.html>
 
-**Health Kalon Pema Tso Concludes Tezu Visit, Begins Official Visit at Tenzingang Tibetan Settlement** — Central Tibetan Administration · TIBET  
-Tenzingang: On 21 December, the second day of her official visit to Tezu Dhargyaling Tibetan Settlement, Health Kalon Pema Tso commenced her engagements at 8:30 a.m. with  
-<https://tibet.net/health-kalon-pema-tso-concludes-tezu-visit-begins-official-visit-at-tenzingang-tibetan-settlement/>
+**The Tibet Museum Inaugurates “The Courage of the Snow Lion: Human Rights in Tibet” Temporary Exhibition on International Human Rights Day** — Tibet Museum · TIBET  
+Dharamshala, December 10, 2026 — The Tibet Museum, under the Department of Information and International Relations (DIIR) of … The post The Tibet Museum Inaugurates “The   
+<https://tibetmuseum.org/the-tibet-museum-inaugurates-the-courage-of-the-snow-lion-human-rights-in-tibet-temporary-exhibition-on-international-human-rights-day/>
 
 
 ---
@@ -59,12 +59,7 @@ These sources gave nothing this morning. A feed that stays on this
 list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
-- **en** · running · Canadian Running — empty
 - **en** · land · Western Horseman — unreachable
-- **es** · animals · Servindi — empty
-- **ja** · news · ソトコト — empty
+- **lt** · news · Bernardinai — unreachable
 - **lt** · news · Kauno diena — unreachable
-- **tibet** · research · Tibet Policy Institute — unreachable
-- **tibet** · culture · Tibet Museum — unreachable
-- **tibet** · research · — — nothing cleared the gates
-- **tibet** · culture · — — nothing cleared the gates
+- **lt** · news · — — nothing cleared the gates

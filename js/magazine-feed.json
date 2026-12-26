@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-26T13:42:23",
+ "generated": "2026-12-26T17:39:09",
  "lead": null,
  "mine": [
   {
@@ -2105,11 +2105,11 @@
  ],
  "found": [
   {
-   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-   "dek": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for…",
+   "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+   "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+   "dek": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid…",
    "source": "Good News Network",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "lane": "news"
   },
   {
@@ -2142,6 +2142,14 @@
    "dek": "Historic course records fell across the board, backyard ultras rose into relevance, and Rachel Entrekin became a household name.",
    "source": "Trail Runner",
    "date": "2026-12-23",
+   "lane": "running"
+  },
+  {
+   "title": "How one runner uses the treadmill to train for marathons, ultras and Hyrox",
+   "url": "https://runningmagazine.ca/the-scene/how-one-runner-uses-the-treadmill-to-train-for-marathons-ultras-and-hyrox/",
+   "dek": "Rina Atienza used to avoid treadmills—now she uses one to train for everything The post How one runner uses the treadmill to train for marathons, ultras and Hyrox appeared first on Canadian…",
+   "source": "Canadian Running",
+   "date": "2026-12-26",
    "lane": "running"
   },
   {
@@ -2201,9 +2209,9 @@
    "lane": "culture"
   },
   {
-   "title": "Buddhist Kingdom Becomes 48th Nation to Eradicate Malaria",
-   "url": "https://www.goodnewsnetwork.org/buddhist-kingdom-becomes-48th-nation-to-eradicate-malaria/",
-   "dek": "The World Health Organization (WHO) has certified the Himalayan state of Bhutan as malaria-free, marking a culmination of six decades of constant work. One might not imagine the country…",
+   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
+   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
+   "dek": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for…",
    "source": "Good News Network",
    "date": "2026-12-25",
    "lane": "news"
@@ -2239,14 +2247,6 @@
    "source": "Trail Runner",
    "date": "2026-12-22",
    "lane": "running"
-  },
-  {
-   "title": "The Parsley Worm: A Love-Hate Relationship",
-   "url": "https://www.hobbyfarms.com/the-parsley-worm-a-love-hate-relationship/",
-   "dek": "You may be conflicted about finding this caterpillar in your garden—whatever you do, handle the situation with care. The post The Parsley Worm: A Love-Hate Relationship appeared first on…",
-   "source": "Hobby Farms",
-   "date": "2026-12-18",
-   "lane": "land"
   }
  ],
  "found_es": [
@@ -2365,6 +2365,14 @@
    "lane": "news"
   },
   {
+   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
+   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
+   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
+   "source": "ソトコト",
+   "date": "2026-12-08",
+   "lane": "news"
+  },
+  {
    "title": "ノーディグ農法初心者がしがちな失敗5選と対処法",
    "url": "https://agri.mynavi.jp/2026_12_25_636980/",
    "dek": "ノーディグ農法は土を耕さずに有機物で覆い、土の中の生き物の働きを生かしながら野菜を育てます。鍬や耕運機を使って耕す必要がないので体力やコストがかかりづらく、気軽に始めやすい栽培方法です。しかし従来の畑作りとは考え方や手順が異なるため、始めたばかりの人は戸惑うことも。今回は、私の過去の失敗経験から、はじめてノーディグ農法に取り組む方が失敗しやすいポイントと、その対処法を紹介します…",
@@ -2411,25 +2419,9 @@
    "source": "マイナビ農業",
    "date": "2026-12-24",
    "lane": "land"
-  },
-  {
-   "title": "商業捕鯨、頭数半減でも「食文化」として残す道:IWC脱退7年の現在地",
-   "url": "https://www.nippon.com/ja/articles/-/57650",
-   "dek": "2026年は国際捕鯨取締条約の署名から80年、国際捕鯨委員会（IWC）の商業捕鯨モラトリアム（一時停止）発効から40年の節目に当たる。IWCを脱退した日本の捕獲頭数は脱退前の半分ほどに減り、鯨肉の国内生産量も年2000トンほどと最盛期の100分の1にとどまる。政府は捕鯨の意義を食料確保より地域の食文化を守ることに置き、細くとも長く継続する道を探っている。",
-   "source": "Nippon.com",
-   "date": "2026-12-22",
-   "lane": "culture"
   }
  ],
  "found_lt": [
-  {
-   "title": "Arkivyskupas L. Virbalas SJ: Dievas – tvirtas pamatas, ant kurio laikosi visas mūsų gyvenimas",
-   "url": "https://www.bernardinai.lt/arkivyskupas-l-virbalas-dievas-tvirtas-pamatas-ant-kurio-laikosi-visas-musu-gyvenimas/",
-   "dek": "Brangūs broliai ir seserys Kristuje, sveikinu su šv. Kalėdomis – Kristaus Gimimo švente. Ji pradžiugina visus, sukviečia šeimas, leidžia patirti daug džiaugsmo. Švenčiame Dievo atėjimo, Jo…",
-   "source": "Bernardinai",
-   "date": "2026-12-26",
-   "lane": "news"
-  },
   {
    "title": "Klaipėdos universitetas žengia į 2027-uosius: miestelio plėtra, naujos studijos ir auganti bendruomenė",
    "url": "https://mokslolietuva.lt/2026/12/klaipedos-universitetas-zengia-i-2027-uosius-miestelio-pletra-naujos-studijos-ir-auganti-bendruomene/",
@@ -2463,28 +2455,20 @@
    "lane": "culture"
   },
   {
-   "title": "Rusijos ir Kinijos turistams – Kim Jong Uno saldainiukas",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusijos-ir-kinijos-turistams-kim-jong-uno-saldainiukas-siaures-korejoje-57-2836642?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Šiaurės Korėjos lyderis Kim Jong Unas kartu su žmona ir dukra dalyvavo naujojo slidinėjimo kurorto atidarymo ceremonijoje šiauriniame Samčžono mieste, esančiame netoli sienos su Kinija…",
+   "title": "Gausus snygis sutrikdė šventes JAV: tūkstančiai liko be elektros, šimtai atšauktų skrydžių",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/gausus-snygis-sutrikde-sventes-jav-tukstanciai-liko-be-elektros-simtai-atsauktu-skrydziu-57-2836706?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Žiemos audros sutrikdė Kalėdų šventes visose Jungtinėse Amerikos Valstijose. Stiprūs vėjo gūsiai, sniegas ir lietus šimtus tūkstančių vartotojų paliko be elektros energijos, taip pat…",
    "source": "15min Kultūra",
    "date": "2026-12-26",
    "lane": "culture"
   },
   {
-   "title": "Jūratė Čerškutė. Nuo pašėlusių tekstų iki detektyvų – geriausios 2026-ųjų knygos",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3152274/jurate-cerskute-nuo-paselusiu-tekstu-iki-detektyvu-geriausios-2026-uju-knygos",
-   "dek": "Metų pabaigos chaosas ir tas šventiškas nerimas įsuka kaip ir kasmet, nors ir kasmet pasižadi kitąmet pasiduoti jam mažiau. Vienu ypu užplūstančios reikiamų užpildyti ataskaitų bangos…",
+   "title": "Zarasų rajonas 2027-uosius skelbia Knygų metais",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3156071/zarasu-rajonas-2027-uosius-skelbia-knygu-metais",
+   "dek": "Zarasų rajono savivaldybės taryba 2027-uosius paskelbė Knygų metais. Kitąmet sukaks 480 metų nuo pirmosios lietuviškos knygos – Martyno Mažvydo „Katekizmo“ – išleidimo.",
    "source": "LRT Kultūra",
-   "date": "2026-12-25",
-   "lane": "culture"
-  },
-  {
-   "title": "Kalėdos: kai šventės tampa emocijų mišraine",
-   "url": "https://www.bernardinai.lt/kaledos-kai-sventes-tampa-emociju-misraine/",
-   "dek": "Būna, kad ruošdamiesi šventėms, norėdami sukurti jas jaukias, prarandame išorinę ir vidinę ramybę, daugelis būna pavargę ir nusivylę, kad namuose vėl nei advento, nei Kalėdų laikas…",
-   "source": "Bernardinai",
    "date": "2026-12-26",
-   "lane": "news"
+   "lane": "culture"
   },
   {
    "title": "„Šnipai“ po Kalėdų eglute: ką apie mus gali sužinoti išmaniosios dovanos?",
@@ -2517,6 +2501,22 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-12-21",
    "lane": "culture"
+  },
+  {
+   "title": "Rusijos ir Kinijos turistams – Kim Jong Uno saldainiukas",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/rusijos-ir-kinijos-turistams-kim-jong-uno-saldainiukas-siaures-korejoje-57-2836642?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Šiaurės Korėjos lyderis Kim Jong Unas kartu su žmona ir dukra dalyvavo naujojo slidinėjimo kurorto atidarymo ceremonijoje šiauriniame Samčžono mieste, esančiame netoli sienos su Kinija…",
+   "source": "15min Kultūra",
+   "date": "2026-12-26",
+   "lane": "culture"
+  },
+  {
+   "title": "Jūratė Čerškutė. Nuo pašėlusių tekstų iki detektyvų – geriausios 2026-ųjų knygos",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3152274/jurate-cerskute-nuo-paselusiu-tekstu-iki-detektyvu-geriausios-2026-uju-knygos",
+   "dek": "Metų pabaigos chaosas ir tas šventiškas nerimas įsuka kaip ir kasmet, nors ir kasmet pasižadi kitąmet pasiduoti jam mažiau. Vienu ypu užplūstančios reikiamų užpildyti ataskaitų bangos…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-25",
+   "lane": "culture"
   }
  ],
  "found_india": [
@@ -2537,9 +2537,9 @@
    "lane": "news"
   },
   {
-   "title": "From protein intake to kidney function, what you should know before switching to a plant-based diet",
-   "url": "https://www.hindustantimes.com/lifestyle/health/from-protein-intake-to-kidney-function-what-you-should-know-before-switching-to-a-plant-based-diet-101798278355064.html",
-   "dek": "From protein intake to kidney function, understanding how plant-based sources influence renal health can help you make informed dietary choices.",
+   "title": "From brisk walking to strength training, which exercises are most effective for healthy weight loss",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-brisk-walking-to-strength-training-which-exercises-are-most-effective-for-healthy-weight-loss-101798280704979.html",
+   "dek": "From burning calories to building muscle, here’s how different workouts can support your weight loss journey.",
    "source": "Hindustan Times Health",
    "date": "2026-12-26",
    "lane": "running"
@@ -2611,12 +2611,36 @@
    "lane": "news"
   },
   {
+   "title": "Tibet Policy Institute Convenes International Conference in Prague on China’s 2026 Ethnic Unity Law",
+   "url": "https://tibetpolicy.net/tibet-policy-institute-convenes-international-conference-in-prague-on-chinas-2026-ethnic-unity-law/?utm_source=rss&utm_medium=rss&utm_campaign=tibet-policy-institute-convenes-international-conference-in-prague-on-chinas-2026-ethnic-unity-law",
+   "dek": "Prague, Czech Republic: The Tibet Policy Institute in collaboration with the Oriental Institute of the Czech Academy of Sciences and Sinopsis, successfully convened a two-day international…",
+   "source": "Tibet Policy Institute",
+   "date": "2026-12-23",
+   "lane": "research"
+  },
+  {
+   "title": "The Tibet Museum Inaugurates “The Courage of the Snow Lion: Human Rights in Tibet” Temporary Exhibition on International Human Rights Day",
+   "url": "https://tibetmuseum.org/the-tibet-museum-inaugurates-the-courage-of-the-snow-lion-human-rights-in-tibet-temporary-exhibition-on-international-human-rights-day/",
+   "dek": "Dharamshala, December 10, 2026 — The Tibet Museum, under the Department of Information and International Relations (DIIR) of … The post The Tibet Museum Inaugurates “The Courage of the Snow…",
+   "source": "Tibet Museum",
+   "date": "2026-12-10",
+   "lane": "culture"
+  },
+  {
    "title": "Health Kalon Pema Tso Concludes Tezu Visit, Begins Official Visit at Tenzingang Tibetan Settlement",
    "url": "https://tibet.net/health-kalon-pema-tso-concludes-tezu-visit-begins-official-visit-at-tenzingang-tibetan-settlement/",
    "dek": "Tenzingang: On 21 December, the second day of her official visit to Tezu Dhargyaling Tibetan Settlement, Health Kalon Pema Tso commenced her engagements at 8:30 a.m. with door-to-door…",
    "source": "Central Tibetan Administration",
    "date": "2026-12-24",
    "lane": "news"
+  },
+  {
+   "title": "A Talk by Dr. Jordan Quill",
+   "url": "https://tibetmuseum.org/exploring-tibetan-history-through-material-culture-a-talk-by-dr-jordan-quill/",
+   "dek": "The Tibet Museum organised an insightful talk by Dr. Jordan Quill titled “Tibet, Younghusband, and the British Museum … The post A Talk by Dr. Jordan Quill appeared first on Tibet Museum.",
+   "source": "Tibet Museum",
+   "date": "2026-11-27",
+   "lane": "culture"
   },
   {
    "title": "Public Service Commission Announces Vacancies for the Post of Deputy Secretary and Under Secretary at Central Tibetan Administration",
