@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T13:42:21",
+ "generated": "2026-12-27T18:00:12",
  "lead": null,
  "mine": [
   {
@@ -2335,14 +2335,6 @@
    "lane": "news"
   },
   {
-   "title": "ICA lidera su primer ejercicio internacional para medir residuos de plaguicidas en café verde",
-   "url": "https://www.agronegocios.co/agricultura/ica-lidera-su-primer-ejercicio-internacional-para-medir-residuos-de-plaguicidas-en-cafe-verde-4552296",
-   "dek": "Doce laboratorios de América Latina y el Caribe analizaron una misma muestra preparada en Colombia. La experiencia servirá de base para un nuevo ensayo de aptitud en 2027",
-   "source": "Agronegocios",
-   "date": "2026-12-22",
-   "lane": "land"
-  },
-  {
    "title": "Mongabay gana el premio ARI/Banrisul con su serie sobre el mercurio en la Amazonía",
    "url": "https://es.mongabay.com/short-article/2026/12/mongabay-premio-ari-banrisul-serie-mercurio-amazonia/",
    "dek": "Una investigación de Mongabay que cartografió la contaminación por mercurio en tres ríos amazónicos interconectados —el Madeira (Brasil), el Madre de Dios (Perú) y el Beni (Bolivia)— ganó…",
@@ -2365,6 +2357,14 @@
    "source": "Revista Anfibia",
    "date": "2026-12-22",
    "lane": "culture"
+  },
+  {
+   "title": "Rosalina Tuyuc: la firma de la paz permitió crear instituciones para combatir el racismo contra pueblos indígenas",
+   "url": "https://www.agenciaocote.com/blog/2026/12/21/entrevista-rosalina-tuyuc-acuerdos-paz/",
+   "dek": "Rosalina Tuyuc Velásquez es una lideresa indígena maya Kaqchikel, trabajadora social y defensora de los derechos humanos en Guatemala. A raíz de la detención y desaparición forzada de su…",
+   "source": "Agencia Ocote",
+   "date": "2026-12-21",
+   "lane": "news"
   }
  ],
  "found_ja": [
@@ -2443,11 +2443,11 @@
  ],
  "found_lt": [
   {
-   "title": "Klaipėdos universitetas žengia į 2027-uosius: miestelio plėtra, naujos studijos ir auganti bendruomenė",
-   "url": "https://mokslolietuva.lt/2026/12/klaipedos-universitetas-zengia-i-2027-uosius-miestelio-pletra-naujos-studijos-ir-auganti-bendruomene/",
-   "dek": "Augantis studentų skaičius, tarptautiniai mokslo renginiai ir Universiteto miestelio plėtra – tokiais pokyčiais Klaipėdos universitetas pasitinka 2027-uosius. Tačiau už kiekvieno …",
+   "title": "Laiškai dr. Jonui Basanavičiui dėl jo išvykimo iš Lomo ir Varnos",
+   "url": "https://mokslolietuva.lt/2026/12/laiskai-dr-jonui-basanaviciui-del-jo-isvykimo-is-lomo-ir-varnos/",
+   "dek": "Klausimas, kaip Lomo visuomenė ir vietos inteligentija reagavo į dr. Jono Basanavičiaus išvykimą iš miesto, iki šiol daugiausia liko už …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-24",
+   "date": "2026-12-27",
    "lane": "research"
   },
   {
@@ -2459,11 +2459,11 @@
    "lane": "animals"
   },
   {
-   "title": "Miestas kaip gyvas organizmas: kaip Danijos inžinierius braižė Kauno ateitį",
-   "url": "https://kaunaspilnas.lt/miestas-kaip-gyvas-organizmas-kaip-danijos-inzinierius-braize-kauno-ateiti/",
-   "dek": "Prieš daugiau kaip šimtmetį Kaunas pateko į tarptautinių diskusijų akiratį. 1924 m. Kopenhagoje išleistame leidinyje „Apmąstymai apie miestų planavimo problemą, remiantis konkrečiu atveju…",
+   "title": "Tarpušvenčio maršrutas: Lukas Pilkauskas, Tom Jones dainos ir Prisukamas Abrikosas (renginiai gruodžio 28–31 d.)",
+   "url": "https://kaunaspilnas.lt/tarpusvencio-marsrutas-lukas-pilkauskas-tom-jones-dainos-ir-prisukamas-abrikosas-renginiai-gruodzio-28-31-d/",
+   "dek": "PIRMADIENIS, 12 28 🎬 Filmas „Džozefina“, 18:10Kauno kino centras „Romuva“, Laisvės al. 54 Sandanso kino festivalyje Didžiuoju žiuri prizu ir žiūrovų apdovanojimu įvertinta režisierės Beth…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-23",
+   "date": "2026-12-27",
    "lane": "culture"
   },
   {
@@ -2475,6 +2475,14 @@
    "lane": "culture"
   },
   {
+   "title": "Putinas atskleidė, kaip sutiks Naujuosius metus",
+   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/putinas-atskleide-kaip-sutiks-naujuosius-metus-57-2837008?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Kremliaus vadovas, Vladimiras Putinas atskleidė , kur, su kuo ir pagal kokį scenarijų jis planuoja praleisti Naujųjų metų išvakares. Apie tai jis kalbėjo interviu su Paveliu Zarubinu…",
+   "source": "15min Kultūra",
+   "date": "2026-12-27",
+   "lane": "culture"
+  },
+  {
    "title": "Kostas Biliūnas. Muziejų vakuumas ir Rembrandto paslaptis",
    "url": "https://www.lrt.lt/naujienos/kultura/12/3132188/kostas-biliunas-muzieju-vakuumas-ir-rembrandto-paslaptis",
    "dek": "Daugelis, keliaudami po senuosius Europos miestus, jaučia poreikį aplankyti klasikinio meno muziejus, galerijas ir pinakotekas (tapybos darbų galerijas – LRT). Tačiau kitaip nei klasikinės…",
@@ -2483,11 +2491,11 @@
    "lane": "culture"
   },
   {
-   "title": "„Šnipai“ po Kalėdų eglute: ką apie mus gali sužinoti išmaniosios dovanos?",
-   "url": "https://mokslolietuva.lt/2026/12/snipai-po-kaledu-eglute-ka-apie-mus-gali-suzinoti-ismaniosios-dovanos/",
-   "dek": "Robotas dulkių siurblys, išmanusis laikrodis ar su vaiku gebantis kalbėtis pliušinis meškiukas – po Kalėdų eglute vis dažniau atsiduria dovanos, …",
+   "title": "Klaipėdos universitetas žengia į 2027-uosius: miestelio plėtra, naujos studijos ir auganti bendruomenė",
+   "url": "https://mokslolietuva.lt/2026/12/klaipedos-universitetas-zengia-i-2027-uosius-miestelio-pletra-naujos-studijos-ir-auganti-bendruomene/",
+   "dek": "Augantis studentų skaičius, tarptautiniai mokslo renginiai ir Universiteto miestelio plėtra – tokiais pokyčiais Klaipėdos universitetas pasitinka 2027-uosius. Tačiau už kiekvieno …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "lane": "research"
   },
   {
@@ -2499,9 +2507,9 @@
    "lane": "animals"
   },
   {
-   "title": "Stebuklingi paveikslai Kaune: ne teptuke, ne spalvose jėga",
-   "url": "https://kaunaspilnas.lt/stebuklingi-paveikslai-kaune-ne-teptuke-ne-spalvose-jega/",
-   "dek": "„Nėra žinoma, kas juos tapė, kada tapė, jie visi dingsta iš savo pirmos vietos, dažniausiai ne vieną kartą klaidžioja, bet jie visi grįžta į savo vietas“, – taip apie stebuklais…",
+   "title": "Miestas kaip gyvas organizmas: kaip Danijos inžinierius braižė Kauno ateitį",
+   "url": "https://kaunaspilnas.lt/miestas-kaip-gyvas-organizmas-kaip-danijos-inzinierius-braize-kauno-ateiti/",
+   "dek": "Prieš daugiau kaip šimtmetį Kaunas pateko į tarptautinių diskusijų akiratį. 1924 m. Kopenhagoje išleistame leidinyje „Apmąstymai apie miestų planavimo problemą, remiantis konkrečiu atveju…",
    "source": "Kaunas pilnas kultūros",
    "date": "2026-12-23",
    "lane": "culture"
@@ -2523,20 +2531,12 @@
    "lane": "culture"
   },
   {
-   "title": "KTU matematikė: matematiniai modeliai jau padeda prognozuoti mėsos rinkos pokyčius",
-   "url": "https://mokslolietuva.lt/2026/12/ktu-matematike-matematiniai-modeliai-jau-padeda-prognozuoti-mesos-rinkos-pokycius/",
-   "dek": "KTU mokslininkė dr. Irma Jankauskienė kartu su Žemės ūkio duomenų centru įgyvendino projektą, kurio metu sukurta interaktyvi sistema, skirta kiaulienos …",
+   "title": "„Šnipai“ po Kalėdų eglute: ką apie mus gali sužinoti išmaniosios dovanos?",
+   "url": "https://mokslolietuva.lt/2026/12/snipai-po-kaledu-eglute-ka-apie-mus-gali-suzinoti-ismaniosios-dovanos/",
+   "dek": "Robotas dulkių siurblys, išmanusis laikrodis ar su vaiku gebantis kalbėtis pliušinis meškiukas – po Kalėdų eglute vis dažniau atsiduria dovanos, …",
    "source": "Mokslo Lietuva",
    "date": "2026-12-23",
    "lane": "research"
-  },
-  {
-   "title": "Gamtos tyrimų centro mokslininkai prisidėjo prie naujos mineralų ekspozicijos Visagine",
-   "url": "https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkai-prisidejo-prie-naujos-mineralu-ekspozicijos-visagine/",
-   "dek": "Visagino miesto muziejuje atidaryta įspūdinga mineralų ekspozicija, kurioje pristatoma apie 1 500 eksponatų kolekcija. Prie jos parengimo savo mokslinėmis žiniomis ir ekspertine patirtimi…",
-   "source": "Gamtos tyrimai",
-   "date": "2026-12-16",
-   "lane": "animals"
   }
  ],
  "found_india": [
@@ -2581,11 +2581,11 @@
    "lane": "animals"
   },
   {
-   "title": "The joy of singing: how pop-up choirs and flash jams are bringing Indians together in 2026",
-   "url": "https://www.thehindu.com/entertainment/music/joy-of-singing-2026-pop-up-choirs-flash-jams-bringing-indians-together/article71844114.ece",
-   "dek": "Organisers insist that no musical background or training is required, only a willingness and enthusiasm to sing",
+   "title": "Why extreme heat hits India’s women harder",
+   "url": "https://www.thehindu.com/sci-tech/health/extreme-heat-and-womens-health/article71830325.ece",
+   "dek": "Rising temperatures are making women angrier, yet the psychological toll remains overlooked in public health",
    "source": "The Hindu Society",
-   "date": "2026-12-24",
+   "date": "2026-12-27",
    "lane": "culture"
   },
   {
