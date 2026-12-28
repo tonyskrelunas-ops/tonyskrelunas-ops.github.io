@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T18:00:12",
+ "generated": "2026-12-28T13:41:56",
  "lead": null,
  "mine": [
   {
@@ -1760,7 +1760,27 @@
    "pillar": "Author Journey",
    "dek": "As a kid, I grew up in a modest traditional Navajo home far from the city and mainly with livestock and no electricity. A lot of times we would stay at sheep camp with grandparents all summe",
    "img": "/assets/img/journal/overcoming-fear-and-limiting-beliefs/0.jpg",
-   "art": "/assets/art/baltic-oak.svg"
+   "art": "/assets/art/baltic-oak.svg",
+   "tr": {
+    "es": {
+     "href": "/es/cuando-una-aficion-aventurera-te-llama-a-vencer-el-miedo/",
+     "title": "Cuando andar en moto o cualquier afición aventurera te llama a vencer el miedo y las creencias que te limitan",
+     "dek": "De niño crecí en un hogar navajo tradicional y modesto, lejos de la ciudad, entre ganado y sin electricidad. Muchas veces nos quedábamos todo el verano en el campamento de ovejas con los abuelos, y mi primo Alex se quedaba con nosotros.",
+     "pillar": "Historias que llevo"
+    },
+    "ja": {
+     "href": "/ja/kyoufu-to-omoikomi-wo-norikoeru/",
+     "title": "バイクでも、冒険の趣味でも、それが呼ぶとき、恐れと自分を縛る思い込みを乗り越える",
+     "dek": "子どものころの私は、街から遠く離れた、質素な伝統的ナバホの家で育った。家畜に囲まれ、電気はなかった。夏じゅう祖父母のいるシープキャンプで過ごすことがよくあり、いとこのアレックスもいっしょに泊まった。",
+     "pillar": "私が運ぶ物語"
+    },
+    "lt": {
+     "href": "/lt/kai-nuotykiu-pomegis-kviecia-iveikti-baime/",
+     "title": "Kai motociklai ar bet koks nuotykių pomėgis kviečia įveikti baimę ir ribojančius įsitikinimus",
+     "dek": "Vaikystėje augau kukliuose tradiciniuose navajų namuose, toli nuo miesto, tarp gyvulių ir be elektros. Dažnai visą vasarą pagyvendavome avių stovykloje pas senelius, o su mumis likdavo ir mano pusbrolis Alexas.",
+     "pillar": "Istorijos, kurias nešu"
+    }
+   }
   },
   {
    "slug": "time-tested-tribal-tools-against-the-coronavirus",
@@ -2125,11 +2145,11 @@
  ],
  "found": [
   {
-   "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
-   "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
-   "dek": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid…",
+   "title": "Lost Rivers Buried Beneath London Are Being Brought into the Sunlight Once Again",
+   "url": "https://www.goodnewsnetwork.org/lost-rivers-buried-beneath-london-are-being-brought-into-the-sunlight-once-again/",
+   "dek": "Seeing the transformative effects of bringing back a long-buried stream to the surface of a north London neighborhood, City Hall has unveiled a plan to dig up other “lost” waterways in the…",
    "source": "Good News Network",
-   "date": "2026-12-26",
+   "date": "2026-12-28",
    "lane": "news"
   },
   {
@@ -2149,11 +2169,11 @@
    "lane": "research"
   },
   {
-   "title": "‘Pleasurable Void:’ A Film About Presence and Calm",
-   "url": "https://www.irunfar.com/pleasurable-void-film-review",
-   "dek": "The post ‘Pleasurable Void:’ A Film About Presence and Calm appeared first on iRunFar. A six-minute visual escape to Finland to appreciate slowing down and embracing the moment…",
+   "title": "Say Hello To Speed on the Trails",
+   "url": "https://www.irunfar.com/say-hello-to-speed-on-the-trails",
+   "dek": "The post Say Hello To Speed on the Trails appeared first on iRunFar. A look into the ever-increasing speed of running — on trails, roads, and the track. Say Hello To Speed on the Trails by…",
    "source": "iRunFar",
-   "date": "2026-12-25",
+   "date": "2026-12-28",
    "lane": "running"
   },
   {
@@ -2162,14 +2182,6 @@
    "dek": "Historic course records fell across the board, backyard ultras rose into relevance, and Rachel Entrekin became a household name.",
    "source": "Trail Runner",
    "date": "2026-12-23",
-   "lane": "running"
-  },
-  {
-   "title": "How one runner uses the treadmill to train for marathons, ultras and Hyrox",
-   "url": "https://runningmagazine.ca/the-scene/how-one-runner-uses-the-treadmill-to-train-for-marathons-ultras-and-hyrox/",
-   "dek": "Rina Atienza used to avoid treadmills—now she uses one to train for everything The post How one runner uses the treadmill to train for marathons, ultras and Hyrox appeared first on Canadian…",
-   "source": "Canadian Running",
-   "date": "2026-12-26",
    "lane": "running"
   },
   {
@@ -2205,11 +2217,11 @@
    "lane": "animals"
   },
   {
-   "title": "Giant dung beetles help chimpanzees regenerate rainforests",
-   "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
-   "dek": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need…",
+   "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
+   "url": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+   "dek": "Scalloped hammerhead sharks are one of the ocean’s most recognizable inhabitants, yet exactly where these flat-faced creatures roam has remained mostly a mystery. But a new study has mapped…",
    "source": "Mongabay",
-   "date": "2026-12-25",
+   "date": "2026-12-28",
    "lane": "animals"
   },
   {
@@ -2221,19 +2233,19 @@
    "lane": "culture"
   },
   {
-   "title": "A Tour Guide Spotted Patches of White Grime Spreading on the Frescoes of the Sistine Chapel, Months After Michelangelo's 'Last Judgment' Was Cleaned",
-   "url": "https://www.smithsonianmag.com/smart-news/a-tour-guide-spotted-patches-of-white-grime-spreading-on-the-frescoes-of-the-sistine-chapel-months-after-michelangleo-last-judgment-was-cleansed-180990108/",
-   "dek": "Restorers at the Vatican are working to determine if the spots were caused by the same source as the earlier buildup: sweat from tourists mixing with calcium carbonate in the walls",
+   "title": "A New Exhibition Explores How Two Colorado Kids Created a Global Pop Culture Phenomenon With \"South Park\"",
+   "url": "https://www.smithsonianmag.com/smart-news/a-new-exhibition-explores-how-two-colorado-kids-created-a-global-pop-culture-phenomenon-with-south-park-180990115/",
+   "dek": "The long-running Comedy Central series, created by Trey Parker and Matt Stone, is the focus of a new exhibition at the Colorado History Museum in Denver, which also examines the duo's other…",
    "source": "Smithsonian",
-   "date": "2026-12-23",
+   "date": "2026-12-28",
    "lane": "culture"
   },
   {
-   "title": "Gearheads Roll into Community Toy Drive in a Sleigh Built from Converted Ford Ambulance (WATCH)",
-   "url": "https://www.goodnewsnetwork.org/gearheads-roll-into-community-toy-drive-in-a-sleigh-built-from-converted-ford-ambulance-watch/",
-   "dek": "A tech company recently bought a beat-up 1990 Ford F-350 ambulance, and after the fashion of Top Gear, turned it into Santa’s sleigh then used it to collect and deliver Christmas gifts for…",
+   "title": "Eating Hard Cheeses Can be Good for Your heart, New Study Says",
+   "url": "https://www.goodnewsnetwork.org/eating-hard-cheeses-can-be-good-for-your-heart-new-study-says/",
+   "dek": "Eating moderate amounts of hard cheese is not bad for the heart after all, according to new research. To the contrary, the analysis shows it can be part of a healthy diet. Some people avoid…",
    "source": "Good News Network",
-   "date": "2026-12-25",
+   "date": "2026-12-26",
    "lane": "news"
   },
   {
@@ -2253,11 +2265,11 @@
    "lane": "research"
   },
   {
-   "title": "Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races",
-   "url": "https://www.irunfar.com/mental-grit-carbon-plate-injuries-and-recovery-after-back-to-back-races",
-   "dek": "The post Mental Grit, Carbon-Plate Injuries, and Recovery After Back-to-Back Races appeared first on iRunFar. Your questions, our coach's answers. This is our Ask the Pro monthly column…",
+   "title": "‘Pleasurable Void:’ A Film About Presence and Calm",
+   "url": "https://www.irunfar.com/pleasurable-void-film-review",
+   "dek": "The post ‘Pleasurable Void:’ A Film About Presence and Calm appeared first on iRunFar. A six-minute visual escape to Finland to appreciate slowing down and embracing the moment…",
    "source": "iRunFar",
-   "date": "2026-12-23",
+   "date": "2026-12-25",
    "lane": "running"
   },
   {
@@ -2267,6 +2279,14 @@
    "source": "Trail Runner",
    "date": "2026-12-22",
    "lane": "running"
+  },
+  {
+   "title": "The Parsley Worm: A Love-Hate Relationship",
+   "url": "https://www.hobbyfarms.com/the-parsley-worm-a-love-hate-relationship/",
+   "dek": "You may be conflicted about finding this caterpillar in your garden—whatever you do, handle the situation with care. The post The Parsley Worm: A Love-Hate Relationship appeared first on…",
+   "source": "Hobby Farms",
+   "date": "2026-12-18",
+   "lane": "land"
   }
  ],
  "found_es": [
@@ -2319,6 +2339,14 @@
    "lane": "culture"
   },
   {
+   "title": "Y los bárbaros galopan saqueando el Imperio",
+   "url": "https://www.zendalibros.com/y-los-barbaros-galopan-saqueando-el-imperio/",
+   "dek": "En el año 2023, el escritor y funcionario canario José Zoilo Hernández (Tenerife, 1977) fue galardonado con el Premio EDHASA de Narrativas Históricas, en su séptima edición, por su novela…",
+   "source": "Zenda Libros",
+   "date": "2026-12-27",
+   "lane": "culture"
+  },
+  {
    "title": "Lo que te salva es el cine",
    "url": "https://www.revistaanfibia.com/the-holiday-lo-que-te-salva-es-el-cine/",
    "dek": "Al final de esta nota hay un regalo para cinéfilos curiosos <3 Cuando se cumplieron cien años del nacimiento del cine, Susan Sontag escribió un ensayo en el que lamentaba su decadencia. Se…",
@@ -2357,14 +2385,6 @@
    "source": "Revista Anfibia",
    "date": "2026-12-22",
    "lane": "culture"
-  },
-  {
-   "title": "Rosalina Tuyuc: la firma de la paz permitió crear instituciones para combatir el racismo contra pueblos indígenas",
-   "url": "https://www.agenciaocote.com/blog/2026/12/21/entrevista-rosalina-tuyuc-acuerdos-paz/",
-   "dek": "Rosalina Tuyuc Velásquez es una lideresa indígena maya Kaqchikel, trabajadora social y defensora de los derechos humanos en Guatemala. A raíz de la detención y desaparición forzada de su…",
-   "source": "Agencia Ocote",
-   "date": "2026-12-21",
-   "lane": "news"
   }
  ],
  "found_ja": [
@@ -2385,14 +2405,6 @@
    "lane": "news"
   },
   {
-   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
-   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
-   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
-   "source": "ソトコト",
-   "date": "2026-12-08",
-   "lane": "news"
-  },
-  {
    "title": "ノーディグ農法初心者がしがちな失敗5選と対処法",
    "url": "https://agri.mynavi.jp/2026_12_25_636980/",
    "dek": "ノーディグ農法は土を耕さずに有機物で覆い、土の中の生き物の働きを生かしながら野菜を育てます。鍬や耕運機を使って耕す必要がないので体力やコストがかかりづらく、気軽に始めやすい栽培方法です。しかし従来の畑作りとは考え方や手順が異なるため、始めたばかりの人は戸惑うことも。今回は、私の過去の失敗経験から、はじめてノーディグ農法に取り組む方が失敗しやすいポイントと、その対処法を紹介します…",
@@ -2401,11 +2413,11 @@
    "lane": "land"
   },
   {
-   "title": "原宿・明治神宮・代々木公園、100年の歴史と溶け合うポップカルチャー：初沢亜利の東京探検（4）",
-   "url": "https://www.nippon.com/ja/articles/-/58897",
-   "dek": "大型再開発が相次ぐ巨大都市・東京。その足元で人々の暮らしが息づく。東京の変化と変わらぬ姿を、東京を撮り続ける写真家・初沢亜利が記録する。今回は原宿、明治神宮など代々木の森一帯を歩く。",
+   "title": "ちばてつや:『あしたのジョー』で昭和を熱狂させた「マンガ界の太陽」",
+   "url": "https://www.nippon.com/ja/articles/-/59069",
+   "dek": "数々のスポーツ少年マンガの名作を残し、マンガ家として初の文化勲章を受章したちばてつやさん（2026年10月22日逝去）。ボクシングマンガ『あしたのジョー』の著者として知られるだけでなく、生涯、マンガ界の中心にいた重鎮だが、その足跡の大きさはまだ十分に評価されているとは言えない。ちばさんが成し遂げたものは何だったのか。",
    "source": "Nippon.com",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "lane": "culture"
   },
   {
@@ -2439,15 +2451,23 @@
    "source": "マイナビ農業",
    "date": "2026-12-24",
    "lane": "land"
+  },
+  {
+   "title": "原宿・明治神宮・代々木公園、100年の歴史と溶け合うポップカルチャー：初沢亜利の東京探検（4）",
+   "url": "https://www.nippon.com/ja/articles/-/58897",
+   "dek": "大型再開発が相次ぐ巨大都市・東京。その足元で人々の暮らしが息づく。東京の変化と変わらぬ姿を、東京を撮り続ける写真家・初沢亜利が記録する。今回は原宿、明治神宮など代々木の森一帯を歩く。",
+   "source": "Nippon.com",
+   "date": "2026-12-27",
+   "lane": "culture"
   }
  ],
  "found_lt": [
   {
-   "title": "Laiškai dr. Jonui Basanavičiui dėl jo išvykimo iš Lomo ir Varnos",
-   "url": "https://mokslolietuva.lt/2026/12/laiskai-dr-jonui-basanaviciui-del-jo-isvykimo-is-lomo-ir-varnos/",
-   "dek": "Klausimas, kaip Lomo visuomenė ir vietos inteligentija reagavo į dr. Jono Basanavičiaus išvykimą iš miesto, iki šiol daugiausia liko už …",
+   "title": "Naujame „Gaia“ teleskopo duomenų rinkinyje – tūkstančiai naujų potencialių planetų už Saulės sistemos ribų",
+   "url": "https://mokslolietuva.lt/2026/12/naujame-gaia-teleskopo-duomenu-rinkinyje-tukstanciai-nauju-potencialiu-planetu-uz-saules-sistemos-ribu/",
+   "dek": "Kasmet astronomai, naudodamiesi kosminėmis observatorijomis, atranda šimtus egzoplanetų – planetų, esančių už mūsų Saulės sistemos ribų. Tačiau 2026 m. gruodį …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "lane": "research"
   },
   {
@@ -2459,9 +2479,9 @@
    "lane": "animals"
   },
   {
-   "title": "Tarpušvenčio maršrutas: Lukas Pilkauskas, Tom Jones dainos ir Prisukamas Abrikosas (renginiai gruodžio 28–31 d.)",
+   "title": "Tarpušvenčio maršrutas: Lukas Pilkauskas, Tom Jones dainos ir „Prisukamas abrikosas“ (renginiai gruodžio 28–31 d.)",
    "url": "https://kaunaspilnas.lt/tarpusvencio-marsrutas-lukas-pilkauskas-tom-jones-dainos-ir-prisukamas-abrikosas-renginiai-gruodzio-28-31-d/",
-   "dek": "PIRMADIENIS, 12 28 🎬 Filmas „Džozefina“, 18:10Kauno kino centras „Romuva“, Laisvės al. 54 Sandanso kino festivalyje Didžiuoju žiuri prizu ir žiūrovų apdovanojimu įvertinta režisierės Beth…",
+   "dek": "PIRMADIENIS, 12 28 🗣️ Diskusija „Nepagražinta“, 18:00Kultūros baras „Godo“, Laisvės al. 89 Metų pabaigos pokalbyje kalbės patys „Gražinkime Kauną“ gidai Paulius Damašauskas ir Jonas…",
    "source": "Kaunas pilnas kultūros",
    "date": "2026-12-27",
    "lane": "culture"
@@ -2475,11 +2495,11 @@
    "lane": "culture"
   },
   {
-   "title": "Putinas atskleidė, kaip sutiks Naujuosius metus",
-   "url": "https://www.15min.lt/naujiena/aktualu/pasaulis/putinas-atskleide-kaip-sutiks-naujuosius-metus-57-2837008?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Kremliaus vadovas, Vladimiras Putinas atskleidė , kur, su kuo ir pagal kokį scenarijų jis planuoja praleisti Naujųjų metų išvakares. Apie tai jis kalbėjo interviu su Paveliu Zarubinu…",
+   "title": "NATO naikintuvai triskart kilo atpažinti Rusijos orlaivių",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/nato-naikintuvai-triskart-kilo-atpazinti-rusijos-orlaiviu-56-2837554?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "NATO oro gynybos misiją Baltijos šalyse vykdantys naikintuvai praėjusią savaitę tris kartus kilo atpažinti ir palydėti skrydžio taisykles pažeidusių Rusijos orlaivių, pirmadienį pranešė…",
    "source": "15min Kultūra",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "lane": "culture"
   },
   {
@@ -2491,11 +2511,11 @@
    "lane": "culture"
   },
   {
-   "title": "Klaipėdos universitetas žengia į 2027-uosius: miestelio plėtra, naujos studijos ir auganti bendruomenė",
-   "url": "https://mokslolietuva.lt/2026/12/klaipedos-universitetas-zengia-i-2027-uosius-miestelio-pletra-naujos-studijos-ir-auganti-bendruomene/",
-   "dek": "Augantis studentų skaičius, tarptautiniai mokslo renginiai ir Universiteto miestelio plėtra – tokiais pokyčiais Klaipėdos universitetas pasitinka 2027-uosius. Tačiau už kiekvieno …",
+   "title": "Nykstantys bebrai galėjo prisidėti prie suomių ir vengrų kalbų prokalbės plitimo",
+   "url": "https://mokslolietuva.lt/2026/12/nykstantys-bebrai-galejo-prisideti-prie-suomiu-ir-vengru-kalbu-prokalbes-plitimo/",
+   "dek": "Maždaug prieš 4 200 metų klimatinis reiškinys, vadinamas „4,2 tūkst. metų įvykiu“ (angl. *4.2 ka event*), pakeitė kraštovaizdžius ir kultūras …",
    "source": "Mokslo Lietuva",
-   "date": "2026-12-24",
+   "date": "2026-12-28",
    "lane": "research"
   },
   {
@@ -2523,29 +2543,29 @@
    "lane": "culture"
   },
   {
+   "title": "LRT vadovė kreipimąsi į VTEK vertina kaip spaudimo priemonę trauktis",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/lrt-vadove-kreipimasi-i-vtek-vertina-kaip-spaudimo-priemone-trauktis-56-2837538?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "LRT tarybos pirmininkui Mindaugui Jurkynui kreipusis į Vyriausiąją tarnybinės etikos komisiją (VTEK) prašant įvertinti transliuotojo vadovės Monikos Garbačiauskaitės-Budrienės galimus…",
+   "source": "15min Kultūra",
+   "date": "2026-12-28",
+   "lane": "culture"
+  },
+  {
    "title": "Gitenis Umbrasas gaivina Lukiškių memorialo klausimą: ko laukiam – kitos okupacijos?",
    "url": "https://www.lrt.lt/naujienos/kultura/12/3152249/gitenis-umbrasas-gaivina-lukiskiu-memorialo-klausima-ko-laukiam-kitos-okupacijos",
    "dek": "Jaunystėje – maištininkas, apkeliavęs visą Sovietų Sąjungą, savo kailiu patyręs baudžiamosios medicinos metodus, šiandien menininkas Gitenis Umbrasas maištininko įgūdžius pasitelkia…",
    "source": "LRT Kultūra",
    "date": "2026-12-27",
    "lane": "culture"
-  },
-  {
-   "title": "„Šnipai“ po Kalėdų eglute: ką apie mus gali sužinoti išmaniosios dovanos?",
-   "url": "https://mokslolietuva.lt/2026/12/snipai-po-kaledu-eglute-ka-apie-mus-gali-suzinoti-ismaniosios-dovanos/",
-   "dek": "Robotas dulkių siurblys, išmanusis laikrodis ar su vaiku gebantis kalbėtis pliušinis meškiukas – po Kalėdų eglute vis dažniau atsiduria dovanos, …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-23",
-   "lane": "research"
   }
  ],
  "found_india": [
   {
-   "title": "When Chikungunya Made Weaving Painful, This TN Weaver Built a Loom You Can Operate With Just One Leg",
-   "url": "https://thebetterindia.com/culture/tiruppur-weaver-karappan-one-leg-handloom-12940046",
-   "dek": "Picture sitting at a handloom and trying to weave a saree. Your hands must work in coordination with your feet, moving in a rhythm that turns hundreds of threads into fabric. Now imagine…",
+   "title": "He Had No Money or Coach to Learn Chess. Now, He Is Helping 10,000 Children Play the Game",
+   "url": "https://thebetterindia.com/changemakers/chandrajeet-rajawat-udaipur-kingdom-of-chess-12943160",
+   "dek": "There was a time when Chandrajeet Singh Rajawat did not know where the next leg of his chess journey would take him, or how he would pay for it. He had a board to get to, and little else…",
    "source": "The Better India",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "lane": "news"
   },
   {
@@ -2557,11 +2577,11 @@
    "lane": "news"
   },
   {
-   "title": "From brisk walking to strength training, which exercises are most effective for healthy weight loss",
-   "url": "https://www.hindustantimes.com/lifestyle/health/from-brisk-walking-to-strength-training-which-exercises-are-most-effective-for-healthy-weight-loss-101798280704979.html",
-   "dek": "From burning calories to building muscle, here’s how different workouts can support your weight loss journey.",
+   "title": "From poor circulation to thyroid problems: What could be behind constantly cold hands and feet",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-poor-circulation-to-thyroid-problems-what-could-be-behind-constantly-cold-hands-and-feet-101798457645486.html",
+   "dek": "Cold hands and feet are common in winter, but persistent coldness may signal an underlying health issue. Know when to seek medical advice.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-26",
+   "date": "2026-12-28",
    "lane": "running"
   },
   {
@@ -2597,11 +2617,11 @@
    "lane": "culture"
   },
   {
-   "title": "How One Researcher and 15 Villages Are Protecting Himalayan King Cobras",
-   "url": "https://thebetterindia.com/wildlife/king-cobra-conservation-kumaon-jignasu-dolia-wwf-india-12940942",
-   "dek": "On December 16 last year, a man working in the bushes in Assam's Kamrup Rural district closed his hand around what he took for an ordinary snake. He was bitten on the palm without realising…",
+   "title": "Before You Plan Your Best Year Yet, How Is Your Mental Health Doing?",
+   "url": "https://thebetterindia.com/health-care/mental-health-checklist-new-year-2027-psychologist-tips-12944121",
+   "dek": "The countdown to 2027 comes with a familiar ritual. We make lists of everything we want to change: the weight we want to lose, the money we want to save, the job we want to land, the…",
    "source": "The Better India",
-   "date": "2026-12-26",
+   "date": "2026-12-28",
    "lane": "news"
   },
   {
@@ -2615,19 +2635,19 @@
  ],
  "found_tibet": [
   {
-   "title": "China’s so-called poverty alleviation measures in Tibet based on forced labour transfer",
-   "url": "https://www.tibetanreview.net/chinas-so-called-poverty-alleviation-measures-in-tibet-based-on-forced-labour-transfer/",
-   "dek": "(TibetanReview.net, Dec22’26) – China claims that more than 60 years of sustained development had profoundly transformed Tibet’s economy and society, according to an article published Dec…",
+   "title": "Homegrown AI ethnic minority language models touted for China to offset foreign models, bolster border security",
+   "url": "https://www.tibetanreview.net/homegrown-ai-ethnic-minority-language-models-touted-for-china-to-offset-foreign-models-bolster-border-security/",
+   "dek": "(TibetanReview.net, Dec27’26) – A leading academic at China’s top military university has called on Beijing to build its own AI language models to bolster border security and counter…",
    "source": "Tibetan Review",
-   "date": "2026-12-22",
+   "date": "2026-12-27",
    "lane": "news"
   },
   {
-   "title": "His Holiness the Dalai Lama Attends Grand Inter-Monastic Winter Debate at Tashi Lhunpo",
-   "url": "https://tibet.net/his-holiness-the-dalai-lama-attends-grand-inter-monastic-winter-debate-at-tashi-lhunpo/",
-   "dek": "– Source: dalailama.com Tashi Lhunpo Monastery, Bylakuppe: Yesterday afternoon at Tashi Lhunpo Monastery a session of the Grand Inter-Monastic Winter Debate took place. Usually, this…",
+   "title": "Compliance Cell Organises Three-Day Legal Compliance Training for Tibetan Organisations in Himachal Pradesh",
+   "url": "https://tibet.net/compliance-cell-organises-three-day-legal-compliance-training-for-tibetan-organisations-in-himachal-pradesh/",
+   "dek": "Dharamshala: The Compliance Cell under the Department of Finance, Central Tibetan Administration (CTA), successfully organised the second phase of its three-day legal compliance training…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-27",
+   "date": "2026-12-28",
    "lane": "news"
   },
   {
@@ -2647,35 +2667,19 @@
    "lane": "culture"
   },
   {
-   "title": "Health Kalon Pema Tso Concludes Official Visit to Tenzingang Tibetan Settlement",
-   "url": "https://tibet.net/health-kalon-pema-tso-concludes-official-visit-to-tenzingang-tibetan-settlement/",
-   "dek": "Tenzingang: Health Kalon Pema Tso concluded her official visit to Tenzingang Tibetan Settlement on 24 December 2026, reviewing local healthcare facilities, community projects, and welfare…",
+   "title": "TIPA Artiste Trainees Successfully Complete One-Month Modern Music Training Programme in Nepal",
+   "url": "https://tibet.net/tipa-artiste-trainees-successfully-complete-one-month-modern-music-training-programme-in-nepal/",
+   "dek": "Dharamshala: With financial support from the Tibetan Institute of Performing Arts (TIPA), seven artiste trainees from the Institute, comprising four boys and three girls, successfully…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-25",
+   "date": "2026-12-28",
    "lane": "news"
   },
   {
-   "title": "A Talk by Dr. Jordan Quill",
-   "url": "https://tibetmuseum.org/exploring-tibetan-history-through-material-culture-a-talk-by-dr-jordan-quill/",
-   "dek": "The Tibet Museum organised an insightful talk by Dr. Jordan Quill titled “Tibet, Younghusband, and the British Museum … The post A Talk by Dr. Jordan Quill appeared first on Tibet Museum.",
-   "source": "Tibet Museum",
-   "date": "2026-11-27",
-   "lane": "culture"
-  },
-  {
-   "title": "Health Kalon Pema Tso Concludes Tezu Visit, Begins Official Visit at Tenzingang Tibetan Settlement",
-   "url": "https://tibet.net/health-kalon-pema-tso-concludes-tezu-visit-begins-official-visit-at-tenzingang-tibetan-settlement/",
-   "dek": "Tenzingang: On 21 December, the second day of her official visit to Tezu Dhargyaling Tibetan Settlement, Health Kalon Pema Tso commenced her engagements at 8:30 a.m. with door-to-door…",
+   "title": "His Holiness the Dalai Lama Attends Grand Inter-Monastic Winter Debate at Tashi Lhunpo",
+   "url": "https://tibet.net/his-holiness-the-dalai-lama-attends-grand-inter-monastic-winter-debate-at-tashi-lhunpo/",
+   "dek": "– Source: dalailama.com Tashi Lhunpo Monastery, Bylakuppe: Yesterday afternoon at Tashi Lhunpo Monastery a session of the Grand Inter-Monastic Winter Debate took place. Usually, this…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-24",
-   "lane": "news"
-  },
-  {
-   "title": "Public Service Commission Announces Vacancies for the Post of Deputy Secretary and Under Secretary at Central Tibetan Administration",
-   "url": "https://tibet.net/public-service-commission-announces-vacancies-for-the-post-of-deputy-secretary-and-under-secretary-at-central-tibetan-administration/",
-   "dek": "Dharamshala: The Public Service Commission announces vacancies for three Deputy Secretary positions (open only to qualified current staff of the Central Tibetan Administration) and two…",
-   "source": "Central Tibetan Administration",
-   "date": "2026-12-23",
+   "date": "2026-12-27",
    "lane": "news"
   }
  ]
