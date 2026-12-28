@@ -2,21 +2,21 @@
 
 Everything I read this morning that was worth keeping. Every one is live and shareable.
 
-**First Person: A Year of Indigenous Foodways Storytelling** — Civil Eats  
-By The Civil Eats Editors • December 22, 2026This year, Indigenous farmers, leaders, and activists told their own stories about how they are protecting their foodways and  
-<https://civileats.com/2026/12/22/first-person-a-year-of-indigenous-foodways-storytelling/>
+**Volunteering in America Surges to Highest Rate on Record According to Two-Year Study** — Good News Network  
+While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in t  
+<https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/>
 
 **Mujeres Kaqchikeles siembran pinabete para proteger los bosques y generar ingresos durante la Navidad** — Agencia Ocote · ES  
 Con ayuda de un azadón, María Consuelo Saquic abre un hoyo en la tierra, un poco más grande que el diámetro de su mano. Adentro, coloca un árbol de pinabete... The post M  
 <https://www.agenciaocote.com/blog/2026/12/23/mujeres-kaqchikeles-siembran-pinabete-para-proteger-los-bosques-y-generar-ingresos-durante-la-navidad/>
 
-**タイの奥深い森から届く、一杯のコーヒー。水を守り、森を守るカレン民族の知恵に根付いた「TOKI COFFEE」が教えてくれる、自然とともに生きること** — greenz.jp · JA  
-この記事はgreenz peopleからのギフト（寄付）で届けられています。あなたもgreenz peopleになって、すてきな記事を誰かに届けてみませんか？ ミーティング続きで疲れたとき、「コーヒーを一杯入れて、もうひと仕事がんばろう……！」というのは、私が取るリフレッシュ方法のひとつ。朝や仕事の合間など、日常でよく親しまれているコーヒ  
-<https://greenz.jp/2026/12/16/toki-coffee/>
+**「もっと大きく育てたい」が命取り！？ 慣れたころにやらかす水耕栽培「5つの失敗」** — マイナビ農業 · JA  
+「土を使わない水耕栽培なら、手軽に育てられそう」と思って始めたものの、思うように育たなかったり、根が傷んで腐ってしまう「根腐れ（ねぐされ）」に出会ったり。そんな経験はありませんか？実は、 水耕栽培を4年続けている筆者自身も、未だにうまくいかないことがあります。「もっと大きく育てたい」「もっと早く育てたい」と思うあまり、つい余計な手を加えて  
+<https://agri.mynavi.jp/2026_12_29_636170/>
 
-**Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu** — Gamtos tyrimai · LT  
-Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pas  
-<https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/>
+**Valdovų rūmai džiaugiasi šventine dovana – į muziejų sugrįžo 2 itin retos istorinės knygos** — LRT Kultūra · LT  
+Vilniaus universiteto bibliotekoje restauruotos dvi Valdovų rūmų muziejui priklausančios istorinės knygos – 1684 m. Karaliaučiuje išleistas Mikalojaus Chvalkovskio (Mikoł  
+<https://www.lrt.lt/naujienos/kultura/12/3158288/valdovu-rumai-dziaugiasi-sventine-dovana-i-muzieju-sugrizo-2-itin-retos-istorines-knygos>
 
 **Trekking with awe and respect** — Village Square · INDIA  
 Imagine walking through one of the most beautiful valleys in the Himalayas. Snow-covered peaks rise in the distance, mountain streams wind through forests and open meadow  
@@ -26,25 +26,25 @@ Imagine walking through one of the most beautiful valleys in the Himalayas. Snow
 Dharamshala: With financial support from the Tibetan Institute of Performing Arts (TIPA), seven artiste trainees from the Institute, comprising four boys and three girls,  
 <https://tibet.net/tipa-artiste-trainees-successfully-complete-one-month-modern-music-training-programme-in-nepal/>
 
-**119th Congress Closes with Bipartisan Wins for Birds and Habitat** — Audubon  
-At the National Audubon Society, we are celebrating the passage of legislation in the closing weeks of the 119th Congress that will deliver important conservation benefit  
-<https://www.audubon.org/news/119th-congress-closes-bipartisan-wins-birds-and-habitat>
+**French marathon champion passes more than 1,000 runners to win 10K** — Canadian Running  
+Breast cancer survivor Anaïs Quemener started at the back of Sunday's race in France, raising money for a cancer support centre with every runner she passed The post Fren  
+<https://runningmagazine.ca/the-scene/french-marathon-champion-passes-more-than-1000-runners-to-win-10k/>
 
-**Protegen especies, restauran ecosistemas y defienden territorios: las mujeres que marcaron la conservación en Latinoamérica en 2026** — Mongabay Latam · ES  
-Desde los arrecifes del Caribe mexicano hasta los bosques de la Amazonía y los Andes, mujeres indígenas, científicas, campesinas y defensoras ambientales protagonizaron i  
-<https://es.mongabay.com/2026/12/mujeres-protegen-biodiversidad-defienden-territorios-latinoamerica-2026/>
+**Año Nuevo 2027 en Ciudad de México: habrá una gran fiesta tropical gratuita en Reforma** — México Desconocido · ES  
+Recibe el Año Nuevo 2027 en Ciudad de México con una fiesta tropical gratuita en Reforma. Conoce los artistas, horarios y detalles. The post Año Nuevo 2027 en Ciudad de M  
+<https://www.mexicodesconocido.com.mx/ano-nuevo-2027.html>
 
-**FP農家が本気で考えた「農業版FIRE」実現戦略！ 35歳までに2500万円の資産を築く方法** — マイナビ農業 · JA  
-晴れた日には畑に出て汗を流し、雨の日には読書や映画、ゲームなどをのんびり楽しむ――。そんな「晴耕雨読」の生活に憧れて農業をしたいと考えている人もいるのではないでしょうか。 ただ、そんな理想の暮らしを実現するには「農業の技術だけでなく、お金の知識も欠かせない」というのが僕の持論です。特に物価の上昇が続く昨今、将来に向けた資産形成の重要性はま  
-<https://agri.mynavi.jp/2026_12_25_635612/>
+**「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】** — ソトコト · JA  
+2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]  
+<https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8>
 
-**Šventės tęsis muziejuose: dovanų – nemokamas lankymas ir prasmingas sulėtėjimas** — Nacionalinis muziejus · LT  
-Šį šventinį sezoną Lietuvos nacionalinis muziejus (LNM) kvies sulėtinti tempą, kurti prasmingus prisiminimus su artimaisiais ir skirti laiko ramiems apmąstymams prieš met  
-<https://lnm.lt/aktualijos/sventes-tesis-muziejuose-dovanu-nemokamas-lankymas-ir-prasmingas-suletejimas/>
+**Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu** — Gamtos tyrimai · LT  
+Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pas  
+<https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/>
 
-**From poor circulation to thyroid problems: What could be behind constantly cold hands and feet** — Hindustan Times Health · INDIA  
-Cold hands and feet are common in winter, but persistent coldness may signal an underlying health issue. Know when to seek medical advice.  
-<https://www.hindustantimes.com/lifestyle/health/from-poor-circulation-to-thyroid-problems-what-could-be-behind-constantly-cold-hands-and-feet-101798457645486.html>
+**Low energy and constant tiredness in winter may point to vitamin deficiencies: Doctors explain** — Hindustan Times Health · INDIA  
+Winter often brings changes in sleep patterns and daily activity, leaving many people feeling more tired than usual. Doctors explain possible reasons.  
+<https://www.hindustantimes.com/lifestyle/health/low-energy-and-constant-tiredness-in-winter-may-point-to-vitamin-deficiencies-doctors-explain-101798466135668.html>
 
 **The Tibet Museum Inaugurates “The Courage of the Snow Lion: Human Rights in Tibet” Temporary Exhibition on International Human Rights Day** — Tibet Museum · TIBET  
 Dharamshala, December 10, 2026 — The Tibet Museum, under the Department of Information and International Relations (DIIR) of … The post The Tibet Museum Inaugurates “The   
@@ -59,11 +59,7 @@ These sources gave nothing this morning. A feed that stays on this
 list for a few days has moved or died and wants replacing.
 
 - **en** · news · Positive News — unreachable
-- **en** · running · Canadian Running — empty
 - **en** · land · Western Horseman — unreachable
-- **es** · news · Climática — unreachable
-- **es** · animals · Servindi — empty
-- **ja** · news · ソトコト — empty
 - **lt** · news · Bernardinai — unreachable
 - **lt** · news · Kauno diena — unreachable
 - **lt** · news · — — nothing cleared the gates
