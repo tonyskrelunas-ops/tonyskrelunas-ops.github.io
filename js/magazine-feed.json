@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T19:54:05",
+ "generated": "2026-12-30T13:41:57",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "A day like that was never meant to be carried by one person, and neither is a life.",
    "img": "/assets/img/journal-1229/i-needed-some-helpers-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/necesitaba-unos-ayudantes/",
+     "title": "Necesitaba unos ayudantes",
+     "dek": "Un día así nunca estuvo pensado para que lo cargara una sola persona, y tampoco una vida.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/tetsudai-ga-hitsuyou-datta/",
+     "title": "手伝ってくれる人が必要だった",
+     "dek": "あのような一日は、もともとひとりで背負うものではなかった。人生もそうだ。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/man-reikejo-pagalbininku/",
+     "title": "Man reikėjo pagalbininkų",
+     "dek": "Tokia diena niekada nebuvo skirta vienam žmogui nešti, ir gyvenimas taip pat.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "the-runners-who-looked-ten-feet-tall",
@@ -2185,11 +2205,11 @@
  ],
  "found": [
   {
-   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-   "dek": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which…",
+   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
+   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
+   "dek": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need. Known as the Magic…",
    "source": "Good News Network",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "news"
   },
   {
@@ -2221,6 +2241,14 @@
    "url": "https://www.trailrunnermag.com/people/news/the-most-popular-trail-runner-stories-of-2026/",
    "dek": "Examining the stories that you, our readers, read the most this year, several themes emerge. The first and most obvious is an appetite for excellence, from course-record performances at the…",
    "source": "Trail Runner",
+   "date": "2026-12-29",
+   "lane": "running"
+  },
+  {
+   "title": "Marathon times are getting faster at an unprecedented rate",
+   "url": "https://runningmagazine.ca/the-scene/marathon-times-are-getting-faster-at-an-unprecedented-rate/",
+   "dek": "The depth of elite marathon times improved in 2026, but how did Canadians stack up? The post Marathon times are getting faster at an unprecedented rate appeared first on Canadian Running…",
+   "source": "Canadian Running",
    "date": "2026-12-29",
    "lane": "running"
   },
@@ -2257,11 +2285,11 @@
    "lane": "animals"
   },
   {
-   "title": "The EUDR is set to commence. Here’s what it will do.",
-   "url": "https://news.mongabay.com/podcast/2026/12/the-eudr-is-set-to-commence-heres-what-it-will-do/",
-   "dek": "After two years of delays, the highly anticipated European Union Deforestation Regulation will take effect on Dec. 30, 2026. The legislation is a “game changer” for forest protection…",
+   "title": "An Australian lizard finds allies in Indigenous rangers",
+   "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
+   "dek": "Founder’s Briefs: An occasional series where Mongabay founder Rhett Ayers Butler shares analysis, perspectives and story summaries. The great desert skink, or tjakura, is a stout orange…",
    "source": "Mongabay",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "animals"
   },
   {
@@ -2273,19 +2301,19 @@
    "lane": "culture"
   },
   {
-   "title": "Anthropic's A.I. Found 270 Potential Biological 'Discoveries.' Now, the Company Will Pay Scientists Up to $100 Million to Test Them",
-   "url": "https://www.smithsonianmag.com/smart-news/anthropics-ai-found-270-potential-biological-discoveries-now-the-company-will-pay-scientists-up-to-100-million-to-test-them-180990114/",
-   "dek": "The newly released Claude Conjectures catalog contains ideas about everything from sharks' sense of smell to unusual antibodies in hippos. But some researchers are wary of letting Anthropic…",
+   "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
+   "url": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
+   "dek": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous…",
    "source": "Smithsonian",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "culture"
   },
   {
-   "title": "Volunteering in America Surges to Highest Rate on Record According to Two-Year Study",
-   "url": "https://www.goodnewsnetwork.org/2025-saw-more-americans-than-ever-recorded-formally-volunteer-1-in-3/",
-   "dek": "While compiling a 2-year survey, researchers found that 83.8 million Americans volunteered through an organization in 2025—the strongest year for formal volunteering in the country’s…",
+   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
+   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
+   "dek": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which…",
    "source": "Good News Network",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "lane": "news"
   },
   {
@@ -2319,14 +2347,6 @@
    "source": "Trail Runner",
    "date": "2026-12-23",
    "lane": "running"
-  },
-  {
-   "title": "The Parsley Worm: A Love-Hate Relationship",
-   "url": "https://www.hobbyfarms.com/the-parsley-worm-a-love-hate-relationship/",
-   "dek": "You may be conflicted about finding this caterpillar in your garden—whatever you do, handle the situation with care. The post The Parsley Worm: A Love-Hate Relationship appeared first on…",
-   "source": "Hobby Farms",
-   "date": "2026-12-18",
-   "lane": "land"
   }
  ],
  "found_es": [
@@ -2339,9 +2359,9 @@
    "lane": "news"
   },
   {
-   "title": "Rescatan dos tortugas silvestres abandonadas en un parque de Tacna, los ejemplares serán trasladados a un centro especializado",
-   "url": "https://inforegion.pe/rescatan-dos-tortugas-silvestres-abandonadas-en-un-parque-de-tacna-los-ejemplares-seran-trasladados-a-un-centro-especializado/",
-   "dek": "Dos tortugas silvestres que permanecían en condiciones inadecuadas fueron rescat... La entrada Rescatan dos tortugas silvestres abandonadas en un parque de Tacna, los ejemplares serán…",
+   "title": "VRAEM: Puente Sivia–Pichari de más de S/ 375 millones queda sin priorización tras votación dividida en el Consejo Regional de Ayacucho",
+   "url": "https://inforegion.pe/puente-sivia-pichari-de-mas-de-s-375-millones-queda-sin-priorizacion-tras-votacion-dividida-en-el-consejo-regional-de-ayacucho/",
+   "dek": "El proyecto incluye la construcción del puente y sus accesos, con el propósito d... La entrada VRAEM: Puente Sivia–Pichari de más de S/ 375 millones queda sin priorización tras votación…",
    "source": "Inforegión",
    "date": "2026-12-29",
    "lane": "news"
@@ -2355,9 +2375,9 @@
    "lane": "land"
   },
   {
-   "title": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
-   "url": "https://www.agronegocios.co/agricultura/arroceros-deberan-registrar-su-intencion-de-siembra-para-2027-a-traves-de-un-app-del-ica-4555919",
-   "dek": "La convocatoria hace parte de las acciones con las que el Gobierno Nacional y la cartera agropecuaria buscan enfrentar los retos del sector arrocero",
+   "title": "El Vaticano presentó a Max, el cachorro que hará parte de la familia pontificia",
+   "url": "https://www.agronegocios.co/mascotas/el-vaticano-presento-a-max-el-cachorro-chow-chow-que-hara-parte-de-la-familia-pontificia-4556009",
+   "dek": "El perro de seis meses fue entregado como regalo al papa León XIV por un donante anónimo. Su llegada ocurrió antes del viaje del pontífice a Perú",
    "source": "Agronegocios",
    "date": "2026-12-29",
    "lane": "land"
@@ -2379,19 +2399,11 @@
    "lane": "culture"
   },
   {
-   "title": "Gimferrer, adolescente simultáneo",
-   "url": "https://www.jotdown.es/2026/12/gimferrer-adolescente-simultaneo/",
-   "dek": "Qué disfrute el documental Pere Gimferrer. Retrato de un artista adolescente. Me encontré con su nombre por primera vez en una columna de Blanca Andreu en Diario 16. Allí, a santo de no sé…",
+   "title": "Tradiciones rancias (I): el Concierto de Año Nuevo de Viena",
+   "url": "https://www.jotdown.es/2026/12/tradiciones-rancias-i-el-concierto-de-ano-nuevo-de-viena/",
+   "dek": "Hay pocas cosas más satisfactorias para un europeo de cierta posición social que empezar el año haciendo exactamente lo mismo que el anterior. La incertidumbre es para los pobres, los…",
    "source": "Jot Down",
-   "date": "2026-12-29",
-   "lane": "culture"
-  },
-  {
-   "title": "Gabi Martínez: “Cada vez parece más difícil que personas de ámbitos diferentes defiendan una causa común”",
-   "url": "https://www.zendalibros.com/gabi-martinez-cada-vez-parece-mas-dificil-que-personas-de-ambitos-diferentes-defiendan-una-causa-comun/",
-   "dek": "El escritor y periodista Gabi Martínez abandona momentáneamente la liternatura, género bajo el que lleva tiempo enmarcando su trabajo, para entregar a los lectores una novela que, además de…",
-   "source": "Zenda Libros",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "lane": "culture"
   },
   {
@@ -2411,9 +2423,9 @@
    "lane": "news"
   },
   {
-   "title": "Parque Nacional Tingo María: guardaparques vigilan a los pichones de guácharos que se preparan para sus primeros vuelos en la Cueva de las Lechuzas",
-   "url": "https://inforegion.pe/parque-nacional-tingo-maria-guardaparques-vigilan-a-los-pichones-de-guacharos-que-se-preparan-para-sus-primeros-vuelos-en-la-cueva-de-las-lechuzas/",
-   "dek": "El Parque Nacional Tingo María intensifica las labores de monitoreo y protección... La entrada Parque Nacional Tingo María: guardaparques vigilan a los pichones de guácharos que se preparan…",
+   "title": "Rescatan dos tortugas silvestres abandonadas en un parque de Tacna, los ejemplares serán trasladados a un centro especializado",
+   "url": "https://inforegion.pe/rescatan-dos-tortugas-silvestres-abandonadas-en-un-parque-de-tacna-los-ejemplares-seran-trasladados-a-un-centro-especializado/",
+   "dek": "Dos tortugas silvestres que permanecían en condiciones inadecuadas fueron rescat... La entrada Rescatan dos tortugas silvestres abandonadas en un parque de Tacna, los ejemplares serán…",
    "source": "Inforegión",
    "date": "2026-12-29",
    "lane": "news"
@@ -2424,6 +2436,14 @@
    "dek": "Sin multitudes, aquí la naturaleza gobierna. Se trata de un área natural protegida hoy llamada isla Jacques Cousteau en honor al oceanógrafo y explorador francés que dedicó muchos años de…",
    "source": "México Desconocido",
    "date": "2026-12-23",
+   "lane": "land"
+  },
+  {
+   "title": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
+   "url": "https://www.agronegocios.co/agricultura/arroceros-deberan-registrar-su-intencion-de-siembra-para-2027-a-traves-de-un-app-del-ica-4555919",
+   "dek": "La convocatoria hace parte de las acciones con las que el Gobierno Nacional y la cartera agropecuaria buscan enfrentar los retos del sector arrocero",
+   "source": "Agronegocios",
+   "date": "2026-12-29",
    "lane": "land"
   }
  ],
@@ -2445,6 +2465,14 @@
    "lane": "news"
   },
   {
+   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
+   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
+   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
+   "source": "ソトコト",
+   "date": "2026-12-08",
+   "lane": "news"
+  },
+  {
    "title": "「もっと大きく育てたい」が命取り！？ 慣れたころにやらかす水耕栽培「5つの失敗」",
    "url": "https://agri.mynavi.jp/2026_12_29_636170/",
    "dek": "「土を使わない水耕栽培なら、手軽に育てられそう」と思って始めたものの、思うように育たなかったり、根が傷んで腐ってしまう「根腐れ（ねぐされ）」に出会ったり。そんな経験はありませんか？実は、 水耕栽培を4年続けている筆者自身も、未だにうまくいかないことがあります。「もっと大きく育てたい」「もっと早く育てたい」と思うあまり、つい余計な手を加えてしまうのです。この記事では、そんな私が実…",
@@ -2453,11 +2481,11 @@
    "lane": "land"
   },
   {
-   "title": "沖縄の世界遺産「首里城」正殿へ：どこが変わった？“琉球レッド”の建築美【首里城公園ガイド】",
-   "url": "https://www.nippon.com/ja/articles/-/59532",
-   "dek": "首里城公園（那覇市）のメインスポット「首里城正殿」が11月に復活。再建を機に、琉球王国黄金期の姿に近づいた。宮殿や櫓門（やぐらもん）、エキゾチックな意匠など、国際的観光地の見どころをガイドする。",
+   "title": "追悼：2026年に亡くなった著名人",
+   "url": "https://www.nippon.com/ja/articles/-/55387",
+   "dek": "コンビニのある生活の礎をつくった鈴木敏文さん、読み始めたらやめられないミステリーで世界を寝不足にさせた東野圭吾さん、憲政史上初めて親子2代で政権を担った福田康夫さん…2026年にこの世を去った人々を振り返る。（一部敬称略）",
    "source": "Nippon.com",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "culture"
   },
   {
@@ -2491,25 +2519,9 @@
    "source": "マイナビ農業",
    "date": "2026-12-25",
    "lane": "land"
-  },
-  {
-   "title": "ちばてつや:『あしたのジョー』で昭和を熱狂させた「マンガ界の太陽」",
-   "url": "https://www.nippon.com/ja/articles/-/59069",
-   "dek": "数々のスポーツ少年マンガの名作を残し、マンガ家として初の文化勲章を受章したちばてつやさん（2026年10月22日逝去）。ボクシングマンガ『あしたのジョー』の著者として知られるだけでなく、生涯、マンガ界の中心にいた重鎮だが、その足跡の大きさはまだ十分に評価されているとは言えない。ちばさんが成し遂げたものは何だったのか。",
-   "source": "Nippon.com",
-   "date": "2026-12-28",
-   "lane": "culture"
   }
  ],
  "found_lt": [
-  {
-   "title": "Išleista išskirtinė monografija „Kurtuvėnai“: 642 puslapiuose – 16 autorių tyrimai",
-   "url": "https://mokslolietuva.lt/2026/12/isleista-isskirtine-monografija-kurtuvenai-642-puslapiuose-16-autoriu-tyrimai/",
-   "dek": "Šiaulių rajono savivaldybės Vytauto Vitkausko viešoji biblioteka pristato išskirtinę naujieną istorijos ir kultūros paveldo mylėtojams – išleista 642 puslapių kolektyvinė …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-29",
-   "lane": "research"
-  },
   {
    "title": "Nacionalinis gamtos atkūrimo planas – svarbus sprendimas Lietuvos gamtai",
    "url": "https://gamtostyrimai.lt/nacionalinis-gamtos-atkurimo-planas-svarbus-sprendimas-lietuvos-gamtai/",
@@ -2519,11 +2531,11 @@
    "lane": "animals"
   },
   {
-   "title": "Kino istorija su Kauno adresu: sveiki, pone Starevičiau!",
-   "url": "https://kaunaspilnas.lt/kino-istorija-su-kauno-adresu-sveiki-pone-stareviciau/",
-   "dek": "Įsimylėti, pavydėti, kariauti ir kerštauti galima net turint šešias kojas. Daugiau nei prieš šimtmetį Vladislovo Starevičiaus filmų vabzdžiai ekrane gyveno tokį įtikinamą gyvenimą, kad…",
+   "title": "10 rašytojų, 10 likimų: muziejus kviečia į kelionę po literatūrinių debiutų užkulisius",
+   "url": "https://kaunaspilnas.lt/10-rasytoju-10-likimu-muziejus-kviecia-i-kelione-po-literaturiniu-debiutu-uzkulisius/",
+   "dek": "Jau daugybę metų Lietuvos rašytojų sąjungos leidykla padeda debiutuojantiems rašytojams žengti pirmą žingsnį į literatūrą – konkurso laimėtojų kūrinius išleidžia „Pirmosios knygos“…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "lane": "culture"
   },
   {
@@ -2535,28 +2547,12 @@
    "lane": "culture"
   },
   {
-   "title": "Kokių orų laukti sutinkant Naujuosius metus",
-   "url": "https://www.15min.lt/naujiena/aktualu/orai/kokiu-oru-laukti-sutinkant-naujuosius-metus-60-2838618?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "\"Panašu, kad ir Naujųjų sutikimas šiemet nebus žiemiškas. Susiplanavusiems karštus kubilus po atviru dangumi nuotaiką gali gadinti krentantys lietaus lašai, nes kaip tik per Lietuvą slinks…",
-   "source": "15min Kultūra",
-   "date": "2026-12-29",
-   "lane": "culture"
-  },
-  {
-   "title": "Dmitrijus Gluščevskis. „Kopa. Trečia dalis“ – pagaliau gera",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3158194/dmitrijus-gluscevskis-kopa-trecia-dalis-pagaliau-gera",
-   "dek": "Apie dvi pirmąsias Deniso Villeneuve`o „Kopos“ dalis esu rašęs maždaug tą patį: mastelis užburia, filosofija antrarūšė, dramaturgija kelia žiovulį. Būčiau ramia širdimi parašęs ir…",
+   "title": "Kai spausdinta knyga – nebeįskaitoma: virš 600 bibliotekų padeda atrasti garsines knygas",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3160070/kai-spausdinta-knyga-nebeiskaitoma-virs-600-biblioteku-padeda-atrasti-garsines-knygas",
+   "dek": "Virtualia biblioteka ELVIS naudojasi daugiau nei 4 000 vyresnio amžiaus skaitytojų. Dėl su amžiumi atsirandančių sveikatos pokyčių šiems žmonėms teko atsisveikinti su spausdintomis…",
    "source": "LRT Kultūra",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "culture"
-  },
-  {
-   "title": "Jūrinė vaizduotė, aplenkusi jūrininkystę: istorikai tirs, kaip Baltija tapo lietuvių kultūros dalimi",
-   "url": "https://mokslolietuva.lt/2026/12/43081/",
-   "dek": "Klaipėdos universiteto (KU) Baltijos regiono istorijos ir archeologijos instituto (BRIAI) mokslininkai pradeda Lietuvos mokslo tarybos finansuojamą projektą, kuriame tirs, kaip …",
-   "source": "Mokslo Lietuva",
-   "date": "2026-12-28",
-   "lane": "research"
   },
   {
    "title": "Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu",
@@ -2567,11 +2563,11 @@
    "lane": "animals"
   },
   {
-   "title": "Tarpušvenčio maršrutas: Lukas Pilkauskas, Tom Jones dainos ir „Prisukamas abrikosas“ (renginiai gruodžio 28–31 d.)",
-   "url": "https://kaunaspilnas.lt/tarpusvencio-marsrutas-lukas-pilkauskas-tom-jones-dainos-ir-prisukamas-abrikosas-renginiai-gruodzio-28-31-d/",
-   "dek": "PIRMADIENIS, 12 28 🗣️ Diskusija „Nepagražinta“, 18:00Kultūros baras „Godo“, Laisvės al. 89 Metų pabaigos pokalbyje kalbės patys „Gražinkime Kauną“ gidai Paulius Damašauskas ir Jonas…",
+   "title": "2027-uosius kine pradės visų laikų brangiausias filmas lietuvių kalba – „Barakuda“",
+   "url": "https://kaunaspilnas.lt/2027-uosius-kine-prades-visu-laiku-brangiausias-filmas-lietuviu-kalba-barakuda/",
+   "dek": "Iš naujo pastatyti kadaise susprogdintus restoranus, aprengti ir nugrimuoti šimtą žmonių siautulingam vakarėliui ar įsigyti Elvio Preslio muzikos teises – kino kūrėjų sprendimai…",
    "source": "Kaunas pilnas kultūros",
-   "date": "2026-12-27",
+   "date": "2026-12-30",
    "lane": "culture"
   },
   {
@@ -2583,9 +2579,9 @@
    "lane": "culture"
   },
   {
-   "title": "Nuo kibernetikos iki biologijos – menininko Mindaugo Gapševičiaus eksperimentai",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3144226/nuo-kibernetikos-iki-biologijos-menininko-mindaugo-gapseviciaus-eksperimentai",
-   "dek": "Dar praėjusio amžiaus pabaigoje interneto galimybes kūryboje pradėjęs tyrinėti menininkas Mindaugas Gapševičius ilgainiui susidomėjo visai kitu lauku – biologija. Šiandien savo kūryboje jis…",
+   "title": "Dmitrijus Gluščevskis. „Kopa. Trečia dalis“ – pagaliau gera",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3158194/dmitrijus-gluscevskis-kopa-trecia-dalis-pagaliau-gera",
+   "dek": "Apie dvi pirmąsias Deniso Villeneuve`o „Kopos“ dalis esu rašęs maždaug tą patį: mastelis užburia, filosofija antrarūšė, dramaturgija kelia žiovulį. Būčiau ramia širdimi parašęs ir…",
    "source": "LRT Kultūra",
    "date": "2026-12-29",
    "lane": "culture"
@@ -2597,15 +2593,39 @@
    "source": "Gamtos tyrimai",
    "date": "2026-12-16",
    "lane": "animals"
+  },
+  {
+   "title": "Kino istorija su Kauno adresu: sveiki, pone Starevičiau!",
+   "url": "https://kaunaspilnas.lt/kino-istorija-su-kauno-adresu-sveiki-pone-stareviciau/",
+   "dek": "Įsimylėti, pavydėti, kariauti ir kerštauti galima net turint šešias kojas. Daugiau nei prieš šimtmetį Vladislovo Starevičiaus filmų vabzdžiai ekrane gyveno tokį įtikinamą gyvenimą, kad…",
+   "source": "Kaunas pilnas kultūros",
+   "date": "2026-12-28",
+   "lane": "culture"
+  },
+  {
+   "title": "Kai muziejus tampa kūrybos laboratorija: kuo 2026-aisiais gyveno „Kūrybatorija“?",
+   "url": "https://lnm.lt/aktualijos/kai-muziejus-tampa-kurybos-laboratorija-kuo-2026-aisiais-gyveno-kurybatorija/",
+   "dek": "Ką muziejus gali pasiūlyti ne tik savo lankytojams, bet ir tiems, kurie kuria jo turinį? Kaip profesionalų kūrybos procesas gali tapti prasminga patirtimi vietos bendruomenei? Į šiuos…",
+   "source": "Nacionalinis muziejus",
+   "date": "2026-12-11",
+   "lane": "culture"
+  },
+  {
+   "title": "Nuo kibernetikos iki biologijos – menininko Mindaugo Gapševičiaus eksperimentai",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3144226/nuo-kibernetikos-iki-biologijos-menininko-mindaugo-gapseviciaus-eksperimentai",
+   "dek": "Dar praėjusio amžiaus pabaigoje interneto galimybes kūryboje pradėjęs tyrinėti menininkas Mindaugas Gapševičius ilgainiui susidomėjo visai kitu lauku – biologija. Šiandien savo kūryboje jis…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-29",
+   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "How One Story About a Crumbling School Opened Doors to Turn 1000 More Schools Into Spaces Kids Love",
-   "url": "https://thebetterindia.com/impact/zero-gravity-school-transformation-the-better-india-impact-12956248",
-   "dek": "A District Magistrate in Bihar and several IAS officers were among those who reached out to Maitreyi Jichkar after The Better India published a story about a crumbling government school in…",
+   "title": "How to Grow Anjeer at Home in Pots & Gardens",
+   "url": "https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312",
+   "dek": "Cut open a ripe fig, and you will find something unlike most other fruits. Its soft, reddish flesh is dotted with tiny crunchy seeds, while the thin skin gives way to a naturally sweet…",
    "source": "The Better India",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "news"
   },
   {
@@ -2617,11 +2637,11 @@
    "lane": "news"
   },
   {
-   "title": "Gynaecologist explains health risks associated with air pollution exposure during pregnancy, shares steps to take to stay safe",
-   "url": "https://www.hindustantimes.com/lifestyle/health/gynaecologist-explains-health-risks-associated-with-air-pollution-exposure-during-pregnancy-shares-steps-to-take-to-stay-safe-101798534922972.html",
-   "dek": "Pollutants like PM2.5 can travel into the lungs and enter the bloodstream, and even put pregnancy at risk, cautions Dr Seema Sharma.",
+   "title": "Cardiac surgeon shares 5 heart health priorities for 2027: From monitoring to preventive measures",
+   "url": "https://www.hindustantimes.com/lifestyle/health/cardiac-surgeon-shares-5-heart-health-priorities-for-2027-from-monitoring-to-preventive-measures-101798617809669.html",
+   "dek": "Reducing cardiovascular risk requires regular health monitoring, awareness of possible symptoms and sustained lifestyle improvements, shares Dr Bana.",
    "source": "Hindustan Times Health",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "running"
   },
   {
@@ -2641,11 +2661,11 @@
    "lane": "animals"
   },
   {
-   "title": "This Deepavali, choose to gift something sweet and sustainable",
-   "url": "https://www.thehindu.com/society/this-deepavali-choose-to-gift-something-sweet-and-sustainable/article70146806.ece",
-   "dek": "The festive season is upon us. It is time to order gifts for our loved ones. Gifting can also be about thoughtful choices. By going in for healthy, sustainable options, you can do your bit…",
+   "title": "Auntie Glad: From grassroots to the masses",
+   "url": "https://www.thehindu.com/children/auntie-glad-from-grassroots-to-the-masses/article71685895.ece",
+   "dek": "From education and health to legal support and community life, she was a major voice who fought for the rights of Aborigines in Australia",
    "source": "The Hindu Society",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "culture"
   },
   {
@@ -2657,11 +2677,11 @@
    "lane": "culture"
   },
   {
-   "title": "He Had No Money or Coach to Learn Chess. Now, He Is Helping 10,000 Children Play the Game",
-   "url": "https://thebetterindia.com/changemakers/chandrajeet-rajawat-udaipur-kingdom-of-chess-12943160",
-   "dek": "There was a time when Chandrajeet Singh Rajawat did not know where the next leg of his chess journey would take him, or how he would pay for it. He had a board to get to, and little else…",
+   "title": "Forest-Fresh Greens, Wild Mushroom Curries & Millet Rotis: A Food Lover’s Guide to Jharkhand",
+   "url": "https://thebetterindia.com/food/jharkhand-indigenous-foods-koinaar-mandua-rugra-12964850",
+   "dek": "In Jharkhand, tender Koinaar leaves are cooked with garlic and chillies, mandua (finger millet) is ground into flour for rotis and steamed dishes, and Rugra, a wild mushroom prized during…",
    "source": "The Better India",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "lane": "news"
   },
   {
@@ -2691,11 +2711,11 @@
    "lane": "news"
   },
   {
-   "title": "Compliance Cell Organises Three-Day Legal Compliance Training for Tibetan Organisations in Himachal Pradesh",
-   "url": "https://tibet.net/compliance-cell-organises-three-day-legal-compliance-training-for-tibetan-organisations-in-himachal-pradesh/",
-   "dek": "Dharamshala: The Compliance Cell under the Department of Finance, Central Tibetan Administration (CTA), successfully organised the second phase of its three-day legal compliance training…",
+   "title": "Tibetan Community in South Korea Hosts 5th Peace Seminar to Mark 37th Anniversary of His Holiness the Dalai Lama’s Nobel Peace Prize",
+   "url": "https://tibet.net/tibetan-community-in-south-korea-hosts-5th-peace-seminar-to-mark-37th-anniversary-of-his-holiness-the-dalai-lamas-nobel-peace-prize/",
+   "dek": "South Korea: The Tibetan community in South Korea under the jurisdiction of the Office of Tibet, Japan, organised the 5th Peace Seminar on 26 December 2026 to commemorate the 37th…",
    "source": "Central Tibetan Administration",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "lane": "news"
   },
   {
@@ -2715,9 +2735,9 @@
    "lane": "culture"
   },
   {
-   "title": "TIPA Artiste Trainees Successfully Complete One-Month Modern Music Training Programme in Nepal",
-   "url": "https://tibet.net/tipa-artiste-trainees-successfully-complete-one-month-modern-music-training-programme-in-nepal/",
-   "dek": "Dharamshala: With financial support from the Tibetan Institute of Performing Arts (TIPA), seven artiste trainees from the Institute, comprising four boys and three girls, successfully…",
+   "title": "Compliance Cell Organises Three-Day Legal Compliance Training for Tibetan Organisations in Himachal Pradesh",
+   "url": "https://tibet.net/compliance-cell-organises-three-day-legal-compliance-training-for-tibetan-organisations-in-himachal-pradesh/",
+   "dek": "Dharamshala: The Compliance Cell under the Department of Finance, Central Tibetan Administration (CTA), successfully organised the second phase of its three-day legal compliance training…",
    "source": "Central Tibetan Administration",
    "date": "2026-12-28",
    "lane": "news"
