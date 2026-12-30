@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T13:41:57",
+ "generated": "2026-12-30T19:27:05",
  "lead": null,
  "mine": [
   {
@@ -2205,9 +2205,9 @@
  ],
  "found": [
   {
-   "title": "Food Drive Started at Abandoned Port-a-Potty Celebrates Ten Years of Feeding Community",
-   "url": "https://www.goodnewsnetwork.org/abandoned-porta-potty-turned-into-christmas-attraction-has-been-feeding-families-for-a-decade/",
-   "dek": "An abandoned portable toilet in Missouri has become the unlikely star of a festive food drive tradition that’s collected more than 5 tons of groceries for people in need. Known as the Magic…",
+   "title": "Runner Prepares for 365th Charity Half Marathon on New Year’s Eve",
+   "url": "https://www.goodnewsnetwork.org/mark-allison-365-half-marathons-hospice/",
+   "dek": "Mark Allison has been running a half marathon every day since Jan. 1, raising about $10,300 for a hospice in memory of his family. He plans to complete his 365th straight run on New Year’s…",
    "source": "Good News Network",
    "date": "2026-12-30",
    "lane": "news"
@@ -2245,14 +2245,6 @@
    "lane": "running"
   },
   {
-   "title": "Marathon times are getting faster at an unprecedented rate",
-   "url": "https://runningmagazine.ca/the-scene/marathon-times-are-getting-faster-at-an-unprecedented-rate/",
-   "dek": "The depth of elite marathon times improved in 2026, but how did Canadians stack up? The post Marathon times are getting faster at an unprecedented rate appeared first on Canadian Running…",
-   "source": "Canadian Running",
-   "date": "2026-12-29",
-   "lane": "running"
-  },
-  {
    "title": "Selling Farm Fresh Eggs: Rules for All 50 States",
    "url": "https://www.hobbyfarms.com/selling-eggs/",
    "dek": "Selling extra eggs from your backyard flock can help cover the cost of chicken feed, bedding and other supplies. It can even turn a small flock into a source of supplemental income…",
@@ -2266,14 +2258,6 @@
    "dek": "We all love a plentiful harvest. But it doesn't happen without pollinators. Here are nine ways you can help attract pollinators to your homestead this season. The post 9 Ways to Attract…",
    "source": "Modern Farmer",
    "date": "2026-12-24",
-   "lane": "land"
-  },
-  {
-   "title": "A Year of Telling Unrepresented Stories of American Farmers",
-   "url": "https://civileats.com/2026/12/29/a-year-of-telling-unrepresented-stories-of-american-farmers/",
-   "dek": "By The Civil Eats Editors • December 29, 2026As the nation celebrated its 250th anniversary, Civil Eats’ Farming 250 series sought to answer a question: Who exactly is an American…",
-   "source": "Civil Eats",
-   "date": "2026-12-29",
    "lane": "land"
   },
   {
@@ -2293,27 +2277,27 @@
    "lane": "animals"
   },
   {
-   "title": "Silurian Mineral Springhouse in Waukesha, Wisconsin",
-   "url": "https://www.atlasobscura.com/places/silurian-mineral-springhouse",
-   "dek": "Silurian Mineral Springhouse is a one-story concrete octagonal building that sits in Waukesha Springs Park on the east side of Waukesha. It is all that remains of a beautifully landscaped…",
+   "title": "Fort Louis in Marigot, Saint Martin",
+   "url": "https://www.atlasobscura.com/places/fort-louis",
+   "dek": "This 1789 fort was built to protect French-controlled waters from raids by the British in the Caribbean. As Europeans vied for power over the islands of the Caribbean, skirmishes and raids…",
    "source": "Atlas Obscura",
-   "date": "2026-12-28",
+   "date": "2026-12-30",
    "lane": "culture"
   },
   {
-   "title": "Museum in England Revises Archival Records to Credit Indigenous Collectors for Animal Specimens Found in Australia",
-   "url": "https://www.smithsonianmag.com/smart-news/museum-in-england-revises-archival-records-to-credit-indigenous-collectors-for-animal-specimens-found-in-australia-180990118/",
-   "dek": "Expeditions that occurred more than a century ago helped supply museums with Australian animal specimens. A new study suggests that European researchers relied extensively on Indigenous…",
+   "title": "Marvel at the Wonder of Our Solar System and Beyond With These 11 Stunning Celestial Events in 2027",
+   "url": "https://www.smithsonianmag.com/science-nature/marvel-at-the-wonder-of-our-solar-system-and-beyond-with-these-11-stunning-celestial-events-in-2027-180990124/",
+   "dek": "From a bright supermoon to the solar “eclipse of the century,” don’t miss these sky phenomena that promise to dazzle all throughout the year",
    "source": "Smithsonian",
    "date": "2026-12-30",
    "lane": "culture"
   },
   {
-   "title": "They Helped Save Hundreds of Lives on Sinking Ferry and Were Last to Be Rescued",
-   "url": "https://www.goodnewsnetwork.org/after-coordinating-the-evacuation-of-hundreds-from-sinking-ferry-coast-guards-honored-as-heroes/",
-   "dek": "Two Philippine coast guard members have been recognized for “exceptional bravery, leadership and determination” in leading the evacuation response from a ferry they were stationed on which…",
+   "title": "ReWilding Program Reintroduces Rare Caracal Wildcat to the Saudi Desert",
+   "url": "https://www.goodnewsnetwork.org/first-reintroduction-of-caracal-cat-in-saudi-arabia-at-royal-reserve/",
+   "dek": "Conservationists have returned two Arabian caracals to a reserve in Saudi Arabia, a species not recorded in the country’s northwest since the 90s. The medium-sized wild cat is also the…",
    "source": "Good News Network",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "news"
   },
   {
@@ -2347,23 +2331,31 @@
    "source": "Trail Runner",
    "date": "2026-12-23",
    "lane": "running"
+  },
+  {
+   "title": "The Parsley Worm: A Love-Hate Relationship",
+   "url": "https://www.hobbyfarms.com/the-parsley-worm-a-love-hate-relationship/",
+   "dek": "You may be conflicted about finding this caterpillar in your garden—whatever you do, handle the situation with care. The post The Parsley Worm: A Love-Hate Relationship appeared first on…",
+   "source": "Hobby Farms",
+   "date": "2026-12-18",
+   "lane": "land"
+  },
+  {
+   "title": "11 Fruit Tree Pruning Secrets That Will Increase Your Yield",
+   "url": "https://modernfarmer.com/2026/12/fruit-tree-pruning/",
+   "dek": "Having the right tools is essential to an abundant fruit harvest. Having the right techniques will help ensure you get there. Read on to learn about 11 fruit tree pruning secrets that will…",
+   "source": "Modern Farmer",
+   "date": "2026-12-22",
+   "lane": "land"
   }
  ],
  "found_es": [
   {
-   "title": "Mujeres Kaqchikeles siembran pinabete para proteger los bosques y generar ingresos durante la Navidad",
-   "url": "https://www.agenciaocote.com/blog/2026/12/23/mujeres-kaqchikeles-siembran-pinabete-para-proteger-los-bosques-y-generar-ingresos-durante-la-navidad/",
-   "dek": "Con ayuda de un azadón, María Consuelo Saquic abre un hoyo en la tierra, un poco más grande que el diámetro de su mano. Adentro, coloca un árbol de pinabete... The post Mujeres Kaqchikeles…",
-   "source": "Agencia Ocote",
-   "date": "2026-12-23",
-   "lane": "news"
-  },
-  {
-   "title": "VRAEM: Puente Sivia–Pichari de más de S/ 375 millones queda sin priorización tras votación dividida en el Consejo Regional de Ayacucho",
-   "url": "https://inforegion.pe/puente-sivia-pichari-de-mas-de-s-375-millones-queda-sin-priorizacion-tras-votacion-dividida-en-el-consejo-regional-de-ayacucho/",
-   "dek": "El proyecto incluye la construcción del puente y sus accesos, con el propósito d... La entrada VRAEM: Puente Sivia–Pichari de más de S/ 375 millones queda sin priorización tras votación…",
+   "title": "Perú y Brasil crean comité indígena binacional para proteger a pueblos en aislamiento y sus territorios amazónicos",
+   "url": "https://inforegion.pe/peru-y-brasil-crean-comite-indigena-binacional-para-proteger-a-pueblos-en-aislamiento-y-sus-territorios-amazonicos/",
+   "dek": "Organizaciones indígenas de Perú y Brasil acordaron crear el Comité Binacional I... La entrada Perú y Brasil crean comité indígena binacional para proteger a pueblos en aislamiento y sus…",
    "source": "Inforegión",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "news"
   },
   {
@@ -2375,11 +2367,11 @@
    "lane": "land"
   },
   {
-   "title": "El Vaticano presentó a Max, el cachorro que hará parte de la familia pontificia",
-   "url": "https://www.agronegocios.co/mascotas/el-vaticano-presento-a-max-el-cachorro-chow-chow-que-hara-parte-de-la-familia-pontificia-4556009",
-   "dek": "El perro de seis meses fue entregado como regalo al papa León XIV por un donante anónimo. Su llegada ocurrió antes del viaje del pontífice a Perú",
+   "title": "La carrera contra el tiempo que enfrenta la mora colombiana para llegar a los supermercados",
+   "url": "https://www.agronegocios.co/agricultura/la-carrera-contra-el-tiempo-que-enfrenta-la-mora-colombiana-para-llegar-a-los-supermercados-4556177",
+   "dek": "La corta vida útil de la fruta, la falta de refrigeración, los costos de transporte y las pérdidas durante la cosecha dificultan su comercialización",
    "source": "Agronegocios",
-   "date": "2026-12-29",
+   "date": "2026-12-30",
    "lane": "land"
   },
   {
@@ -2391,11 +2383,11 @@
    "lane": "animals"
   },
   {
-   "title": "El mejor remedio para la cruda y el frío (secretos de cantineros)",
-   "url": "https://www.local.mx/ciudad-de-mexico/tutorial-piedra/",
-   "dek": "En la cantina El Tío Pepe nos enseñaron a preparar un coctel especial para quitar el frío y curar la resaca, se llama piedra. Acá les dejamos la receta. The post El mejor remedio para la…",
+   "title": "Lo que aprendimos de una entrevista de 1968: Ricardo Legorreta y la arquitectura como forma de volver a la vida",
+   "url": "https://www.local.mx/ciudad-de-mexico/arquitectura/ricardo-legorreta-entrevista-1968-arquitectura-humana/",
+   "dek": "Una lectura profunda de la entrevista de 1968 a Ricardo Legorreta: vida, arquitectura, colaboración y la Ciudad de México como proyecto humano. The post Lo que aprendimos de una entrevista…",
    "source": "Local.mx",
-   "date": "2026-12-21",
+   "date": "2026-12-30",
    "lane": "culture"
   },
   {
@@ -2415,17 +2407,9 @@
    "lane": "culture"
   },
   {
-   "title": "La paz llegó, pero el dolor no se fue",
-   "url": "https://www.agenciaocote.com/blog/2026/12/22/la-paz-llego-pero-el-dolor-no-se-fue/",
-   "dek": "Antes de comenzar esta newsletter —la última de 2026— quisiera desearte, de parte de todo el equipo de Agencia Ocote, un final de año tranquilo y sereno; y que logres... The post La paz…",
-   "source": "Agencia Ocote",
-   "date": "2026-12-22",
-   "lane": "news"
-  },
-  {
-   "title": "Rescatan dos tortugas silvestres abandonadas en un parque de Tacna, los ejemplares serán trasladados a un centro especializado",
-   "url": "https://inforegion.pe/rescatan-dos-tortugas-silvestres-abandonadas-en-un-parque-de-tacna-los-ejemplares-seran-trasladados-a-un-centro-especializado/",
-   "dek": "Dos tortugas silvestres que permanecían en condiciones inadecuadas fueron rescat... La entrada Rescatan dos tortugas silvestres abandonadas en un parque de Tacna, los ejemplares serán…",
+   "title": "VRAEM: Puente Sivia–Pichari de más de S/ 375 millones queda sin priorización tras votación dividida en el Consejo Regional de Ayacucho",
+   "url": "https://inforegion.pe/puente-sivia-pichari-de-mas-de-s-375-millones-queda-sin-priorizacion-tras-votacion-dividida-en-el-consejo-regional-de-ayacucho/",
+   "dek": "El proyecto incluye la construcción del puente y sus accesos, con el propósito d... La entrada VRAEM: Puente Sivia–Pichari de más de S/ 375 millones queda sin priorización tras votación…",
    "source": "Inforegión",
    "date": "2026-12-29",
    "lane": "news"
@@ -2439,12 +2423,28 @@
    "lane": "land"
   },
   {
-   "title": "Arroceros deberán registrar su intención de siembra para 2027 a través de un app del ICA",
-   "url": "https://www.agronegocios.co/agricultura/arroceros-deberan-registrar-su-intencion-de-siembra-para-2027-a-traves-de-un-app-del-ica-4555919",
-   "dek": "La convocatoria hace parte de las acciones con las que el Gobierno Nacional y la cartera agropecuaria buscan enfrentar los retos del sector arrocero",
+   "title": "El Vaticano presentó a Max, el cachorro que hará parte de la familia pontificia",
+   "url": "https://www.agronegocios.co/mascotas/el-vaticano-presento-a-max-el-cachorro-chow-chow-que-hara-parte-de-la-familia-pontificia-4556009",
+   "dek": "El perro de seis meses fue entregado como regalo al papa León XIV por un donante anónimo. Su llegada ocurrió antes del viaje del pontífice a Perú",
    "source": "Agronegocios",
    "date": "2026-12-29",
    "lane": "land"
+  },
+  {
+   "title": "Historias de conservación de la naturaleza que marcaron el 2026 en Latinoamérica: proteger bosques y océanos, salvar especies y mitigar el cambio clim",
+   "url": "https://es.mongabay.com/2026/12/historias-conservacion-naturaleza-marcaron-2026-latinoamerica/",
+   "dek": "Diversas iniciativas de conservación en América Latina demuestran que el trabajo colectivo puede transformar la relación entre las personas y la naturaleza. Durante 2026, Mongabay Latam…",
+   "source": "Mongabay Latam",
+   "date": "",
+   "lane": "animals"
+  },
+  {
+   "title": "El mejor remedio para la cruda y el frío (secretos de cantineros)",
+   "url": "https://www.local.mx/ciudad-de-mexico/tutorial-piedra/",
+   "dek": "En la cantina El Tío Pepe nos enseñaron a preparar un coctel especial para quitar el frío y curar la resaca, se llama piedra. Acá les dejamos la receta. The post El mejor remedio para la…",
+   "source": "Local.mx",
+   "date": "2026-12-21",
+   "lane": "culture"
   }
  ],
  "found_ja": [
@@ -2462,14 +2462,6 @@
    "dek": "この記事はgreenz peopleからのギフト（寄付）で届けられています。あなたもgreenz peopleになって、すてきな記事を誰かに届けてみませんか？ 人生のなかで直面する、さまざまなできごと。いいこともあれば耐え難く辛いこともあり、ときにはそれが生きづらさにつながってしまうこともあります。 そんな人のとなりで、わたしたちは何をしてあげられるのでしょう。…",
    "source": "greenz.jp",
    "date": "2026-12-17",
-   "lane": "news"
-  },
-  {
-   "title": "「場」をつくる、その先へ。地域に新しい関係と価値を生み出すコミュニティデザイン【TENOHA代官山特別トークイベント開催レポート】",
-   "url": "https://sotokoto-online.jp/learning/%e3%80%8c%e5%a0%b4%e3%80%8d%e3%82%92%e3%81%a4%e3%81%8f%e3%82%8b%e3%80%81%e3%81%9d%e3%81%ae%e5%85%88%e3%81%b8%e3%80%82%e5%9c%b0%e5%9f%9f%e3%81%ab%e6%96%b0%e3%81%97%e3%81%84%e9%96%a2%e4%bf%82%e3%81%a8",
-   "dek": "2026年11月17日（火）、TENOHA代官山にて、TENOHA特別トークイベント「地域と都市のあいだに新しい関係をつくる～関係人口と地域共生の拠点づくり～」を開催しました。 当日はあいにくの雨模様となりましたが、会場 […]",
-   "source": "ソトコト",
-   "date": "2026-12-08",
    "lane": "news"
   },
   {
@@ -2519,6 +2511,14 @@
    "source": "マイナビ農業",
    "date": "2026-12-25",
    "lane": "land"
+  },
+  {
+   "title": "沖縄の世界遺産「首里城」正殿へ：どこが変わった？“琉球レッド”の建築美【首里城公園ガイド】",
+   "url": "https://www.nippon.com/ja/articles/-/59532",
+   "dek": "首里城公園（那覇市）のメインスポット「首里城正殿」が11月に復活。再建を機に、琉球王国黄金期の姿に近づいた。宮殿や櫓門（やぐらもん）、エキゾチックな意匠など、国際的観光地の見どころをガイドする。",
+   "source": "Nippon.com",
+   "date": "2026-12-29",
+   "lane": "culture"
   }
  ],
  "found_lt": [
@@ -2547,11 +2547,19 @@
    "lane": "culture"
   },
   {
-   "title": "Kai spausdinta knyga – nebeįskaitoma: virš 600 bibliotekų padeda atrasti garsines knygas",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3160070/kai-spausdinta-knyga-nebeiskaitoma-virs-600-biblioteku-padeda-atrasti-garsines-knygas",
-   "dek": "Virtualia biblioteka ELVIS naudojasi daugiau nei 4 000 vyresnio amžiaus skaitytojų. Dėl su amžiumi atsirandančių sveikatos pokyčių šiems žmonėms teko atsisveikinti su spausdintomis…",
-   "source": "LRT Kultūra",
+   "title": "Teismas dėl BMW paliko Maybachą basą: tiktokeris prašo pinigų, bet nutyli faktus apie bylą",
+   "url": "https://www.15min.lt/naujiena/aktualu/nusikaltimaiirnelaimes/teismas-del-bmw-paliko-maybacha-basa-tiktokeris-nutyli-faktus-apie-byla-59-2838286?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Socialinių tinklų veikėjas Laurynas Burovas, geriau žinomas Maybacho pravarde, po nesėkmės teisme viešai liejo nuoskaudas ir kreipėsi emocinės bei finansinės pagalbos į visuomenę. Tačiau…",
+   "source": "15min Kultūra",
    "date": "2026-12-30",
+   "lane": "culture"
+  },
+  {
+   "title": "Dmitrijus Gluščevskis. „Kopa. Trečia dalis“ – pagaliau gera",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3158194/dmitrijus-gluscevskis-kopa-trecia-dalis-pagaliau-gera",
+   "dek": "Apie dvi pirmąsias Deniso Villeneuve`o „Kopos“ dalis esu rašęs maždaug tą patį: mastelis užburia, filosofija antrarūšė, dramaturgija kelia žiovulį. Būčiau ramia širdimi parašęs ir…",
+   "source": "LRT Kultūra",
+   "date": "2026-12-29",
    "lane": "culture"
   },
   {
@@ -2579,9 +2587,9 @@
    "lane": "culture"
   },
   {
-   "title": "Dmitrijus Gluščevskis. „Kopa. Trečia dalis“ – pagaliau gera",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3158194/dmitrijus-gluscevskis-kopa-trecia-dalis-pagaliau-gera",
-   "dek": "Apie dvi pirmąsias Deniso Villeneuve`o „Kopos“ dalis esu rašęs maždaug tą patį: mastelis užburia, filosofija antrarūšė, dramaturgija kelia žiovulį. Būčiau ramia širdimi parašęs ir…",
+   "title": "Nuo kibernetikos iki biologijos – menininko Mindaugo Gapševičiaus eksperimentai",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3144226/nuo-kibernetikos-iki-biologijos-menininko-mindaugo-gapseviciaus-eksperimentai",
+   "dek": "Dar praėjusio amžiaus pabaigoje interneto galimybes kūryboje pradėjęs tyrinėti menininkas Mindaugas Gapševičius ilgainiui susidomėjo visai kitu lauku – biologija. Šiandien savo kūryboje jis…",
    "source": "LRT Kultūra",
    "date": "2026-12-29",
    "lane": "culture"
@@ -2609,21 +2617,13 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-12-11",
    "lane": "culture"
-  },
-  {
-   "title": "Nuo kibernetikos iki biologijos – menininko Mindaugo Gapševičiaus eksperimentai",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3144226/nuo-kibernetikos-iki-biologijos-menininko-mindaugo-gapseviciaus-eksperimentai",
-   "dek": "Dar praėjusio amžiaus pabaigoje interneto galimybes kūryboje pradėjęs tyrinėti menininkas Mindaugas Gapševičius ilgainiui susidomėjo visai kitu lauku – biologija. Šiandien savo kūryboje jis…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-29",
-   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "How to Grow Anjeer at Home in Pots & Gardens",
-   "url": "https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312",
-   "dek": "Cut open a ripe fig, and you will find something unlike most other fruits. Its soft, reddish flesh is dotted with tiny crunchy seeds, while the thin skin gives way to a naturally sweet…",
+   "title": "Ladakh Photographer Captured an Unlikely Friendship Between Two Wild Species",
+   "url": "https://thebetterindia.com/wildlife/himalayan-brown-bear-dogs-ladakh-karamjeet-singh-12965215",
+   "dek": "In Drass, a photograph of a bear and a pack of dogs opens a window into how villages are learning to live alongside Drenmo. Snow lies over Drass, the town on the road between the Zoji La…",
    "source": "The Better India",
    "date": "2026-12-30",
    "lane": "news"
@@ -2637,9 +2637,9 @@
    "lane": "news"
   },
   {
-   "title": "Cardiac surgeon shares 5 heart health priorities for 2027: From monitoring to preventive measures",
-   "url": "https://www.hindustantimes.com/lifestyle/health/cardiac-surgeon-shares-5-heart-health-priorities-for-2027-from-monitoring-to-preventive-measures-101798617809669.html",
-   "dek": "Reducing cardiovascular risk requires regular health monitoring, awareness of possible symptoms and sustained lifestyle improvements, shares Dr Bana.",
+   "title": "From acid reflux to pelvic discomfort: How wearing tight shapewear for long hours can affect your body",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-acid-reflux-to-pelvic-discomfort-how-wearing-tight-shapewear-for-long-hours-can-affect-your-body-101798624704994.html",
+   "dek": "Shapewear may help create a smooth silhouette, but wearing it for long hours can raise concerns about digestive and pelvic health.",
    "source": "Hindustan Times Health",
    "date": "2026-12-30",
    "lane": "running"
@@ -2677,9 +2677,9 @@
    "lane": "culture"
   },
   {
-   "title": "Forest-Fresh Greens, Wild Mushroom Curries & Millet Rotis: A Food Lover’s Guide to Jharkhand",
-   "url": "https://thebetterindia.com/food/jharkhand-indigenous-foods-koinaar-mandua-rugra-12964850",
-   "dek": "In Jharkhand, tender Koinaar leaves are cooked with garlic and chillies, mandua (finger millet) is ground into flour for rotis and steamed dishes, and Rugra, a wild mushroom prized during…",
+   "title": "How to Grow Anjeer at Home in Pots & Gardens",
+   "url": "https://thebetterindia.com/gardening/how-to-grow-figs-at-home-ajneer-backyard-terrace-12964312",
+   "dek": "Cut open a ripe fig, and you will find something unlike most other fruits. Its soft, reddish flesh is dotted with tiny crunchy seeds, while the thin skin gives way to a naturally sweet…",
    "source": "The Better India",
    "date": "2026-12-30",
    "lane": "news"
