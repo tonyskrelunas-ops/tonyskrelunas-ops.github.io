@@ -1098,5 +1098,25 @@
    "dek": "Mano senelis stovėjo kalnų ežero krante ir buvo pašauktas užtraukti senos giesmės. Tai, ko jis mane ten išmokė — kad vanduo turi atmintį, ir mes taip pat — priklauso kiekvienai žemės tautai.",
    "pillar": "Apie mane / Apmąstymai"
   }
+ },
+ "i-needed-some-helpers": {
+  "es": {
+   "href": "/es/necesitaba-unos-ayudantes/",
+   "title": "Necesitaba unos ayudantes",
+   "dek": "Un día así nunca estuvo pensado para que lo cargara una sola persona, y tampoco una vida.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/tetsudai-ga-hitsuyou-datta/",
+   "title": "手伝ってくれる人が必要だった",
+   "dek": "あのような一日は、もともとひとりで背負うものではなかった。人生もそうだ。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/man-reikejo-pagalbininku/",
+   "title": "Man reikėjo pagalbininkų",
+   "dek": "Tokia diena niekada nebuvo skirta vienam žmogui nešti, ir gyvenimas taip pat.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
