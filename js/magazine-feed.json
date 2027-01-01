@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T13:23:38",
+ "generated": "2027-01-01T19:45:52",
  "lead": null,
  "mine": [
   {
@@ -150,7 +150,27 @@
    "pillar": "Human Resilience",
    "dek": "A free 22-minute Christmas meditation with song and breathing, plus a 4-4-6-4 breath for the checkout line. A gift from Ancestral Peaks, free through Jan 3.",
    "img": "/assets/img/journal-1224/free-holiday-meditation-song-breathing-1600.jpg",
-   "art": "/assets/art/japan-enso.svg"
+   "art": "/assets/art/japan-enso.svg",
+   "tr": {
+    "es": {
+     "href": "/es/alivio-del-estres-en-las-fiestas/",
+     "title": "Alivio del estrés en las fiestas: meditación, canción y respiración gratuitas",
+     "dek": "Si el ajetreo de las fiestas te tiene tenso ante la fila de la caja, aquí hay una meditación navideña gratuita con canción y respiración, una respiración que puedes hacer en cualquier lugar y una carta sobre lo que de verdad significa dar. Un regalo de Ancestral Peaks.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/nenmatsu-nenshi-no-sutoresu-wo-hodoku/",
+     "title": "年末年始のストレスをほどく:無料の瞑想、歌、呼吸",
+     "dek": "年末の慌ただしさにレジの列を前に身構えているなら、ここに、歌と呼吸を添えた無料のクリスマス瞑想と、どこでもできる呼吸と、与えることがほんとうは何を意味するのかについての手紙がある。Ancestral Peaksからの贈り物。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/sventinio-streso-atgaiva/",
+     "title": "Šventinio streso atgaiva: nemokama meditacija, daina ir kvėpavimas",
+     "dek": "Jei šventinė skubėjimo karštligė verčia tave įsitempti prieš eilę prie kasos, štai nemokama Kalėdų meditacija su daina ir kvėpavimu, kvėpavimas, kurį gali daryti bet kur, ir laiškas apie tai, ką iš tikrųjų reiškia dovanoti. Ancestral Peaks dovana.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "how-i-get-the-men-to-breathe",
@@ -2245,9 +2265,9 @@
  ],
  "found": [
   {
-   "title": "Middle School’s Mini-Sailboat Project ‘Mr. Boat-Jangles’ Completes 197-day Trip, Lands in England",
-   "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/",
-   "dek": "A London family was surprised to find what looked like a miniature boat as they walked along the beach in Cornwall. Examining the deck, they found contact information that put them in touch…",
+   "title": "These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century",
+   "url": "https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/",
+   "dek": "European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local woodlands last…",
    "source": "Good News Network",
    "date": "2027-01-01",
    "lane": "news"
@@ -2277,11 +2297,11 @@
    "lane": "running"
   },
   {
-   "title": "The Most Popular Trail Runner Stories of 2026",
-   "url": "https://www.trailrunnermag.com/people/news/the-most-popular-trail-runner-stories-of-2026/",
-   "dek": "Examining the stories that you, our readers, read the most this year, several themes emerge. The first and most obvious is an appetite for excellence, from course-record performances at the…",
+   "title": "7 Iconic Trail Runs Missing from Your 2027 Bucket List",
+   "url": "https://www.trailrunnermag.com/travel/7-iconic-trail-runs-missing-from-your-2027-bucket-list/",
+   "dek": "Travel columnist Andy Cochrane's coveted list for the new year looks past the obvious to include glaciers in Montana, old-growth white pine forests in Minnesota, and waterfalls in the…",
    "source": "Trail Runner",
-   "date": "2026-12-29",
+   "date": "2027-01-01",
    "lane": "running"
   },
   {
@@ -2301,11 +2321,11 @@
    "lane": "land"
   },
   {
-   "title": "9 Ways to Attract Pollinators to Your Homestead This Spring",
-   "url": "https://modernfarmer.com/2026/12/attract-pollinators/",
-   "dek": "We all love a plentiful harvest. But it doesn't happen without pollinators. Here are nine ways you can help attract pollinators to your homestead this season. The post 9 Ways to Attract…",
+   "title": "How and When to Start Tomato Seeds Indoors",
+   "url": "https://modernfarmer.com/2027/01/tomato-seeds-indoors/",
+   "dek": "Learn when and how to start tomato seeds indoors, plus tips for growing healthy seedlings that are ready to transplant this spring. The post How and When to Start Tomato Seeds Indoors…",
    "source": "Modern Farmer",
-   "date": "2026-12-24",
+   "date": "2027-01-01",
    "lane": "land"
   },
   {
@@ -2349,11 +2369,11 @@
    "lane": "culture"
   },
   {
-   "title": "Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation",
-   "url": "https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/",
-   "dek": "This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of its approximately…",
+   "title": "Teaching Himself, Passionate Teen Leads Effort to Repair Town’s 136-year-old Church Organ",
+   "url": "https://www.goodnewsnetwork.org/teaching-himself-passionate-teen-leads-effort-to-repair-towns-136-year-old-church-organ/",
+   "dek": "A 16-year-old student has helped bring a 136-year-old church organ back to life, restoring music to a Tennessee congregation that had gone years without hearing it during services. Dominic…",
    "source": "Good News Network",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "lane": "news"
   },
   {
@@ -2381,11 +2401,11 @@
    "lane": "running"
   },
   {
-   "title": "The Best Trail and Ultrarunning Performances of 2026",
-   "url": "https://www.trailrunnermag.com/races/the-best-trail-and-ultrarunning-performances-of-2026/",
-   "dek": "Historic course records fell across the board, backyard ultras rose into relevance, and Rachel Entrekin became a household name.",
+   "title": "The Most Popular Trail Runner Stories of 2026",
+   "url": "https://www.trailrunnermag.com/people/news/the-most-popular-trail-runner-stories-of-2026/",
+   "dek": "Examining the stories that you, our readers, read the most this year, several themes emerge. The first and most obvious is an appetite for excellence, from course-record performances at the…",
    "source": "Trail Runner",
-   "date": "2026-12-23",
+   "date": "2026-12-29",
    "lane": "running"
   }
  ],
@@ -2587,6 +2607,14 @@
    "lane": "culture"
   },
   {
+   "title": "Britai visai kartai uždraudė pirkti cigaretes: panaši idėja skambėjo ir Lietuvoje",
+   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/britai-visai-kartai-uzdraude-pirkti-cigaretes-panasi-ideja-skambejo-ir-lietuvoje-56-2840206?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
+   "dek": "Jungtinė Karalystė siekia užauginti pirmąją šalies nerūkančiųjų kartą. Gimusiems po 2008-ųjų metų cigaretės daugiau parduodamos nebus. Panašios idėjos yra skambėjusios ir Lietuvoje.",
+   "source": "15min Kultūra",
+   "date": "2027-01-01",
+   "lane": "culture"
+  },
+  {
    "title": "Savaitės pabaigoje – kultūra: penkios parodos, kurias verta aplankyti šį savaitgalį",
    "url": "https://www.lrt.lt/naujienos/kultura/12/3160235/savaites-pabaigoje-kultura-penkios-parodos-kurias-verta-aplankyti-si-savaitgali",
    "dek": "Nauji metai – puiki proga naujiems kultūriniams atradimams. Portalas LRT.lt atrinko penkias parodas, kurias verta aplankyti 2027-ųjų pradžioje.",
@@ -2648,14 +2676,6 @@
    "dek": "Šį šventinį sezoną Lietuvos nacionalinis muziejus (LNM) kvies sulėtinti tempą, kurti prasmingus prisiminimus su artimaisiais ir skirti laiko ramiems apmąstymams prieš metų virsmą. Muziejaus…",
    "source": "Nacionalinis muziejus",
    "date": "2026-12-21",
-   "lane": "culture"
-  },
-  {
-   "title": "Kai spausdinta knyga – nebeįskaitoma: virš 600 bibliotekų padeda atrasti garsines knygas",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3160070/kai-spausdinta-knyga-nebeiskaitoma-virs-600-biblioteku-padeda-atrasti-garsines-knygas",
-   "dek": "Virtualia biblioteka ELVIS naudojasi daugiau nei 4 000 vyresnio amžiaus skaitytojų. Dėl su amžiumi atsirandančių sveikatos pokyčių šiems žmonėms teko atsisveikinti su spausdintomis…",
-   "source": "LRT Kultūra",
-   "date": "2026-12-30",
    "lane": "culture"
   }
  ],
@@ -2735,11 +2755,11 @@
  ],
  "found_tibet": [
   {
-   "title": "China-linked proxies targeted her with AI-generated sexual smears, online harassment for speaking on Tibet",
-   "url": "https://phayul.com/2026/12/china-linked-proxies-targeted-her-with-ai-generated-sexual-smears-online-harassment-for-speaking-on-tibet/",
-   "dek": "Tenzin Nyidon DHARAMSHALA, Dec. 29: Chinese activists and Tibetan-rights advocates are facing growing online harassment, sexualised disinformation and AI-generated smear campaigns for…",
+   "title": "‘Dune’ opens in China despite Dalai Lama row that derailed premiere",
+   "url": "https://phayul.com/2027/01/dune-opens-in-china-despite-dalai-lama-row-that-derailed-premiere/",
+   "dek": "Tenzin Nyidon DHARAMSHALA, Jan. 1: ‘Dune: Part Three’, the latest instalment of director Denis Villeneuve’s science-fiction franchise, opened in mainland Chinese cinemas on December 31…",
    "source": "Phayul",
-   "date": "2026-12-29",
+   "date": "2027-01-01",
    "lane": "news"
   },
   {
@@ -2773,6 +2793,14 @@
    "source": "Tibet Museum",
    "date": "2026-12-10",
    "lane": "culture"
+  },
+  {
+   "title": "China-linked proxies targeted her with AI-generated sexual smears, online harassment for speaking on Tibet",
+   "url": "https://phayul.com/2026/12/china-linked-proxies-targeted-her-with-ai-generated-sexual-smears-online-harassment-for-speaking-on-tibet/",
+   "dek": "Tenzin Nyidon DHARAMSHALA, Dec. 29: Chinese activists and Tibetan-rights advocates are facing growing online harassment, sexualised disinformation and AI-generated smear campaigns for…",
+   "source": "Phayul",
+   "date": "2026-12-29",
+   "lane": "news"
   }
  ]
 }

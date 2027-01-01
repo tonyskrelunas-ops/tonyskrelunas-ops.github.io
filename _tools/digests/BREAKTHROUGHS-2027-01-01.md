@@ -22,13 +22,13 @@ Nauji metai – puiki proga naujiems kultūriniams atradimams. Portalas LRT.lt a
 Imagine walking through one of the most beautiful valleys in the Himalayas. Snow-covered peaks rise in the distance, mountain streams wind through forests and open meadow  
 <https://villagesquare.in/trekking-with-awe-and-respect-har-ki-dun-trek-bio-toilets/>
 
-**The Tibet Museum Inaugurates “The Courage of the Snow Lion: Human Rights in Tibet” Temporary Exhibition on International Human Rights Day** — Tibet Museum · TIBET  
-Dharamshala, December 10, 2026 — The Tibet Museum, under the Department of Information and International Relations (DIIR) of … The post The Tibet Museum Inaugurates “The   
-<https://tibetmuseum.org/the-tibet-museum-inaugurates-the-courage-of-the-snow-lion-human-rights-in-tibet-temporary-exhibition-on-international-human-rights-day/>
+**‘Dune’ opens in China despite Dalai Lama row that derailed premiere** — Phayul · TIBET  
+Tenzin Nyidon DHARAMSHALA, Jan. 1: ‘Dune: Part Three’, the latest instalment of director Denis Villeneuve’s science-fiction franchise, opened in mainland Chinese cinemas   
+<https://phayul.com/2027/01/dune-opens-in-china-despite-dalai-lama-row-that-derailed-premiere/>
 
-**Private Landowners in South Africa’s ‘Flower Kingdom’ Volunteer Their Properties to Conservation** — Good News Network  
-This year, private landowners voluntarily committed their properties to help create a new suite of protected areas in one of Africa’s most beautiful places, where 70% of   
-<https://www.goodnewsnetwork.org/private-landowners-in-south-africas-flower-kingdom-volunteer-their-properties-to-conservation/>
+**These Little Balls of Fur and Fury Are Breeding in England for the First Time in a Century** — Good News Network  
+European wildcats have bred in the English countryside for the first time in more than a century, producing kittens in Somerset after 36 animals were released into local   
+<https://www.goodnewsnetwork.org/these-little-balls-of-fur-and-fury-are-breeding-in-england-for-the-first-time-in-a-century/>
 
 **Año Nuevo con sabor amazónico y más nutrientes gracias al camu camu, aguaje y otros frutos que también contribuyen a conservar los bosques** — Inforegión · ES  
 Las celebraciones de Año Nuevo también pueden ser una oportunidad para incorpora... La entrada Año Nuevo con sabor amazónico y más nutrientes gracias al camu camu, aguaje  
@@ -38,17 +38,17 @@ Las celebraciones de Año Nuevo también pueden ser una oportunidad para incorpo
 コロナ禍を機に移住し、農業を始めた“なっちゃん”。農業経験ゼロから畑仕事に挑戦し、その様子をライブ配信サービス「ふわっち」で発信したところ、栽培を見守る視聴者が次第にファンへと変わっていきました。野菜の販売や農作業の応援にもつながったライブ配信。農業とライブ配信の相性や、配信を始めて起きた変化、ファンとの関係づくりについて、“なっちゃん”  
 <https://agri.mynavi.jp/2026_12_31_608432/>
 
-**Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu** — Gamtos tyrimai · LT  
-Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pas  
-<https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/>
+**Britai visai kartai uždraudė pirkti cigaretes: panaši idėja skambėjo ir Lietuvoje** — 15min Kultūra · LT  
+Jungtinė Karalystė siekia užauginti pirmąją šalies nerūkančiųjų kartą. Gimusiems po 2008-ųjų metų cigaretės daugiau parduodamos nebus. Panašios idėjos yra skambėjusios ir  
+<https://www.15min.lt/naujiena/aktualu/lietuva/britai-visai-kartai-uzdraude-pirkti-cigaretes-panasi-ideja-skambejo-ir-lietuvoje-56-2840206?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed>
 
 **Dermatologist explains why early hair transplants may not age well: It’s not simply about restoring hair that has already been lost** — Hindustan Times Health · INDIA  
 In hair restoration, the best outcome is not necessarily what looks the youngest today, but what continues to look natural years later, shares Dr Chouhan.  
 <https://www.hindustantimes.com/lifestyle/health/dermatologist-explains-why-early-hair-transplants-may-not-age-well-it-s-not-simply-about-restoring-hair-that-has-already-been-lost-101798789928723.html>
 
-**China-linked proxies targeted her with AI-generated sexual smears, online harassment for speaking on Tibet** — Phayul · TIBET  
-Tenzin Nyidon DHARAMSHALA, Dec. 29: Chinese activists and Tibetan-rights advocates are facing growing online harassment, sexualised disinformation and AI-generated smear   
-<https://phayul.com/2026/12/china-linked-proxies-targeted-her-with-ai-generated-sexual-smears-online-harassment-for-speaking-on-tibet/>
+**The Tibet Museum Inaugurates “The Courage of the Snow Lion: Human Rights in Tibet” Temporary Exhibition on International Human Rights Day** — Tibet Museum · TIBET  
+Dharamshala, December 10, 2026 — The Tibet Museum, under the Department of Information and International Relations (DIIR) of … The post The Tibet Museum Inaugurates “The   
+<https://tibetmuseum.org/the-tibet-museum-inaugurates-the-courage-of-the-snow-lion-human-rights-in-tibet-temporary-exhibition-on-international-human-rights-day/>
 
 
 ---
