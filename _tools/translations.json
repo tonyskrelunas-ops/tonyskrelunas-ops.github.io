@@ -1158,5 +1158,25 @@
    "dek": "Jei šventinė skubėjimo karštligė verčia tave įsitempti prieš eilę prie kasos, štai nemokama Kalėdų meditacija su daina ir kvėpavimu, kvėpavimas, kurį gali daryti bet kur, ir laiškas apie tai, ką iš tikrųjų reiškia dovanoti. Ancestral Peaks dovana.",
    "pillar": "Žmogaus atsparumas"
   }
+ },
+ "thank-you-for-the-road-you-took": {
+  "es": {
+   "href": "/es/gracias-por-el-camino-que-tomaste/",
+   "title": "Gracias por el camino que tomaste",
+   "dek": "La vida que has elegido, es la vida correcta la que has elegido.",
+   "pillar": "Resiliencia humana"
+  },
+  "ja": {
+   "href": "/ja/anata-ga-aruta-michi-ni-arigato/",
+   "title": "あなたが歩んだ道に、ありがとう",
+   "dek": "あなたが選んだ人生、それは、あなたが選んだ正しい人生です。",
+   "pillar": "人間のレジリエンス"
+  },
+  "lt": {
+   "href": "/lt/aciu-uz-kelia-kuri-pasirinkai/",
+   "title": "Ačiū už kelią, kurį pasirinkai",
+   "dek": "Gyvenimas, kurį pasirinkai, yra teisingas gyvenimas, kurį pasirinkai.",
+   "pillar": "Žmogaus atsparumas"
+  }
  }
 }
