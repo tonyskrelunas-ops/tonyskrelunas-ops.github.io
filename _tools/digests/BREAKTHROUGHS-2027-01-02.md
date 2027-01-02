@@ -14,9 +14,9 @@ De ‘La víspera de Año Nuevo’, de Guillermo Buitrago, a ‘Año nuevo, vida
 「土を使わない水耕栽培なら、手軽に育てられそう」と思って始めたものの、思うように育たなかったり、根が傷んで腐ってしまう「根腐れ（ねぐされ）」に出会ったり。そんな経験はありませんか？実は、 水耕栽培を4年続けている筆者自身も、未だにうまくいかないことがあります。「もっと大きく育てたい」「もっと早く育てたい」と思うあまり、つい余計な手を加えて  
 <https://agri.mynavi.jp/2026_12_29_636170/>
 
-**Savaitės pabaigoje – kultūra: penkios parodos, kurias verta aplankyti šį savaitgalį** — LRT Kultūra · LT  
-Nauji metai – puiki proga naujiems kultūriniams atradimams. Portalas LRT.lt atrinko penkias parodas, kurias verta aplankyti 2027-ųjų pradžioje.  
-<https://www.lrt.lt/naujienos/kultura/12/3160235/savaites-pabaigoje-kultura-penkios-parodos-kurias-verta-aplankyti-si-savaitgali>
+**Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu** — Gamtos tyrimai · LT  
+Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pas  
+<https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/>
 
 **Trekking with awe and respect** — Village Square · INDIA  
 Imagine walking through one of the most beautiful valleys in the Himalayas. Snow-covered peaks rise in the distance, mountain streams wind through forests and open meadow  
@@ -38,9 +38,9 @@ Las celebraciones de Año Nuevo también pueden ser una oportunidad para incorpo
 コロナ禍を機に移住し、農業を始めた“なっちゃん”。農業経験ゼロから畑仕事に挑戦し、その様子をライブ配信サービス「ふわっち」で発信したところ、栽培を見守る視聴者が次第にファンへと変わっていきました。野菜の販売や農作業の応援にもつながったライブ配信。農業とライブ配信の相性や、配信を始めて起きた変化、ファンとの関係づくりについて、“なっちゃん”  
 <https://agri.mynavi.jp/2026_12_31_608432/>
 
-**Akademikas habil. dr. Gediminas Valkiūnas apdovanotas Lietuvos mokslų akademijos atminimo medaliu** — Gamtos tyrimai · LT  
-Gamtos tyrimų centro mokslininkas akademikas habil. dr. Gediminas Valkiūnas įvertintas prestižiniu Lietuvos mokslų akademijos apdovanojimu. Už išskirtinius mokslinius pas  
-<https://gamtostyrimai.lt/gamtos-tyrimu-centro-mokslininkas-gediminas-valkiunas-apdovanotas-lietuvos-mokslu-akademijos-atminimo-medaliu/>
+**10 rašytojų, 10 likimų: muziejus kviečia į kelionę po literatūrinių debiutų užkulisius** — Kaunas pilnas kultūros · LT  
+Jau daugybę metų Lietuvos rašytojų sąjungos leidykla padeda debiutuojantiems rašytojams žengti pirmą žingsnį į literatūrą – konkurso laimėtojų kūrinius išleidžia „Pirmosi  
+<https://kaunaspilnas.lt/10-rasytoju-10-likimu-muziejus-kviecia-i-kelione-po-literaturiniu-debiutu-uzkulisius/>
 
 **More Vitamin C Than Oranges: 4 Reasons to Eat Guavas & How to Grow Them at Home** — The Better India · INDIA  
 Walk through any market in December, and you will spot guavas stacked in crates, green and gold, their sweet smell reaching you before you reach the stall. The season run  
