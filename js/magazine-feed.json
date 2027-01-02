@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T19:45:52",
+ "generated": "2027-01-02T13:41:48",
  "lead": null,
  "mine": [
   {
@@ -10,7 +10,27 @@
    "pillar": "Human Resilience",
    "dek": "The life that you have chosen, it's the right life that you have chosen.",
    "img": "/assets/img/journal-0101/thank-you-for-the-road-you-took-1600.jpg",
-   "art": "/assets/art/four-capitals.svg"
+   "art": "/assets/art/four-capitals.svg",
+   "tr": {
+    "es": {
+     "href": "/es/gracias-por-el-camino-que-tomaste/",
+     "title": "Gracias por el camino que tomaste",
+     "dek": "La vida que has elegido, es la vida correcta la que has elegido.",
+     "pillar": "Resiliencia humana"
+    },
+    "ja": {
+     "href": "/ja/anata-ga-aruta-michi-ni-arigato/",
+     "title": "あなたが歩んだ道に、ありがとう",
+     "dek": "あなたが選んだ人生、それは、あなたが選んだ正しい人生です。",
+     "pillar": "人間のレジリエンス"
+    },
+    "lt": {
+     "href": "/lt/aciu-uz-kelia-kuri-pasirinkai/",
+     "title": "Ačiū už kelią, kurį pasirinkai",
+     "dek": "Gyvenimas, kurį pasirinkai, yra teisingas gyvenimas, kurį pasirinkai.",
+     "pillar": "Žmogaus atsparumas"
+    }
+   }
   },
   {
    "slug": "why-i-tell-the-room-to-put-their-shoulders-back",
@@ -2321,9 +2341,9 @@
    "lane": "land"
   },
   {
-   "title": "How and When to Start Tomato Seeds Indoors",
-   "url": "https://modernfarmer.com/2027/01/tomato-seeds-indoors/",
-   "dek": "Learn when and how to start tomato seeds indoors, plus tips for growing healthy seedlings that are ready to transplant this spring. The post How and When to Start Tomato Seeds Indoors…",
+   "title": "7 Vegetables to Winter Sow This January",
+   "url": "https://modernfarmer.com/2027/01/winter-sow-january/",
+   "dek": "Get your spring garden started in January. All it takes to get a head start on growing spring vegetables is a couple of extra seeds and an empty milk jug. The post 7 Vegetables to Winter…",
    "source": "Modern Farmer",
    "date": "2027-01-01",
    "lane": "land"
@@ -2459,11 +2479,11 @@
    "lane": "culture"
   },
   {
-   "title": "Zenda recomienda: Cannon. Estallar en pedazos, de Lee Lai",
-   "url": "https://www.zendalibros.com/zenda-recomienda-cannon-estallar-en-pedazos-de-lee-lai/",
-   "dek": "La propia editorial apunta, acerca del libro: “Cannon trabaja en la cocina de un restaurante. Una noche, después del servicio de cena, lo destroza con sus propias manos: lanza platos por…",
+   "title": "Te rogamos Señor que el libro contenga literatura",
+   "url": "https://www.zendalibros.com/te-rogamos-senor-que-el-libro-contenga-literatura/",
+   "dek": "Para demostrárnoslo, Mario Crespo (Santander, 1975) ha construido primero y después ha cohesionado los seis grandes bloques que articulan Donde Álvaro Pombo. Una enumeración incompleta…",
    "source": "Zenda Libros",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "lane": "culture"
   },
   {
@@ -2549,14 +2569,6 @@
    "lane": "culture"
   },
   {
-   "title": "【長野・軽井沢】美しくよみがえった明治の洋館〈旧三笠ホテル〉へ。｜甲斐みのりの建築半日散歩",
-   "url": "https://casabrutus.com/categories/architecture/498589",
-   "dek": "明治時代に、カナダ生まれの宣教師、A・C・ショーがひと夏を過ごしたのをきっかけに西洋文化が根付き、避暑地として発展を遂げた軽井沢。教会、別荘、ホテルと、歴史的な名建築が多いことでも知られている。今回は、約5年半におよぶ保存修理事業を経て、生まれ変わった〈重要文化財 旧三笠ホテル〉や、新店舗のオープンが相次ぎ話題の軽井沢レイクニュータウンを訪れた。",
-   "source": "Casa Brutus",
-   "date": "2026-12-31",
-   "lane": "culture"
-  },
-  {
    "title": "製品に「記憶」を持たせたその先へ。オランダのDPPフェスで見えた、データが行き交うインフラづくり",
    "url": "https://ideasforgood.jp/2026/12/24/digital-product-passport-festival-2026/",
    "dek": "デジタル製品パスポート（DPP）は、企業活動や資源循環のあり方をどう変えるのか。オランダで開催されたDPP Festivalを現地取材。小売、製造、EC、リサイクル、税関の事例から、欧州における制度の実装と、その課題をひもとく。 The post 製品に「記憶」を持たせたその先へ。オランダのDPPフェスで見えた、データが行き交うインフラづくり first appeared…",
@@ -2579,6 +2591,14 @@
    "source": "マイナビ農業",
    "date": "2026-12-28",
    "lane": "land"
+  },
+  {
+   "title": "沖縄の世界遺産「首里城」正殿へ：どこが変わった？“琉球レッド”の建築美【首里城公園ガイド】",
+   "url": "https://www.nippon.com/ja/articles/-/59532",
+   "dek": "首里城公園（那覇市）のメインスポット「首里城正殿」が11月に復活。再建を機に、琉球王国黄金期の姿に近づいた。宮殿や櫓門（やぐらもん）、エキゾチックな意匠など、国際的観光地の見どころをガイドする。",
+   "source": "Nippon.com",
+   "date": "2026-12-29",
+   "lane": "culture"
   }
  ],
  "found_lt": [
@@ -2607,19 +2627,11 @@
    "lane": "culture"
   },
   {
-   "title": "Britai visai kartai uždraudė pirkti cigaretes: panaši idėja skambėjo ir Lietuvoje",
-   "url": "https://www.15min.lt/naujiena/aktualu/lietuva/britai-visai-kartai-uzdraude-pirkti-cigaretes-panasi-ideja-skambejo-ir-lietuvoje-56-2840206?utm_source=rssfeed_default&utm_medium=rss&utm_campaign=rssfeed",
-   "dek": "Jungtinė Karalystė siekia užauginti pirmąją šalies nerūkančiųjų kartą. Gimusiems po 2008-ųjų metų cigaretės daugiau parduodamos nebus. Panašios idėjos yra skambėjusios ir Lietuvoje.",
-   "source": "15min Kultūra",
-   "date": "2027-01-01",
-   "lane": "culture"
-  },
-  {
-   "title": "Savaitės pabaigoje – kultūra: penkios parodos, kurias verta aplankyti šį savaitgalį",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3160235/savaites-pabaigoje-kultura-penkios-parodos-kurias-verta-aplankyti-si-savaitgali",
-   "dek": "Nauji metai – puiki proga naujiems kultūriniams atradimams. Portalas LRT.lt atrinko penkias parodas, kurias verta aplankyti 2027-ųjų pradžioje.",
+   "title": "Nuo „Agilos“ Nidoje iki „Memelio miesto“ Klaipėdoje – 2026 m. Lietuvos architektūroje",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3160161/nuo-agilos-nidoje-iki-memelio-miesto-klaipedoje-2026-m-lietuvos-architekturoje",
+   "dek": "Šiemet Lietuvos architektūros darbai sulaukė pasaulinio pripažinimo. Duris atvėrė naujos kultūros erdvės, o viešojoje erdvėje netrūko diskusijų apie architektūros kokybę ir miestų raidą…",
    "source": "LRT Kultūra",
-   "date": "2026-12-31",
+   "date": "2027-01-02",
    "lane": "culture"
   },
   {
@@ -2647,11 +2659,11 @@
    "lane": "culture"
   },
   {
-   "title": "Naujame „Hario Poterio“ seriale – lietuviški akcentai: ką jame veikia Čiurlionis?",
-   "url": "https://www.lrt.lt/naujienos/kultura/12/3161310/naujame-hario-poterio-seriale-lietuviski-akcentai-ka-jame-veikia-ciurlionis",
-   "dek": "Netikėtas lietuviškas pėdsakas pastebėtas naujajame „Hario Poterio“ seriale – Hogvartso burtų ir magijos mokyklos kerėjimo klasės sienas puošia Mikalojaus Konstantino Čiurlionio paveikslo…",
+   "title": "Agnė Narušytė. Per laiko slenkstį",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3161126/agne-narusyte-per-laiko-slenksti",
+   "dek": "Rašau šį komentarą paskutinėmis senųjų metų dienomis, o nuskambės jis prasidėjus naujiesiems. Kažin apie ką kalbėsimės sausio antrąją? Nes šiandien – tik apie dar vieną pasityčiojimą iš…",
    "source": "LRT Kultūra",
-   "date": "2026-12-31",
+   "date": "2027-01-02",
    "lane": "culture"
   },
   {
@@ -2677,15 +2689,23 @@
    "source": "Nacionalinis muziejus",
    "date": "2026-12-21",
    "lane": "culture"
+  },
+  {
+   "title": "Savaitės pabaigoje – kultūra: penkios parodos, kurias verta aplankyti šį savaitgalį",
+   "url": "https://www.lrt.lt/naujienos/kultura/12/3160235/savaites-pabaigoje-kultura-penkios-parodos-kurias-verta-aplankyti-si-savaitgali",
+   "dek": "Nauji metai – puiki proga naujiems kultūriniams atradimams. Portalas LRT.lt atrinko penkias parodas, kurias verta aplankyti 2027-ųjų pradžioje.",
+   "source": "LRT Kultūra",
+   "date": "2026-12-31",
+   "lane": "culture"
   }
  ],
  "found_india": [
   {
-   "title": "What Does It Take to Protect Nature? 5 Conservationists Share Their Message for Gen Alpha",
-   "url": "https://thebetterindia.com/conservation/nature/indian-conservationists-lessons-gen-alpha-2027-12970907",
-   "dek": "On 19 December, India put out a call for five missing birds. The Manipur bush quail. The Himalayan quail. Jerdon’s courser. The masked finfoot. The pink-headed duck. None has a confirmed…",
+   "title": "More Vitamin C Than Oranges: 4 Reasons to Eat Guavas & How to Grow Them at Home",
+   "url": "https://thebetterindia.com/gardening/guava-benefits-winter-how-to-grow-at-home-12940618",
+   "dek": "Walk through any market in December, and you will spot guavas stacked in crates, green and gold, their sweet smell reaching you before you reach the stall. The season runs well into winter…",
    "source": "The Better India",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "lane": "news"
   },
   {
@@ -2697,11 +2717,11 @@
    "lane": "news"
   },
   {
-   "title": "Dermatologist explains why early hair transplants may not age well: It’s not simply about restoring hair that has already been lost",
-   "url": "https://www.hindustantimes.com/lifestyle/health/dermatologist-explains-why-early-hair-transplants-may-not-age-well-it-s-not-simply-about-restoring-hair-that-has-already-been-lost-101798789928723.html",
-   "dek": "In hair restoration, the best outcome is not necessarily what looks the youngest today, but what continues to look natural years later, shares Dr Chouhan.",
+   "title": "From skipping breakfast to late-night dinners: Doctor explains how irregular eating patterns affect metabolic health",
+   "url": "https://www.hindustantimes.com/lifestyle/health/from-skipping-breakfast-to-late-night-dinners-doctor-explains-how-irregular-eating-patterns-affect-metabolic-health-101798888821127.html",
+   "dek": "Metabolic health is influenced not just by what we eat, but also by when and how consistently we eat, explains Dr Jay Dadhania.",
    "source": "Hindustan Times Health",
-   "date": "2027-01-01",
+   "date": "2027-01-02",
    "lane": "running"
   },
   {
@@ -2737,11 +2757,11 @@
    "lane": "culture"
   },
   {
-   "title": "15 Nature Experiences Across 5 Cities to Make Your First Weekend of 2027 Special",
-   "url": "https://thebetterindia.com/conservation/nature/new-year-2027-nature-experiences-india-12970374",
-   "dek": "A new year doesn't always have to begin with crowded parties, loud music and elaborate celebrations. Sometimes, all you need is an early morning, a pair of binoculars, a quiet trail or a…",
+   "title": "What Does It Take to Protect Nature? 5 Conservationists Share Their Message for Gen Alpha",
+   "url": "https://thebetterindia.com/conservation/nature/indian-conservationists-lessons-gen-alpha-2027-12970907",
+   "dek": "On 19 December, India put out a call for five missing birds. The Manipur bush quail. The Himalayan quail. Jerdon’s courser. The masked finfoot. The pink-headed duck. None has a confirmed…",
    "source": "The Better India",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "lane": "news"
   },
   {
